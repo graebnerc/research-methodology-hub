@@ -1,10 +1,15 @@
 ---
 title: "Teaching"
+number-sections: false
 ---
 
-I am mainly teaching at the **European University Flensburg (EUF)**. 
-Most of [my courses](https://www.uni-flensburg.de/en/pluralist-economics/teaching/courses-overview) 
-have their own separate site — syllabus, assignments, and course-specific materials live there. For the future, I want to keep all generic and general material here, and then link to this hub from my course pages. But you might still find it interesting to browse through the courses. As always, I value any kind of feedback!
+This page lists the courses I teach, most of which have their own site with the
+syllabus, assignments, and course-specific materials. I am mainly teaching at the
+**European University Flensburg (EUF)**.
+
+Generic, reusable methods material lives here in the hub, and my course pages link
+to it. If you are browsing, the course sites below give you a sense of how these
+resources are used in practice. As always, I value any kind of feedback!
 
 ## Current courses with open material available
 

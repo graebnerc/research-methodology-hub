@@ -25,7 +25,7 @@ content-type: tutorial
 
 citation:
   type: entry
-  container-title: "Methods Hub"
+  container-title: "Method and Inquiry"
   title: "Importing and Exporting Data in R"
   editor:
     - name: "Claudius Gräbner-Radkowitsch"

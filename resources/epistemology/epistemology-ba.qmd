@@ -23,7 +23,7 @@ content-type: concept
 
 citation:
   type: entry
-  container-title: "Methods Hub"
+  container-title: "Method and Inquiry"
   title: "What is Epistemology? (BA)"
   editor:
     - name: "Claudius Gräbner-Radkowitsch"
@@ -38,7 +38,7 @@ This page is written for BA students encountering epistemology for the first tim
 
 # What is Epistemology?
 
-*Placeholder content — this page is a structural scaffold for the Methods Hub Phase 1 build. Full content will be written in a subsequent phase.*
+*Placeholder content — this page is a structural scaffold for the Method and Inquiry Phase 1 build. Full content will be written in a subsequent phase.*
 
 Epistemology is the branch of philosophy concerned with the nature, sources, and limits of knowledge. In everyday terms: how do we know what we know, and how confident should we be in that knowledge?
 

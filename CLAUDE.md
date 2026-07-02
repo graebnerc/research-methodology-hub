@@ -1,4 +1,4 @@
-# Methods Hub — Claude Project Context
+# Method and Inquiry — Claude Project Context
 
 ## What this project is
 
@@ -50,7 +50,7 @@ content-type:   # exactly one of: tutorial | video | slides | reading | exercise
 
 citation:
   type: entry
-  container-title: "Methods Hub"
+  container-title: "Method and Inquiry"
   editor:
     - name: "Claudius Gräbner-Radkowitsch"
   url: https://euf-methodology-hub.netlify.app/resources/[category]/[slug]
@@ -146,7 +146,7 @@ author:
 
 citation:
   type: entry
-  container-title: "Methods Hub"
+  container-title: "Method and Inquiry"
   author:
     - name: "Claudius Gräbner-Radkowitsch"
     - name: "Anna-Katharina Kothe"

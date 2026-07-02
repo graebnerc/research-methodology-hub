@@ -11,7 +11,7 @@ project:
     - "blog/**/*.qmd"
 
 citation:
-  title: "Methods Hub"
+  title: "Method and Inquiry"
   type: webpage
 
 execute:
@@ -20,7 +20,7 @@ execute:
   message: false
 
 website:
-  title: "Methods Hub"
+  title: "Method and Inquiry"
   site-url: https://euf-methodology-hub.netlify.app
 
   navbar:
@@ -30,7 +30,7 @@ website:
       - href: resources/index.qmd
         text: Resources
       - href: tracks/index.qmd
-        text: Tracks
+        text: Learning Tracks
       - href: blog/index.qmd
         text: Blog
       - href: teaching.qmd
@@ -44,36 +44,36 @@ website:
 
   sidebar:
     - id: resources-sidebar
-      title: "Resource Categories"
+      title: "Browse by Category"
       style: "docked"
       background: light
-      collapse-level: 2
+      collapse-level: 1
       contents:
         - resources/index.qmd
         - section: "R Programming"
           contents:
-            - auto: resources/r-programming/
+            - auto: resources/r-programming/*
         - section: "Philosophy"
           contents:
-            - auto: resources/philosophy/
+            - auto: resources/philosophy/*
         - section: "Qualitative Methods"
           contents:
-            - auto: resources/qualitative-methods/
+            - auto: resources/qualitative-methods/*
         - section: "Research Design"
           contents:
-            - auto: resources/research-design/
+            - auto: resources/research-design/*
         - section: "Literature Review"
           contents:
-            - auto: resources/literature-review/
+            - auto: resources/literature-review/*
         - section: "Epistemology"
           contents:
-            - auto: resources/epistemology/
+            - auto: resources/epistemology/*
         - section: "Causal Inference"
           contents:
-            - auto: resources/causal-inference/
+            - auto: resources/causal-inference/*
         - section: "Statistics"
           contents:
-            - auto: resources/statistics/
+            - auto: resources/statistics/*
 
   page-footer:
     left: "© 2026 Claudius Gräbner-Radkowitsch"

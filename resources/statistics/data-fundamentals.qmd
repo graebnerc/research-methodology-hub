@@ -25,7 +25,7 @@ content-type: concept
 
 citation:
   type: entry
-  container-title: "Methods Hub"
+  container-title: "Method and Inquiry"
   title: "Data Fundamentals: Types, Scales, and Notation"
   editor:
     - name: "Claudius Gräbner-Radkowitsch"

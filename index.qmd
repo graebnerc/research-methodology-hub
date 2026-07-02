@@ -1,10 +1,25 @@
 ---
-title: "Methods Hub"
+title: "Method and Inquiry"
 description: "A citable resource library for research methods — for BA, MA, and PhD students."
 date: 2026-06-15
+number-sections: false
 ---
 
-**Methods Hub** is a public, citable educational resource library covering research methods in the social sciences. It serves students and researchers at all levels — BA, MA, and PhD — across both methodological topics (research design, literature review, epistemology, experiments) and implementation topics (R programming, data cleaning, visualization, regression).
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-4}
+::: {.landing-figure}
+![](assets/images/home-hero.jpg){.landing-hero fig-alt="Modern library interior with curved shelves full of books"}
+
+[Photo by [Jerry Yeats](https://unsplash.com/photos/modern-library-interior-with-curved-shelves-and-books-pOnzebmr6jA) on [Unsplash](https://unsplash.com/).]{.figure-credit}
+:::
+:::
+
+::: {.g-col-12 .g-col-md-8}
+**Method and Inquiry** is a public, citable educational resource library covering research methods in the social sciences. It serves students and researchers at all levels — BA, MA, and PhD — across both methodological topics (research design, literature review, epistemology, experiments) and implementation topics (R programming, data cleaning, visualization, regression).
+:::
+
+:::
 
 Resources are written to stand on their own. Each page covers one task or concept, takes 20–40 minutes to work through, and generates its own citation so you can reference it in a course outline or research paper.
 
@@ -20,7 +35,7 @@ Browse or search individual resource pages by topic, level, and content type. Fi
 :::
 
 ::: {.g-col-12 .g-col-md-6}
-### [Tracks](tracks/index.qmd)
+### [Learning Tracks](tracks/index.qmd)
 Curated learning paths that sequence resources into a coherent progression — useful if you want to build up knowledge on a topic rather than find a single reference.
 :::
 

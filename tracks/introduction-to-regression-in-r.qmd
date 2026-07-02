@@ -1,5 +1,5 @@
 ---
-title: "Track: Introduction to Regression in R"
+title: "Learning Track: Introduction to Regression in R"
 description: "A step-by-step learning path through linear regression for BA students — from the mathematics of logarithms through model fitting, diagnostics, and categorical predictors, entirely in R."
 author: "Claudius Gräbner-Radkowitsch"
 date: 2026-06-16
@@ -26,8 +26,8 @@ listing:
 
 citation:
   type: entry
-  container-title: "Methods Hub"
-  title: "Track: Introduction to Regression in R"
+  container-title: "Method and Inquiry"
+  title: "Learning Track: Introduction to Regression in R"
   editor:
     - name: "Claudius Gräbner-Radkowitsch"
   url: https://euf-methodology-hub.netlify.app/tracks/introduction-to-regression-in-r

@@ -28,7 +28,7 @@ content-type: tutorial
 
 citation:
   type: entry
-  container-title: "Methods Hub"
+  container-title: "Method and Inquiry"
   title: "Regression Residuals and Model Diagnostics"
   editor:
     - name: "Claudius Gräbner-Radkowitsch"

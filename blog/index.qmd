@@ -1,9 +1,71 @@
 ---
 title: "Blog"
+number-sections: false
 listing:
-  type: default
+  id: blog-listing
+  type: grid
   contents: "*"
   sort: "date desc"
   categories: true
   feed: true
+  fields: [image, date, title, description, categories]
+  page-size: 12
 ---
+
+::: {.grid .mb-4}
+
+::: {.g-col-12 .g-col-md-4}
+::: {.landing-figure}
+![](../assets/images/blog-hero.jpg){.landing-hero fig-alt="A cup of coffee beside a laptop on a café table"}
+
+[Photo by [Mohamad Ilham Fauzan](https://unsplash.com/photos/clear-glass-cup-on-black-and-silver-laptop-computer-dbjk86SaRMU) on [Unsplash](https://unsplash.com/).]{.figure-credit}
+:::
+:::
+
+::: {.g-col-12 .g-col-md-8}
+This is where I share **personal reflections, project notes, and short tutorials** that don't fit the format of a standalone resource page. Expect editorial commentary on new resources and how they connect, occasional thoughts on ongoing projects, and analyses of contemporary methodological issues.
+:::
+
+:::
+
+```{=html}
+<div class="d-flex justify-content-end mb-2">
+  <div class="btn-group btn-group-sm" role="group" aria-label="View toggle">
+    <button id="view-btn-grid" type="button" class="btn btn-outline-secondary active">
+      <i class="fa-solid fa-grip"></i> Grid
+    </button>
+    <button id="view-btn-list" type="button" class="btn btn-outline-secondary">
+      <i class="fa-solid fa-list"></i> List
+    </button>
+  </div>
+</div>
+```
+
+::: {#blog-listing}
+:::
+
+```{=html}
+<script>
+(function () {
+  function setView(view) {
+    var el = document.getElementById('listing-blog-listing');
+    var btnGrid = document.getElementById('view-btn-grid');
+    var btnList = document.getElementById('view-btn-list');
+    if (!el || !btnGrid || !btnList) return;
+    var isGrid = view === 'grid';
+    el.classList.toggle('list-mode', !isGrid);
+    btnGrid.classList.toggle('active', isGrid);
+    btnList.classList.toggle('active', !isGrid);
+    try { localStorage.setItem('blogView', view); } catch (e) {}
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    var saved;
+    try { saved = localStorage.getItem('blogView'); } catch (e) {}
+    setView(saved || 'grid');
+    document.getElementById('view-btn-grid').addEventListener('click', function () { setView('grid'); });
+    document.getElementById('view-btn-list').addEventListener('click', function () { setView('list'); });
+  });
+}());
+</script>
+```

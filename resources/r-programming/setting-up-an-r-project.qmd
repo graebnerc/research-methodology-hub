@@ -24,7 +24,7 @@ content-type: tutorial
 
 citation:
   type: entry
-  container-title: "Methods Hub"
+  container-title: "Method and Inquiry"
   title: "Setting Up an R Project"
   editor:
     - name: "Claudius Gräbner-Radkowitsch"

@@ -1,5 +1,5 @@
 ---
-title: "Track: A Recap of Undergraduate Statistics"
+title: "Learning Track: A Recap of Undergraduate Statistics"
 description: "A curated sequence of pages covering the statistical fundamentals every empirical researcher needs: from conceptual foundations and data types through descriptive statistics, probability theory, and sampling."
 listing:
   - id: related-statistics-resources

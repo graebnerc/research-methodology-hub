@@ -1,14 +1,29 @@
 ---
 title: "Learning Tracks"
+number-sections: false
 ---
 
-A **track** is a curated sequence of resource pages that builds up knowledge or skill on a topic in a deliberate order. Unlike the [Resource Library](../resources/index.qmd), which is organized for browsing, tracks are organized for learning — each page in a track builds on the ones before it.
+::: {.grid}
 
-Tracks are written as general learning paths, not course companions. They are useful if you want to develop competence in an area rather than look up a single reference.
+::: {.g-col-12 .g-col-md-8}
+A **learning track** is a curated sequence of resource pages that builds up knowledge or skill on a topic in a deliberate order. Unlike the [Resource Library](../resources/index.qmd), which is organized for browsing, learning tracks are organized for learning — each page in a track builds on the ones before it.
+
+Learning tracks are written as general learning paths, not course companions. They are useful if you want to develop competence in an area rather than look up a single reference.
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {.landing-figure}
+![](../assets/images/learning-tracks-hero.jpg){.landing-hero fig-alt="A cup of coffee in a black ceramic cup beside a laptop on a café table"}
+
+[Photo by [Roland Denes](https://unsplash.com/photos/coffee-in-black-ceramic-teacup-zeZMi6Y4fZY) on [Unsplash](https://unsplash.com/).]{.figure-credit}
+:::
+:::
+
+:::
 
 ---
 
-## Available tracks
+## Available learning tracks
 
 ### Getting started
 

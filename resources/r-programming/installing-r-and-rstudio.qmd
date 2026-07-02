@@ -24,7 +24,7 @@ content-type: tutorial
 
 citation:
   type: entry
-  container-title: "Methods Hub"
+  container-title: "Method and Inquiry"
   title: "Getting Started with R: Installing Everything You Need"
   editor:
     - name: "Claudius Gräbner-Radkowitsch"

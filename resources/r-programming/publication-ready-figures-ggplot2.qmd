@@ -25,7 +25,7 @@ content-type: tutorial
 
 citation:
   type: entry
-  container-title: "Methods Hub"
+  container-title: "Method and Inquiry"
   title: "Publication-Ready Figures with ggplot2"
   editor:
     - name: "Claudius Gräbner-Radkowitsch"

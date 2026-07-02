@@ -24,7 +24,7 @@ content-type: tutorial
 
 citation:
   type: entry
-  container-title: "Methods Hub"
+  container-title: "Method and Inquiry"
   title: "Object Types in R II: Vectors"
   editor:
     - name: "Claudius Gräbner-Radkowitsch"

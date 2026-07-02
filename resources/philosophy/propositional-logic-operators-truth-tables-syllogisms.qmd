@@ -6,7 +6,7 @@ author:
   - "Anna-Katharina Kothe"
 date: 2026-06-17
 date-modified: 2026-06-17
-image: ../../assets/images/placeholder.png
+image: ../../assets/images/philosophy.png
 
 learning-objectives:
   - "Translate plain-language statements into symbols using the operators ¬, ∧, ∨ and →"
@@ -29,7 +29,7 @@ content-type: concept
 
 citation:
   type: entry
-  container-title: "Methods Hub"
+  container-title: "Method and Inquiry"
   title: "Propositional Logic: Operators, Truth Tables and Syllogisms"
   author:
     - name: "Claudius Gräbner-Radkowitsch"

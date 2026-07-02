@@ -1,4 +1,4 @@
-# Contributing to the Methods Hub
+# Contributing to the Method and Inquiry
 
 This guide is written for future contributors who want to add or update resource pages. Read it alongside `CLAUDE.md` if you are working with Claude Code; `CLAUDE.md` contains the same conventions plus instructions specific to AI-assisted editing.
 
@@ -52,7 +52,7 @@ content-type:   # exactly one of: tutorial | video | slides | reading | exercise
 
 citation:
   type: entry
-  container-title: "Methods Hub"
+  container-title: "Method and Inquiry"
   editor:
     - name: "Claudius Gräbner-Radkowitsch"
   url: https://euf-methodology-hub.netlify.app/resources/[category]/[slug]

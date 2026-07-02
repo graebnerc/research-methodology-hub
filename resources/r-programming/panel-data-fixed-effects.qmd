@@ -27,7 +27,7 @@ content-type: tutorial
 
 citation:
   type: entry
-  container-title: "Methods Hub"
+  container-title: "Method and Inquiry"
   title: "Panel Data and Fixed Effects in R"
   editor:
     - name: "Claudius Gräbner-Radkowitsch"
@@ -52,7 +52,7 @@ We use a country-level panel merging three sources: the World Happiness Report, 
 
 ::: {.callout-note}
 ## Getting the data
-`happiness_income.csv` is a composite dataset prepared for this tutorial, merging the World Happiness Report, World Bank WDI, and SWIID. It is co-located with this resource at `resources/r-programming/data/happiness_income.csv` in the Methods Hub repository. Place it in a `data/` subfolder next to this file before running the code.
+`happiness_income.csv` is a composite dataset prepared for this tutorial, merging the World Happiness Report, World Bank WDI, and SWIID. It is co-located with this resource at `resources/r-programming/data/happiness_income.csv` in the Method and Inquiry repository. Place it in a `data/` subfolder next to this file before running the code.
 :::
 
 ```{r}

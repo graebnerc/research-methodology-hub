@@ -26,7 +26,7 @@ content-type: tutorial
 
 citation:
   type: entry
-  container-title: "Methods Hub"
+  container-title: "Method and Inquiry"
   title: "Logarithms: A Gentle Introduction"
   editor:
     - name: "Claudius Gräbner-Radkowitsch"

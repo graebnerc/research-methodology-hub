@@ -1,10 +1,11 @@
 ---
 title: "Resource Library"
+number-sections: false
 listing:
   id: resource-listing
   type: grid
   contents: "*/*.qmd"
-  filter-ui: true
+  filter-ui: [title, description, author, categories]
   sort-ui: true
   categories: true
   sort: "date desc"
@@ -12,9 +13,23 @@ listing:
   page-size: 24
 ---
 
-The Methods Hub resource library is a searchable collection of individual pages covering research methods in the social sciences. Each page addresses one task or concept — working through a page takes roughly 20–40 minutes. Resources are written at BA level by default, with MA/PhD extensions where relevant.
+::: {.grid .mb-4}
+
+::: {.g-col-12 .g-col-md-8}
+The resource library is a searchable collection of individual pages covering research methods in the social sciences. Each page addresses one task or concept — working through a page takes roughly 20–40 minutes. Resources are written at BA level by default, with MA/PhD extensions where relevant.
 
 Use the filters below to browse by topic, level, or content type.
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {.landing-figure}
+![](../assets/images/resource-library-hero.jpg){.landing-hero fig-alt="A lit candle beside an open notebook and a laptop"}
+
+[Photo by [Yen Vu](https://unsplash.com/photos/a-lit-candle-next-to-an-open-notebook-and-laptop-WroKnBdKWSI) on [Unsplash](https://unsplash.com/).]{.figure-credit}
+:::
+:::
+
+:::
 
 ```{=html}
 <div class="d-flex justify-content-end mb-2">

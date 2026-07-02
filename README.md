@@ -1,4 +1,4 @@
-# Methods Hub
+# Method and Inquiry
 
 A public, citable educational resource hub for research methods — for BA, MA, and PhD students. Covers both methodological/theoretical topics (literature review, research design, experiments) and implementation topics (R, data cleaning, visualization, regression).
 

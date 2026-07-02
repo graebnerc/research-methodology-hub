@@ -1,5 +1,5 @@
 ---
-title: "Track: Data Workflow in R"
+title: "Learning Track: Data Workflow in R"
 description: "A practical learning path through the core data workflow every analyst needs: importing data, cleaning and reshaping it with the tidyverse, visualising it with ggplot2, and documenting work in Quarto."
 author: "Claudius Gräbner-Radkowitsch"
 date: 2026-06-16
@@ -29,8 +29,8 @@ listing:
 
 citation:
   type: entry
-  container-title: "Methods Hub"
-  title: "Track: Data Workflow in R"
+  container-title: "Method and Inquiry"
+  title: "Learning Track: Data Workflow in R"
   editor:
     - name: "Claudius Gräbner-Radkowitsch"
   url: https://euf-methodology-hub.netlify.app/tracks/data-workflow-in-r

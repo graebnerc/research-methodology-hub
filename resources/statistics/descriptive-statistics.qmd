@@ -28,7 +28,7 @@ content-type: reading
 
 citation:
   type: entry
-  container-title: "Methods Hub"
+  container-title: "Method and Inquiry"
   title: "Descriptive Statistics in R"
   editor:
     - name: "Claudius Gräbner-Radkowitsch"

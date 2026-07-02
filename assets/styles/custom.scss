@@ -76,6 +76,70 @@ h1:not(.title) {
   color: $euf-blue;
 }
 
+// Give the docked resource sidebar a clear header. Quarto suppresses the
+// sidebar `title:` when a navbar is present, so we inject one here to mirror
+// the "Categories" header of the filter column on the right.
+#quarto-sidebar .sidebar-menu-container::before {
+  content: "Browse by Category";
+  display: block;
+  padding: 0 0.5rem 0.4rem;
+  margin-bottom: 0.4rem;
+  border-bottom: 1px solid $euf-lightblue;
+  color: $euf-blue;
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+// Landing-page hero images. Source photos have different aspect ratios
+// (landscape, portrait, widescreen); crop them all to a common ratio with
+// object-fit so the landing pages look visually consistent.
+.landing-hero {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 12px rgba(0, 57, 91, 0.18);   // faint EUF-blue shadow
+}
+
+// Wrapper that lets the photo credit overlay the image rather than take up
+// space below it. The credit is hidden until the image is hovered/focused.
+.landing-figure {
+  position: relative;
+
+  // Kill the paragraph gaps around the <img> and the credit so the wrapper
+  // hugs the image exactly.
+  > p { margin: 0; }
+}
+
+.landing-figure .figure-credit {
+  position: absolute;
+  right: 0.4rem;
+  bottom: 0.4rem;
+  margin: 0;
+  padding: 0.2rem 0.45rem;
+  border-radius: 0.25rem;
+  background: rgba(0, 57, 91, 0.82);   // translucent EUF blue
+  color: #fff;
+  font-size: 0.65rem;
+  line-height: 1.25;
+  opacity: 0;
+  transition: opacity 0.18s ease-in-out;
+  pointer-events: none;                // don't capture clicks while hidden
+
+  a {
+    color: #fff;
+    text-decoration: underline;
+  }
+}
+
+.landing-figure:hover .figure-credit,
+.landing-figure:focus-within .figure-credit {
+  opacity: 1;
+  pointer-events: auto;                // links clickable once revealed
+}
+
 // Inline code / code blocks pick up Space Mono automatically via
 // $font-family-monospace; give inline code a faint blue wash.
 code:not(.sourceCode) {
@@ -83,8 +147,8 @@ code:not(.sourceCode) {
   background-color: $euf-blue-wash;
 }
 
-/* Resource library — list view toggle */
-#listing-resource-listing.list-mode {
+/* Listing list-view toggle — used on the resource library and blog pages */
+.quarto-listing.list-mode {
   .list.grid {
     display: flex !important;
     flex-direction: column;

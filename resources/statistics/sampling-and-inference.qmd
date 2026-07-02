@@ -29,7 +29,7 @@ content-type: reading
 
 citation:
   type: entry
-  container-title: "Methods Hub"
+  container-title: "Method and Inquiry"
   title: "Sampling and Statistical Inference"
   editor:
     - name: "Claudius Gräbner-Radkowitsch"

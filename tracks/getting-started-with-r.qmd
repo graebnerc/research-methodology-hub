@@ -1,5 +1,5 @@
 ---
-title: "Track: Getting Started with R"
+title: "Learning Track: Getting Started with R"
 description: "A beginner learning path for students with no prior programming experience who want to use R for data analysis — from installation through data objects, project setup, and first workflows."
 author: "Claudius Gräbner-Radkowitsch"
 date: 2026-06-16
@@ -22,8 +22,8 @@ listing:
 
 citation:
   type: entry
-  container-title: "Methods Hub"
-  title: "Track: Getting Started with R"
+  container-title: "Method and Inquiry"
+  title: "Learning Track: Getting Started with R"
   editor:
     - name: "Claudius Gräbner-Radkowitsch"
   url: https://euf-methodology-hub.netlify.app/tracks/getting-started-with-r

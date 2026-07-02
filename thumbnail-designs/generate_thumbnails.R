@@ -1,7 +1,12 @@
 # thumbnail-designs/generate_thumbnails.R
 #
-# Generates 2 candidate thumbnail images per resource category.
-# 12 PNGs total, named [category]-a.png and [category]-b.png.
+# Generates candidate thumbnail images per resource category.
+# Most categories have 2 candidates ([category]-a.png / -b.png); the two
+# newest categories — philosophy and qualitative-methods — each ship 3
+# proposals ([category]-a/-b/-c.png) to choose from. 18 PNGs total.
+#
+# Pick one per category, then copy it to assets/images/[category].png, e.g.
+#   cp thumbnail-designs/philosophy-b.png assets/images/philosophy.png
 #
 # Run from the project root:
 #   source("thumbnail-designs/generate_thumbnails.R")
@@ -468,4 +473,195 @@ p_rd_b <- ggplot() +
 
 save_png(p_rd_b, "research-design-b")
 
-message("\n── All 12 thumbnails saved to thumbnail-designs/ ────────────────────")
+# ── 7. PHILOSOPHY ─────────────────────────────────────────────────────────────
+#
+#  Covers: constructing/reconstructing arguments, validity & fallacies,
+#          propositional logic & truth tables, scientific explanation,
+#          theories & the hypothetico-deductive method.
+#
+#  A — Truth table (grid of T/F cells for p, q, p ∧ q)
+#      Concept: propositional logic, formal reasoning
+#
+#  B — Argument map (premises → conclusion)
+#      Concept: argument reconstruction, logical inference
+#
+#  C — Categorical syllogism as nested Euler circles (S ⊂ M ⊂ P)
+#      Concept: "all S are M, all M are P" — deductive structure
+
+# A — truth table
+tt <- data.frame(
+  col = rep(1:3, each = 4),
+  row = rep(1:4, times = 3),
+  val = c("T", "T", "F", "F",   # p
+          "T", "F", "T", "F",   # q
+          "T", "F", "F", "F")   # p ∧ q
+)
+
+p_phil_a <- ggplot(tt, aes(col, row)) +
+  geom_tile(aes(fill = val), colour = BG, linewidth = 2.5) +
+  geom_text(aes(label = val), colour = "white", fontface = "bold", size = 7) +
+  scale_fill_manual(values = c("T" = euf$blue, "F" = euf$lightblue)) +
+  scale_y_reverse() +
+  coord_equal() +
+  void_base()
+
+save_png(p_phil_a, "philosophy-a")
+
+# ----
+# B — argument map: three premises feeding one conclusion
+arg_nodes <- data.frame(
+  name = c("P1", "P2", "P3", "C"),
+  x    = c(0.15, 0.50, 0.85, 0.50),
+  y    = c(0.85, 0.85, 0.85, 0.18),
+  col  = c(euf$lightblue, euf$lightblue, euf$lightblue, euf$red)
+)
+arg_edges <- data.frame(
+  from = c("P1", "P2", "P3"),
+  to   = c("C",  "C",  "C")
+)
+
+g_arg <- graph_from_data_frame(arg_edges, directed = TRUE, vertices = arg_nodes)
+
+p_phil_b <- ggraph(g_arg, layout = "manual", x = arg_nodes$x, y = arg_nodes$y) +
+  geom_edge_link(
+    arrow     = arrow(length = unit(9, "pt"), type = "closed"),
+    end_cap   = circle(17, "pt"),
+    colour    = euf$grey,
+    linewidth = 1.1,
+    alpha     = 0.85
+  ) +
+  geom_node_point(aes(colour = col), size = 17) +
+  scale_colour_identity() +
+  geom_node_text(aes(label = name), colour = "white",
+                 fontface = "bold", size = 4.6) +
+  scale_x_continuous(expand = expansion(mult = 0.18)) +
+  scale_y_continuous(expand = expansion(mult = 0.18)) +
+  theme_graph(background = BG) +
+  theme(plot.background = element_rect(fill = BG, colour = NA),
+        plot.margin     = margin(20, 20, 20, 20))
+
+save_png(p_phil_b, "philosophy-b")
+
+# ----
+# C — nested Euler circles (reuses circle_path() defined in section 4)
+euler_df <- bind_rows(
+  circle_path(0, 0.00, 1.00, "P"),
+  circle_path(0, -0.35, 0.62, "M"),
+  circle_path(0, -0.58, 0.34, "S")
+)
+euler_lab <- data.frame(
+  x     = c(0, 0, 0),
+  y     = c(0.82, 0.12, -0.55),
+  label = c("P", "M", "S")
+)
+
+p_phil_c <- ggplot(euler_df, aes(x, y, group = id)) +
+  geom_polygon(aes(fill = id), alpha = 0.22, colour = NA) +
+  geom_path(aes(colour = id), linewidth = 1.8) +
+  geom_text(data = euler_lab, aes(x, y, label = label), inherit.aes = FALSE,
+            colour = euf$blue, fontface = "bold", size = 6) +
+  scale_fill_manual(values   = c(P = euf$blue, M = euf$lightblue, S = euf$red)) +
+  scale_colour_manual(values = c(P = euf$blue, M = euf$lightblue, S = euf$red)) +
+  coord_equal() +
+  void_base()
+
+save_png(p_phil_c, "philosophy-c")
+
+
+# ── 8. QUALITATIVE METHODS ────────────────────────────────────────────────────
+#
+#  Covers: research interviews, mixed methods & methodological pluralism,
+#          qualitative vs quantitative research.
+#
+#  A — Coded transcript (grey text lines with colour-highlighted codes)
+#      Concept: qualitative coding, thematic analysis
+#
+#  B — Thematic clusters (points grouped into three coded themes)
+#      Concept: codes cohering into themes
+#
+#  C — Mixed-methods convergence (QUAL + QUAN → integration)
+#      Concept: methodological pluralism, integrating strands
+
+# A — coded transcript
+line_df <- data.frame(
+  y      = seq(9, 1),
+  xstart = 0,
+  xend   = runif(9, 0.6, 1.0)
+)
+code_df <- data.frame(
+  y    = c(9,   8,    6,   5,    5,    3,   2,    1),
+  xmin = c(0.05, 0.30, 0.10, 0.02, 0.55, 0.20, 0.40, 0.05),
+  xmax = c(0.25, 0.55, 0.45, 0.28, 0.80, 0.50, 0.70, 0.35),
+  code = c("a",  "b",  "a",  "c",  "b",  "c",  "a",  "b")
+)
+
+p_qual_a <- ggplot() +
+  geom_segment(data = line_df,
+               aes(x = xstart, xend = xend, y = y, yend = y),
+               colour = euf$grey, alpha = 0.35,
+               linewidth = 3.2, lineend = "round") +
+  geom_rect(data = code_df,
+            aes(xmin = xmin, xmax = xmax, ymin = y - 0.28, ymax = y + 0.28,
+                fill = code), alpha = 0.85) +
+  scale_fill_manual(values = c(a = euf$blue, b = euf$red, c = euf$lightblue)) +
+  void_base()
+
+save_png(p_qual_a, "qualitative-methods-a")
+
+# ----
+# B — thematic clusters
+clust_centres <- data.frame(cx = c(-0.9, 0.9, 0.0),
+                            cy = c( 0.5, 0.5, -0.8),
+                            g  = c("A", "B", "C"))
+clust_df <- bind_rows(lapply(seq_len(3), function(i) {
+  n <- c(22, 18, 20)[i]
+  data.frame(
+    x = rnorm(n, clust_centres$cx[i], 0.28),
+    y = rnorm(n, clust_centres$cy[i], 0.28),
+    g = clust_centres$g[i]
+  )
+}))
+
+p_qual_b <- ggplot(clust_df, aes(x, y, colour = g)) +
+  geom_point(size = 4, alpha = 0.75) +
+  scale_colour_manual(values = c(A = euf$blue, B = euf$red, C = euf$lightblue)) +
+  coord_equal() +
+  void_base()
+
+save_png(p_qual_b, "qualitative-methods-b")
+
+# ----
+# C — mixed-methods convergence
+mm_nodes <- data.frame(
+  name = c("QUAL", "QUAN", "MIX"),
+  x    = c(0.15, 0.15, 0.85),
+  y    = c(0.78, 0.22, 0.50),
+  col  = c(euf$blue, euf$red, euf$lightblue)
+)
+mm_edges <- data.frame(from = c("QUAL", "QUAN"), to = c("MIX", "MIX"))
+
+g_mm <- graph_from_data_frame(mm_edges, directed = TRUE, vertices = mm_nodes)
+
+p_qual_c <- ggraph(g_mm, layout = "manual", x = mm_nodes$x, y = mm_nodes$y) +
+  geom_edge_link(
+    arrow     = arrow(length = unit(10, "pt"), type = "closed"),
+    start_cap = circle(26, "pt"),
+    end_cap   = circle(26, "pt"),
+    colour    = euf$grey,
+    linewidth = 1.3,
+    alpha     = 0.85
+  ) +
+  geom_node_point(aes(colour = col), size = 26) +
+  scale_colour_identity() +
+  geom_node_text(aes(label = name), colour = "white",
+                 fontface = "bold", size = 3.6) +
+  scale_x_continuous(expand = expansion(mult = 0.22)) +
+  scale_y_continuous(expand = expansion(mult = 0.22)) +
+  theme_graph(background = BG) +
+  theme(plot.background = element_rect(fill = BG, colour = NA),
+        plot.margin     = margin(20, 20, 20, 20))
+
+save_png(p_qual_c, "qualitative-methods-c")
+
+
+message("\n── All 18 thumbnails saved to thumbnail-designs/ ────────────────────")

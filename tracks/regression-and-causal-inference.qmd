@@ -1,5 +1,5 @@
 ---
-title: "Regression and Causal Inference"
+title: "Learning Track: Regression and Causal Inference"
 description: "A structured learning path through applied regression modelling and causal reasoning in R, from multiple regression to panel fixed effects — written for MA students with basic regression experience."
 author: "Claudius Gräbner-Radkowitsch"
 date: 2026-06-16
@@ -18,8 +18,8 @@ level:
 
 citation:
   type: entry
-  container-title: "Methods Hub"
-  title: "Track: Regression and Causal Inference"
+  container-title: "Method and Inquiry"
+  title: "Learning Track: Regression and Causal Inference"
   editor:
     - name: "Claudius Gräbner-Radkowitsch"
   url: https://euf-methodology-hub.netlify.app/tracks/regression-and-causal-inference
