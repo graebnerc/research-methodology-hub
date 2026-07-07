@@ -30,6 +30,15 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/installing-r-and-rstudio
 ---
 
+```{=html}
+<div class="track-nav">
+  <span class="track-nav-label">Getting Started with R</span>
+  <span class="track-nav-position">Step 1 of 7</span>
+  <span class="track-nav-links"><a href="installing-r-packages.qmd">Installing R Packages</a> →</span>
+  <a href="../tracks/getting-started-with-r.qmd" class="track-nav-full">View full track →</a>
+</div>
+```
+
 # Video lecture {.unnumbered}
 
 ```{=html}

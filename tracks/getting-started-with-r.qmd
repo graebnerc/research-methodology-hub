@@ -50,43 +50,43 @@ This track ends where data work begins. After completing it, continue with the [
 
 ## 1. Installation
 
-[Getting Started with R: Installing Everything You Need](installing-r-and-rstudio.qmd)
+[Getting Started with R: Installing Everything You Need](../resources/installing-r-and-rstudio.qmd)
 
 Install R and RStudio, orient yourself in the RStudio interface, and run your first commands in the console. Start here if you have never opened R before.
 
 ## 2. Packages
 
-[Installing R Packages](installing-r-packages.qmd)
+[Installing R Packages](../resources/installing-r-packages.qmd)
 
 Understand what packages are, install them from CRAN, and load them into a session. Covers the difference between `install.packages()` and `library()` and how to find packages you need.
 
 ## 3. First Steps
 
-[First Steps in R](first-steps-in-r.qmd)
+[First Steps in R](../resources/first-steps-in-r.qmd)
 
 Write your first R code: arithmetic, variable assignment, and basic operations. Develops the mental model of R as an interactive calculator before introducing more structured programming.
 
 ## 4. Functions
 
-[Object Types in R I: Functions](r-object-types-i-functions.qmd)
+[Object Types in R I: Functions](../resources/r-object-types-i-functions.qmd)
 
 Understand how functions work in R — arguments, defaults, return values, and how to read help documentation. Functions are the primary way of doing anything in R; this page makes them legible.
 
 ## 5. Vectors
 
-[Object Types in R II: Vectors](r-object-types-ii-vectors.qmd)
+[Object Types in R II: Vectors](../resources/r-object-types-ii-vectors.qmd)
 
 The fundamental data structure in R: atomic vectors, their types, how to create and index them, and how vectorised operations work. Understanding vectors makes everything else in R predictable.
 
 ## 6. Factors and Data Frames
 
-[Object Types in R III: Factors and Data Frames](r-object-types-iii-factors-dataframes.qmd)
+[Object Types in R III: Factors and Data Frames](../resources/r-object-types-iii-factors-dataframes.qmd)
 
 Factors encode categorical variables; data frames hold rectangular datasets. This page covers both — how to create them, access their contents, and why factors behave differently from character vectors.
 
 ## 7. Project Setup
 
-[Setting Up an R Project](setting-up-an-r-project.qmd)
+[Setting Up an R Project](../resources/setting-up-an-r-project.qmd)
 
 Create an RStudio project, organise files into a sensible folder structure, and use `here::here()` for portable file paths. Good project hygiene from the start makes your work reproducible and shareable.
 

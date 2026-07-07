@@ -80,7 +80,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-d31696e011675b5e12e5633f027f3c8c.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-e96e54098f165ff40189b07ec1c3b6fa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-61044f5e52b9da7f51bb860df6fb5681.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -1388,412 +1388,421 @@ document.addEventListener('DOMContentLoaded', function () {
 <span id="cb71-30"><a href="#cb71-30" aria-hidden="true" tabindex="-1"></a><span class="co">  url: https://euf-methodology-hub.netlify.app/resources/r-object-types-iii-factors-dataframes</span></span>
 <span id="cb71-31"><a href="#cb71-31" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
 <span id="cb71-32"><a href="#cb71-32" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-33"><a href="#cb71-33" aria-hidden="true" tabindex="-1"></a><span class="fu"># Video lecture {.unnumbered}</span></span>
-<span id="cb71-34"><a href="#cb71-34" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-35"><a href="#cb71-35" aria-hidden="true" tabindex="-1"></a>The second part of the session 4 video covers advanced object types (factors and data frames):</span>
-<span id="cb71-36"><a href="#cb71-36" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-37"><a href="#cb71-37" aria-hidden="true" tabindex="-1"></a><span class="in">```{=html}</span></span>
-<span id="cb71-38"><a href="#cb71-38" aria-hidden="true" tabindex="-1"></a><span class="in">&lt;div class="embed-container"&gt;</span></span>
-<span id="cb71-39"><a href="#cb71-39" aria-hidden="true" tabindex="-1"></a><span class="in">&lt;iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/videoseries?si=2Dpn5w5dNSh4yw5y&amp;amp;list=PLZDawQMrG1RK0Ia3Y3AFqf_FP59GJnIP7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;</span></span>
-<span id="cb71-40"><a href="#cb71-40" aria-hidden="true" tabindex="-1"></a><span class="in">&lt;/div&gt;</span></span>
-<span id="cb71-41"><a href="#cb71-41" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-42"><a href="#cb71-42" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-43"><a href="#cb71-43" aria-hidden="true" tabindex="-1"></a><span class="fu"># Optional background info: attributes and classes</span></span>
-<span id="cb71-44"><a href="#cb71-44" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-45"><a href="#cb71-45" aria-hidden="true" tabindex="-1"></a>In the previous tutorials you learned about the most important fundamental data</span>
-<span id="cb71-46"><a href="#cb71-46" aria-hidden="true" tabindex="-1"></a>types in <span class="in">`R`</span>.</span>
-<span id="cb71-47"><a href="#cb71-47" aria-hidden="true" tabindex="-1"></a>The types we will learn about below are not less important, but less fundamental.</span>
-<span id="cb71-48"><a href="#cb71-48" aria-hidden="true" tabindex="-1"></a>This means they are built by taking one of the base types we encountered before,</span>
-<span id="cb71-49"><a href="#cb71-49" aria-hidden="true" tabindex="-1"></a>and 'adding some features'. These features change the behavior of the type,</span>
-<span id="cb71-50"><a href="#cb71-50" aria-hidden="true" tabindex="-1"></a>e.g. how it is printed or how it is affected by certain function calls, but</span>
-<span id="cb71-51"><a href="#cb71-51" aria-hidden="true" tabindex="-1"></a>also what kind of operations it allows.</span>
-<span id="cb71-52"><a href="#cb71-52" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-53"><a href="#cb71-53" aria-hidden="true" tabindex="-1"></a>This process of 'adding features' is usually done by adding 'attributes' to</span>
-<span id="cb71-54"><a href="#cb71-54" aria-hidden="true" tabindex="-1"></a>an object. In principle, you can add attributes to any objects without</span>
-<span id="cb71-55"><a href="#cb71-55" aria-hidden="true" tabindex="-1"></a>much effect by using the <span class="in">`attr()`</span> function:</span>
-<span id="cb71-56"><a href="#cb71-56" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-59"><a href="#cb71-59" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-60"><a href="#cb71-60" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fl">2.0</span></span>
-<span id="cb71-61"><a href="#cb71-61" aria-hidden="true" tabindex="-1"></a><span class="fu">attr</span>(x, <span class="st">"Mood"</span>) <span class="ot">&lt;-</span> <span class="st">"Haha!"</span></span>
-<span id="cb71-62"><a href="#cb71-62" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-63"><a href="#cb71-63" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-64"><a href="#cb71-64" aria-hidden="true" tabindex="-1"></a>To retrieve attributes use <span class="in">`attributes()`</span>:</span>
+<span id="cb71-33"><a href="#cb71-33" aria-hidden="true" tabindex="-1"></a><span class="in">```{=html}</span></span>
+<span id="cb71-34"><a href="#cb71-34" aria-hidden="true" tabindex="-1"></a><span class="in">&lt;div class="track-nav"&gt;</span></span>
+<span id="cb71-35"><a href="#cb71-35" aria-hidden="true" tabindex="-1"></a><span class="in">  &lt;span class="track-nav-label"&gt;Getting Started with R&lt;/span&gt;</span></span>
+<span id="cb71-36"><a href="#cb71-36" aria-hidden="true" tabindex="-1"></a><span class="in">  &lt;span class="track-nav-position"&gt;Step 6 of 7&lt;/span&gt;</span></span>
+<span id="cb71-37"><a href="#cb71-37" aria-hidden="true" tabindex="-1"></a><span class="in">  &lt;span class="track-nav-links"&gt;← &lt;a href="r-object-types-ii-vectors.qmd"&gt;Object Types in R II: Vectors&lt;/a&gt; &amp;ensp;·&amp;ensp; &lt;a href="setting-up-an-r-project.qmd"&gt;Setting Up an R Project&lt;/a&gt; →&lt;/span&gt;</span></span>
+<span id="cb71-38"><a href="#cb71-38" aria-hidden="true" tabindex="-1"></a><span class="in">  &lt;a href="../tracks/getting-started-with-r.qmd" class="track-nav-full"&gt;View full track →&lt;/a&gt;</span></span>
+<span id="cb71-39"><a href="#cb71-39" aria-hidden="true" tabindex="-1"></a><span class="in">&lt;/div&gt;</span></span>
+<span id="cb71-40"><a href="#cb71-40" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-41"><a href="#cb71-41" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-42"><a href="#cb71-42" aria-hidden="true" tabindex="-1"></a><span class="fu"># Video lecture {.unnumbered}</span></span>
+<span id="cb71-43"><a href="#cb71-43" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-44"><a href="#cb71-44" aria-hidden="true" tabindex="-1"></a>The second part of the session 4 video covers advanced object types (factors and data frames):</span>
+<span id="cb71-45"><a href="#cb71-45" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-46"><a href="#cb71-46" aria-hidden="true" tabindex="-1"></a><span class="in">```{=html}</span></span>
+<span id="cb71-47"><a href="#cb71-47" aria-hidden="true" tabindex="-1"></a><span class="in">&lt;div class="embed-container"&gt;</span></span>
+<span id="cb71-48"><a href="#cb71-48" aria-hidden="true" tabindex="-1"></a><span class="in">&lt;iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/videoseries?si=2Dpn5w5dNSh4yw5y&amp;amp;list=PLZDawQMrG1RK0Ia3Y3AFqf_FP59GJnIP7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;</span></span>
+<span id="cb71-49"><a href="#cb71-49" aria-hidden="true" tabindex="-1"></a><span class="in">&lt;/div&gt;</span></span>
+<span id="cb71-50"><a href="#cb71-50" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-51"><a href="#cb71-51" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-52"><a href="#cb71-52" aria-hidden="true" tabindex="-1"></a><span class="fu"># Optional background info: attributes and classes</span></span>
+<span id="cb71-53"><a href="#cb71-53" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-54"><a href="#cb71-54" aria-hidden="true" tabindex="-1"></a>In the previous tutorials you learned about the most important fundamental data</span>
+<span id="cb71-55"><a href="#cb71-55" aria-hidden="true" tabindex="-1"></a>types in <span class="in">`R`</span>.</span>
+<span id="cb71-56"><a href="#cb71-56" aria-hidden="true" tabindex="-1"></a>The types we will learn about below are not less important, but less fundamental.</span>
+<span id="cb71-57"><a href="#cb71-57" aria-hidden="true" tabindex="-1"></a>This means they are built by taking one of the base types we encountered before,</span>
+<span id="cb71-58"><a href="#cb71-58" aria-hidden="true" tabindex="-1"></a>and 'adding some features'. These features change the behavior of the type,</span>
+<span id="cb71-59"><a href="#cb71-59" aria-hidden="true" tabindex="-1"></a>e.g. how it is printed or how it is affected by certain function calls, but</span>
+<span id="cb71-60"><a href="#cb71-60" aria-hidden="true" tabindex="-1"></a>also what kind of operations it allows.</span>
+<span id="cb71-61"><a href="#cb71-61" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-62"><a href="#cb71-62" aria-hidden="true" tabindex="-1"></a>This process of 'adding features' is usually done by adding 'attributes' to</span>
+<span id="cb71-63"><a href="#cb71-63" aria-hidden="true" tabindex="-1"></a>an object. In principle, you can add attributes to any objects without</span>
+<span id="cb71-64"><a href="#cb71-64" aria-hidden="true" tabindex="-1"></a>much effect by using the <span class="in">`attr()`</span> function:</span>
 <span id="cb71-65"><a href="#cb71-65" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb71-68"><a href="#cb71-68" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-69"><a href="#cb71-69" aria-hidden="true" tabindex="-1"></a><span class="fu">attributes</span>(x)</span>
-<span id="cb71-70"><a href="#cb71-70" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-71"><a href="#cb71-71" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-72"><a href="#cb71-72" aria-hidden="true" tabindex="-1"></a>Sometimes, adding attributes of a particular name have more relevant</span>
-<span id="cb71-73"><a href="#cb71-73" aria-hidden="true" tabindex="-1"></a>implications.</span>
-<span id="cb71-74"><a href="#cb71-74" aria-hidden="true" tabindex="-1"></a>One useful way to use attributes, for instance, is to name the single elements</span>
-<span id="cb71-75"><a href="#cb71-75" aria-hidden="true" tabindex="-1"></a>of vectors,</span>
-<span id="cb71-76"><a href="#cb71-76" aria-hidden="true" tabindex="-1"></a>something that changes the way the objects are printed and something that we</span>
-<span id="cb71-77"><a href="#cb71-77" aria-hidden="true" tabindex="-1"></a>already discussed in the context of lists:</span>
-<span id="cb71-78"><a href="#cb71-78" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-81"><a href="#cb71-81" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-82"><a href="#cb71-82" aria-hidden="true" tabindex="-1"></a>y <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">3</span>)</span>
-<span id="cb71-83"><a href="#cb71-83" aria-hidden="true" tabindex="-1"></a><span class="fu">attr</span>(y, <span class="st">"names"</span>) <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"First"</span>, <span class="st">"Second"</span>, <span class="st">"Third"</span>)</span>
-<span id="cb71-84"><a href="#cb71-84" aria-hidden="true" tabindex="-1"></a>y</span>
-<span id="cb71-85"><a href="#cb71-85" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-86"><a href="#cb71-86" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-89"><a href="#cb71-89" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-90"><a href="#cb71-90" aria-hidden="true" tabindex="-1"></a><span class="fu">attributes</span>(y)</span>
-<span id="cb71-91"><a href="#cb71-91" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-92"><a href="#cb71-92" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-93"><a href="#cb71-93" aria-hidden="true" tabindex="-1"></a>Now we can call elements by their name:</span>
-<span id="cb71-94"><a href="#cb71-94" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-97"><a href="#cb71-97" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-98"><a href="#cb71-98" aria-hidden="true" tabindex="-1"></a>y[<span class="st">"Second"</span>]</span>
-<span id="cb71-99"><a href="#cb71-99" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-100"><a href="#cb71-100" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-101"><a href="#cb71-101" aria-hidden="true" tabindex="-1"></a>But things become really interesting if you add an attribute called <span class="in">`class`</span>:</span>
-<span id="cb71-102"><a href="#cb71-102" aria-hidden="true" tabindex="-1"></a>this really transforms the data types into a new, less fundamental type. In</span>
-<span id="cb71-103"><a href="#cb71-103" aria-hidden="true" tabindex="-1"></a>fact, this is how the types we discuss below are created: smart people added,</span>
-<span id="cb71-104"><a href="#cb71-104" aria-hidden="true" tabindex="-1"></a>among other things, a class attribute to a more fundamental data type</span>
-<span id="cb71-105"><a href="#cb71-105" aria-hidden="true" tabindex="-1"></a>(<span class="in">`integer`</span> in the case of <span class="in">`factor`</span>s and <span class="in">`list`</span> in the case of <span class="in">`data.frame`</span>s).</span>
-<span id="cb71-106"><a href="#cb71-106" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-107"><a href="#cb71-107" aria-hidden="true" tabindex="-1"></a>One implication of this 'less fundamental' nature of the objects we encounter</span>
-<span id="cb71-108"><a href="#cb71-108" aria-hidden="true" tabindex="-1"></a>below is that <span class="in">`typeof()`</span> usually returns the base type. For instance, below</span>
-<span id="cb71-109"><a href="#cb71-109" aria-hidden="true" tabindex="-1"></a>we will learn about the <span class="in">`factor`</span>, a type that is built upon <span class="in">`integer`</span>.</span>
-<span id="cb71-110"><a href="#cb71-110" aria-hidden="true" tabindex="-1"></a>If we call <span class="in">`typeof()`</span> on a <span class="in">`factor`</span>, it will return the fundamental type,</span>
-<span id="cb71-111"><a href="#cb71-111" aria-hidden="true" tabindex="-1"></a>i.e. <span class="in">`integer`</span>:</span>
-<span id="cb71-112"><a href="#cb71-112" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-115"><a href="#cb71-115" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-116"><a href="#cb71-116" aria-hidden="true" tabindex="-1"></a>xx <span class="ot">&lt;-</span> <span class="fu">factor</span>(<span class="fu">c</span>(<span class="dv">1</span>,<span class="dv">2</span>))</span>
-<span id="cb71-117"><a href="#cb71-117" aria-hidden="true" tabindex="-1"></a><span class="fu">typeof</span>(xx)</span>
-<span id="cb71-118"><a href="#cb71-118" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-119"><a href="#cb71-119" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-120"><a href="#cb71-120" aria-hidden="true" tabindex="-1"></a>Fortunately, the standard test functions (<span class="in">`is.*()`</span>) usually work, so you can</span>
-<span id="cb71-121"><a href="#cb71-121" aria-hidden="true" tabindex="-1"></a>use <span class="in">`is.factor()`</span>:</span>
-<span id="cb71-122"><a href="#cb71-122" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-125"><a href="#cb71-125" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-126"><a href="#cb71-126" aria-hidden="true" tabindex="-1"></a><span class="fu">is.factor</span>(xx)</span>
+<span id="cb71-69"><a href="#cb71-69" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fl">2.0</span></span>
+<span id="cb71-70"><a href="#cb71-70" aria-hidden="true" tabindex="-1"></a><span class="fu">attr</span>(x, <span class="st">"Mood"</span>) <span class="ot">&lt;-</span> <span class="st">"Haha!"</span></span>
+<span id="cb71-71"><a href="#cb71-71" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-72"><a href="#cb71-72" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-73"><a href="#cb71-73" aria-hidden="true" tabindex="-1"></a>To retrieve attributes use <span class="in">`attributes()`</span>:</span>
+<span id="cb71-74"><a href="#cb71-74" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-77"><a href="#cb71-77" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-78"><a href="#cb71-78" aria-hidden="true" tabindex="-1"></a><span class="fu">attributes</span>(x)</span>
+<span id="cb71-79"><a href="#cb71-79" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-80"><a href="#cb71-80" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-81"><a href="#cb71-81" aria-hidden="true" tabindex="-1"></a>Sometimes, adding attributes of a particular name have more relevant</span>
+<span id="cb71-82"><a href="#cb71-82" aria-hidden="true" tabindex="-1"></a>implications.</span>
+<span id="cb71-83"><a href="#cb71-83" aria-hidden="true" tabindex="-1"></a>One useful way to use attributes, for instance, is to name the single elements</span>
+<span id="cb71-84"><a href="#cb71-84" aria-hidden="true" tabindex="-1"></a>of vectors,</span>
+<span id="cb71-85"><a href="#cb71-85" aria-hidden="true" tabindex="-1"></a>something that changes the way the objects are printed and something that we</span>
+<span id="cb71-86"><a href="#cb71-86" aria-hidden="true" tabindex="-1"></a>already discussed in the context of lists:</span>
+<span id="cb71-87"><a href="#cb71-87" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-90"><a href="#cb71-90" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-91"><a href="#cb71-91" aria-hidden="true" tabindex="-1"></a>y <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">3</span>)</span>
+<span id="cb71-92"><a href="#cb71-92" aria-hidden="true" tabindex="-1"></a><span class="fu">attr</span>(y, <span class="st">"names"</span>) <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"First"</span>, <span class="st">"Second"</span>, <span class="st">"Third"</span>)</span>
+<span id="cb71-93"><a href="#cb71-93" aria-hidden="true" tabindex="-1"></a>y</span>
+<span id="cb71-94"><a href="#cb71-94" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-95"><a href="#cb71-95" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-98"><a href="#cb71-98" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-99"><a href="#cb71-99" aria-hidden="true" tabindex="-1"></a><span class="fu">attributes</span>(y)</span>
+<span id="cb71-100"><a href="#cb71-100" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-101"><a href="#cb71-101" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-102"><a href="#cb71-102" aria-hidden="true" tabindex="-1"></a>Now we can call elements by their name:</span>
+<span id="cb71-103"><a href="#cb71-103" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-106"><a href="#cb71-106" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-107"><a href="#cb71-107" aria-hidden="true" tabindex="-1"></a>y[<span class="st">"Second"</span>]</span>
+<span id="cb71-108"><a href="#cb71-108" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-109"><a href="#cb71-109" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-110"><a href="#cb71-110" aria-hidden="true" tabindex="-1"></a>But things become really interesting if you add an attribute called <span class="in">`class`</span>:</span>
+<span id="cb71-111"><a href="#cb71-111" aria-hidden="true" tabindex="-1"></a>this really transforms the data types into a new, less fundamental type. In</span>
+<span id="cb71-112"><a href="#cb71-112" aria-hidden="true" tabindex="-1"></a>fact, this is how the types we discuss below are created: smart people added,</span>
+<span id="cb71-113"><a href="#cb71-113" aria-hidden="true" tabindex="-1"></a>among other things, a class attribute to a more fundamental data type</span>
+<span id="cb71-114"><a href="#cb71-114" aria-hidden="true" tabindex="-1"></a>(<span class="in">`integer`</span> in the case of <span class="in">`factor`</span>s and <span class="in">`list`</span> in the case of <span class="in">`data.frame`</span>s).</span>
+<span id="cb71-115"><a href="#cb71-115" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-116"><a href="#cb71-116" aria-hidden="true" tabindex="-1"></a>One implication of this 'less fundamental' nature of the objects we encounter</span>
+<span id="cb71-117"><a href="#cb71-117" aria-hidden="true" tabindex="-1"></a>below is that <span class="in">`typeof()`</span> usually returns the base type. For instance, below</span>
+<span id="cb71-118"><a href="#cb71-118" aria-hidden="true" tabindex="-1"></a>we will learn about the <span class="in">`factor`</span>, a type that is built upon <span class="in">`integer`</span>.</span>
+<span id="cb71-119"><a href="#cb71-119" aria-hidden="true" tabindex="-1"></a>If we call <span class="in">`typeof()`</span> on a <span class="in">`factor`</span>, it will return the fundamental type,</span>
+<span id="cb71-120"><a href="#cb71-120" aria-hidden="true" tabindex="-1"></a>i.e. <span class="in">`integer`</span>:</span>
+<span id="cb71-121"><a href="#cb71-121" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-124"><a href="#cb71-124" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-125"><a href="#cb71-125" aria-hidden="true" tabindex="-1"></a>xx <span class="ot">&lt;-</span> <span class="fu">factor</span>(<span class="fu">c</span>(<span class="dv">1</span>,<span class="dv">2</span>))</span>
+<span id="cb71-126"><a href="#cb71-126" aria-hidden="true" tabindex="-1"></a><span class="fu">typeof</span>(xx)</span>
 <span id="cb71-127"><a href="#cb71-127" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
 <span id="cb71-128"><a href="#cb71-128" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-129"><a href="#cb71-129" aria-hidden="true" tabindex="-1"></a>Alternatively, you can always inspect the attributes of the object to find</span>
-<span id="cb71-130"><a href="#cb71-130" aria-hidden="true" tabindex="-1"></a>out about its class:</span>
+<span id="cb71-129"><a href="#cb71-129" aria-hidden="true" tabindex="-1"></a>Fortunately, the standard test functions (<span class="in">`is.*()`</span>) usually work, so you can</span>
+<span id="cb71-130"><a href="#cb71-130" aria-hidden="true" tabindex="-1"></a>use <span class="in">`is.factor()`</span>:</span>
 <span id="cb71-131"><a href="#cb71-131" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb71-134"><a href="#cb71-134" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-135"><a href="#cb71-135" aria-hidden="true" tabindex="-1"></a><span class="fu">attributes</span>(xx)</span>
+<span id="cb71-135"><a href="#cb71-135" aria-hidden="true" tabindex="-1"></a><span class="fu">is.factor</span>(xx)</span>
 <span id="cb71-136"><a href="#cb71-136" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
 <span id="cb71-137"><a href="#cb71-137" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-138"><a href="#cb71-138" aria-hidden="true" tabindex="-1"></a>All this can be confusing at first, so it is important to keep it in mind. Once</span>
-<span id="cb71-139"><a href="#cb71-139" aria-hidden="true" tabindex="-1"></a>you wrapped your head around this, many confusing behaviors suddenly start to make</span>
-<span id="cb71-140"><a href="#cb71-140" aria-hidden="true" tabindex="-1"></a>sense, e.g. that mutating factors within a <span class="in">`data.frame`</span> can result in whole</span>
-<span id="cb71-141"><a href="#cb71-141" aria-hidden="true" tabindex="-1"></a>numbers, a phenomenon we will discuss in the context of data wrangling later.</span>
-<span id="cb71-142"><a href="#cb71-142" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-143"><a href="#cb71-143" aria-hidden="true" tabindex="-1"></a><span class="fu"># Factors {#introfactors}</span></span>
-<span id="cb71-144"><a href="#cb71-144" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-145"><a href="#cb71-145" aria-hidden="true" tabindex="-1"></a>We usually use factors to represent ordinal or categorical data.</span>
-<span id="cb71-146"><a href="#cb71-146" aria-hidden="true" tabindex="-1"></a>At first sight a factor is an atomic vector that can only take a pre-specified</span>
-<span id="cb71-147"><a href="#cb71-147" aria-hidden="true" tabindex="-1"></a>number of values, so called *levels*.</span>
-<span id="cb71-148"><a href="#cb71-148" aria-hidden="true" tabindex="-1"></a>To create a factor we use the function - surprise - <span class="in">`factor()`</span>:</span>
-<span id="cb71-149"><a href="#cb71-149" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-152"><a href="#cb71-152" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-153"><a href="#cb71-153" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"Female"</span>, <span class="st">"Male"</span>, <span class="st">"Female"</span>)</span>
-<span id="cb71-154"><a href="#cb71-154" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">factor</span>(<span class="fu">c</span>(<span class="st">"Female"</span>, <span class="st">"Male"</span>, <span class="st">"Female"</span>))</span>
-<span id="cb71-155"><a href="#cb71-155" aria-hidden="true" tabindex="-1"></a>x</span>
-<span id="cb71-156"><a href="#cb71-156" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-157"><a href="#cb71-157" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-158"><a href="#cb71-158" aria-hidden="true" tabindex="-1"></a>If we want to define levels that do not yet have any instances, we can do this</span>
-<span id="cb71-159"><a href="#cb71-159" aria-hidden="true" tabindex="-1"></a>with the optional argument <span class="in">`levels`</span>:</span>
-<span id="cb71-160"><a href="#cb71-160" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-163"><a href="#cb71-163" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-164"><a href="#cb71-164" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"Female"</span>, <span class="st">"Male"</span>, <span class="st">"Female"</span>)</span>
-<span id="cb71-165"><a href="#cb71-165" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">factor</span>(<span class="fu">c</span>(<span class="st">"Female"</span>, <span class="st">"Male"</span>, <span class="st">"Female"</span>),</span>
-<span id="cb71-166"><a href="#cb71-166" aria-hidden="true" tabindex="-1"></a>            <span class="at">levels=</span><span class="fu">c</span>(<span class="st">"Diverse"</span>,<span class="st">"Female"</span>, <span class="st">"Male"</span>))</span>
-<span id="cb71-167"><a href="#cb71-167" aria-hidden="true" tabindex="-1"></a>x</span>
-<span id="cb71-168"><a href="#cb71-168" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-138"><a href="#cb71-138" aria-hidden="true" tabindex="-1"></a>Alternatively, you can always inspect the attributes of the object to find</span>
+<span id="cb71-139"><a href="#cb71-139" aria-hidden="true" tabindex="-1"></a>out about its class:</span>
+<span id="cb71-140"><a href="#cb71-140" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-143"><a href="#cb71-143" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-144"><a href="#cb71-144" aria-hidden="true" tabindex="-1"></a><span class="fu">attributes</span>(xx)</span>
+<span id="cb71-145"><a href="#cb71-145" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-146"><a href="#cb71-146" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-147"><a href="#cb71-147" aria-hidden="true" tabindex="-1"></a>All this can be confusing at first, so it is important to keep it in mind. Once</span>
+<span id="cb71-148"><a href="#cb71-148" aria-hidden="true" tabindex="-1"></a>you wrapped your head around this, many confusing behaviors suddenly start to make</span>
+<span id="cb71-149"><a href="#cb71-149" aria-hidden="true" tabindex="-1"></a>sense, e.g. that mutating factors within a <span class="in">`data.frame`</span> can result in whole</span>
+<span id="cb71-150"><a href="#cb71-150" aria-hidden="true" tabindex="-1"></a>numbers, a phenomenon we will discuss in the context of data wrangling later.</span>
+<span id="cb71-151"><a href="#cb71-151" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-152"><a href="#cb71-152" aria-hidden="true" tabindex="-1"></a><span class="fu"># Factors {#introfactors}</span></span>
+<span id="cb71-153"><a href="#cb71-153" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-154"><a href="#cb71-154" aria-hidden="true" tabindex="-1"></a>We usually use factors to represent ordinal or categorical data.</span>
+<span id="cb71-155"><a href="#cb71-155" aria-hidden="true" tabindex="-1"></a>At first sight a factor is an atomic vector that can only take a pre-specified</span>
+<span id="cb71-156"><a href="#cb71-156" aria-hidden="true" tabindex="-1"></a>number of values, so called *levels*.</span>
+<span id="cb71-157"><a href="#cb71-157" aria-hidden="true" tabindex="-1"></a>To create a factor we use the function - surprise - <span class="in">`factor()`</span>:</span>
+<span id="cb71-158"><a href="#cb71-158" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-161"><a href="#cb71-161" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-162"><a href="#cb71-162" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"Female"</span>, <span class="st">"Male"</span>, <span class="st">"Female"</span>)</span>
+<span id="cb71-163"><a href="#cb71-163" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">factor</span>(<span class="fu">c</span>(<span class="st">"Female"</span>, <span class="st">"Male"</span>, <span class="st">"Female"</span>))</span>
+<span id="cb71-164"><a href="#cb71-164" aria-hidden="true" tabindex="-1"></a>x</span>
+<span id="cb71-165"><a href="#cb71-165" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-166"><a href="#cb71-166" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-167"><a href="#cb71-167" aria-hidden="true" tabindex="-1"></a>If we want to define levels that do not yet have any instances, we can do this</span>
+<span id="cb71-168"><a href="#cb71-168" aria-hidden="true" tabindex="-1"></a>with the optional argument <span class="in">`levels`</span>:</span>
 <span id="cb71-169"><a href="#cb71-169" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-170"><a href="#cb71-170" aria-hidden="true" tabindex="-1"></a>If we use the argument levels and also try to add values that are not included</span>
-<span id="cb71-171"><a href="#cb71-171" aria-hidden="true" tabindex="-1"></a>in the levels, these are set to <span class="in">`NA`</span>:</span>
-<span id="cb71-172"><a href="#cb71-172" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-175"><a href="#cb71-175" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-176"><a href="#cb71-176" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"Female"</span>, <span class="st">"Male"</span>, <span class="st">"Female"</span>)</span>
-<span id="cb71-177"><a href="#cb71-177" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">factor</span>(<span class="fu">c</span>(<span class="st">"Female"</span>, <span class="st">"Male"</span>, <span class="st">"Female"</span>, <span class="st">"Diverse"</span>),</span>
-<span id="cb71-178"><a href="#cb71-178" aria-hidden="true" tabindex="-1"></a>            <span class="at">levels=</span><span class="fu">c</span>(<span class="st">"Female"</span>, <span class="st">"Male"</span>))</span>
-<span id="cb71-179"><a href="#cb71-179" aria-hidden="true" tabindex="-1"></a>x</span>
-<span id="cb71-180"><a href="#cb71-180" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-172"><a href="#cb71-172" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-173"><a href="#cb71-173" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"Female"</span>, <span class="st">"Male"</span>, <span class="st">"Female"</span>)</span>
+<span id="cb71-174"><a href="#cb71-174" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">factor</span>(<span class="fu">c</span>(<span class="st">"Female"</span>, <span class="st">"Male"</span>, <span class="st">"Female"</span>),</span>
+<span id="cb71-175"><a href="#cb71-175" aria-hidden="true" tabindex="-1"></a>            <span class="at">levels=</span><span class="fu">c</span>(<span class="st">"Diverse"</span>,<span class="st">"Female"</span>, <span class="st">"Male"</span>))</span>
+<span id="cb71-176"><a href="#cb71-176" aria-hidden="true" tabindex="-1"></a>x</span>
+<span id="cb71-177"><a href="#cb71-177" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-178"><a href="#cb71-178" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-179"><a href="#cb71-179" aria-hidden="true" tabindex="-1"></a>If we use the argument levels and also try to add values that are not included</span>
+<span id="cb71-180"><a href="#cb71-180" aria-hidden="true" tabindex="-1"></a>in the levels, these are set to <span class="in">`NA`</span>:</span>
 <span id="cb71-181"><a href="#cb71-181" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-182"><a href="#cb71-182" aria-hidden="true" tabindex="-1"></a>Usually, the sequence in which we mention levels does not matter.</span>
-<span id="cb71-183"><a href="#cb71-183" aria-hidden="true" tabindex="-1"></a>In the case of ordinal data, however, the sequence becomes important.</span>
-<span id="cb71-184"><a href="#cb71-184" aria-hidden="true" tabindex="-1"></a>To consider it, we must use the argument <span class="in">`ordered`</span>:</span>
-<span id="cb71-185"><a href="#cb71-185" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-188"><a href="#cb71-188" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-189"><a href="#cb71-189" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"High"</span>, <span class="st">"High"</span>, <span class="st">"Low"</span>, <span class="st">"High"</span>)</span>
-<span id="cb71-190"><a href="#cb71-190" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">factor</span>(x,</span>
-<span id="cb71-191"><a href="#cb71-191" aria-hidden="true" tabindex="-1"></a>            <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">"Low"</span>, <span class="st">"Mid"</span>, <span class="st">"High"</span>),</span>
-<span id="cb71-192"><a href="#cb71-192" aria-hidden="true" tabindex="-1"></a>            <span class="at">ordered =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb71-193"><a href="#cb71-193" aria-hidden="true" tabindex="-1"></a>x</span>
-<span id="cb71-194"><a href="#cb71-194" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-195"><a href="#cb71-195" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-196"><a href="#cb71-196" aria-hidden="true" tabindex="-1"></a>Frequently, the elements of factors are words, i.e. objects of the type</span>
-<span id="cb71-197"><a href="#cb71-197" aria-hidden="true" tabindex="-1"></a><span class="in">`character`</span>.</span>
-<span id="cb71-198"><a href="#cb71-198" aria-hidden="true" tabindex="-1"></a>From a technical point of view, however, factors are stored as <span class="in">`integers`</span>:</span>
-<span id="cb71-199"><a href="#cb71-199" aria-hidden="true" tabindex="-1"></a>in order to save memory space, each level is assigned a whole number in the</span>
-<span id="cb71-200"><a href="#cb71-200" aria-hidden="true" tabindex="-1"></a>computer memory, which is then mapped to the actual value.</span>
-<span id="cb71-201"><a href="#cb71-201" aria-hidden="true" tabindex="-1"></a>Especially when the elements consist of large numbers or long words, this helps</span>
-<span id="cb71-202"><a href="#cb71-202" aria-hidden="true" tabindex="-1"></a>saving memory space since these expressions only have to be stored once, and</span>
-<span id="cb71-203"><a href="#cb71-203" aria-hidden="true" tabindex="-1"></a>each element of the factor is only a simple number.</span>
-<span id="cb71-204"><a href="#cb71-204" aria-hidden="true" tabindex="-1"></a>Therefore, <span class="in">`typeof()`</span> also returns <span class="in">`integer`</span> for factors:</span>
-<span id="cb71-205"><a href="#cb71-205" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-208"><a href="#cb71-208" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-209"><a href="#cb71-209" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">factor</span>(<span class="fu">c</span>(<span class="st">"Female"</span>, <span class="st">"Male"</span>, <span class="st">"Female"</span>),</span>
-<span id="cb71-210"><a href="#cb71-210" aria-hidden="true" tabindex="-1"></a>            <span class="at">levels=</span><span class="fu">c</span>(<span class="st">"Male"</span>, <span class="st">"Female"</span>, <span class="st">"Diverse"</span>))</span>
-<span id="cb71-211"><a href="#cb71-211" aria-hidden="true" tabindex="-1"></a><span class="fu">typeof</span>(x)</span>
-<span id="cb71-212"><a href="#cb71-212" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-213"><a href="#cb71-213" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-214"><a href="#cb71-214" aria-hidden="true" tabindex="-1"></a>To check whether an object is a factor we use the function <span class="in">`is.factor()`</span>:</span>
-<span id="cb71-215"><a href="#cb71-215" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-218"><a href="#cb71-218" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-219"><a href="#cb71-219" aria-hidden="true" tabindex="-1"></a><span class="fu">is.factor</span>(x)</span>
-<span id="cb71-220"><a href="#cb71-220" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-221"><a href="#cb71-221" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-222"><a href="#cb71-222" aria-hidden="true" tabindex="-1"></a>Not all operations that are defined for <span class="in">`integer`</span>s, however, also work for</span>
-<span id="cb71-223"><a href="#cb71-223" aria-hidden="true" tabindex="-1"></a><span class="in">`factor`</span>s:</span>
+<span id="cb71-184"><a href="#cb71-184" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-185"><a href="#cb71-185" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"Female"</span>, <span class="st">"Male"</span>, <span class="st">"Female"</span>)</span>
+<span id="cb71-186"><a href="#cb71-186" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">factor</span>(<span class="fu">c</span>(<span class="st">"Female"</span>, <span class="st">"Male"</span>, <span class="st">"Female"</span>, <span class="st">"Diverse"</span>),</span>
+<span id="cb71-187"><a href="#cb71-187" aria-hidden="true" tabindex="-1"></a>            <span class="at">levels=</span><span class="fu">c</span>(<span class="st">"Female"</span>, <span class="st">"Male"</span>))</span>
+<span id="cb71-188"><a href="#cb71-188" aria-hidden="true" tabindex="-1"></a>x</span>
+<span id="cb71-189"><a href="#cb71-189" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-190"><a href="#cb71-190" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-191"><a href="#cb71-191" aria-hidden="true" tabindex="-1"></a>Usually, the sequence in which we mention levels does not matter.</span>
+<span id="cb71-192"><a href="#cb71-192" aria-hidden="true" tabindex="-1"></a>In the case of ordinal data, however, the sequence becomes important.</span>
+<span id="cb71-193"><a href="#cb71-193" aria-hidden="true" tabindex="-1"></a>To consider it, we must use the argument <span class="in">`ordered`</span>:</span>
+<span id="cb71-194"><a href="#cb71-194" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-197"><a href="#cb71-197" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-198"><a href="#cb71-198" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"High"</span>, <span class="st">"High"</span>, <span class="st">"Low"</span>, <span class="st">"High"</span>)</span>
+<span id="cb71-199"><a href="#cb71-199" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">factor</span>(x,</span>
+<span id="cb71-200"><a href="#cb71-200" aria-hidden="true" tabindex="-1"></a>            <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">"Low"</span>, <span class="st">"Mid"</span>, <span class="st">"High"</span>),</span>
+<span id="cb71-201"><a href="#cb71-201" aria-hidden="true" tabindex="-1"></a>            <span class="at">ordered =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb71-202"><a href="#cb71-202" aria-hidden="true" tabindex="-1"></a>x</span>
+<span id="cb71-203"><a href="#cb71-203" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-204"><a href="#cb71-204" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-205"><a href="#cb71-205" aria-hidden="true" tabindex="-1"></a>Frequently, the elements of factors are words, i.e. objects of the type</span>
+<span id="cb71-206"><a href="#cb71-206" aria-hidden="true" tabindex="-1"></a><span class="in">`character`</span>.</span>
+<span id="cb71-207"><a href="#cb71-207" aria-hidden="true" tabindex="-1"></a>From a technical point of view, however, factors are stored as <span class="in">`integers`</span>:</span>
+<span id="cb71-208"><a href="#cb71-208" aria-hidden="true" tabindex="-1"></a>in order to save memory space, each level is assigned a whole number in the</span>
+<span id="cb71-209"><a href="#cb71-209" aria-hidden="true" tabindex="-1"></a>computer memory, which is then mapped to the actual value.</span>
+<span id="cb71-210"><a href="#cb71-210" aria-hidden="true" tabindex="-1"></a>Especially when the elements consist of large numbers or long words, this helps</span>
+<span id="cb71-211"><a href="#cb71-211" aria-hidden="true" tabindex="-1"></a>saving memory space since these expressions only have to be stored once, and</span>
+<span id="cb71-212"><a href="#cb71-212" aria-hidden="true" tabindex="-1"></a>each element of the factor is only a simple number.</span>
+<span id="cb71-213"><a href="#cb71-213" aria-hidden="true" tabindex="-1"></a>Therefore, <span class="in">`typeof()`</span> also returns <span class="in">`integer`</span> for factors:</span>
+<span id="cb71-214"><a href="#cb71-214" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-217"><a href="#cb71-217" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-218"><a href="#cb71-218" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">factor</span>(<span class="fu">c</span>(<span class="st">"Female"</span>, <span class="st">"Male"</span>, <span class="st">"Female"</span>),</span>
+<span id="cb71-219"><a href="#cb71-219" aria-hidden="true" tabindex="-1"></a>            <span class="at">levels=</span><span class="fu">c</span>(<span class="st">"Male"</span>, <span class="st">"Female"</span>, <span class="st">"Diverse"</span>))</span>
+<span id="cb71-220"><a href="#cb71-220" aria-hidden="true" tabindex="-1"></a><span class="fu">typeof</span>(x)</span>
+<span id="cb71-221"><a href="#cb71-221" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-222"><a href="#cb71-222" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-223"><a href="#cb71-223" aria-hidden="true" tabindex="-1"></a>To check whether an object is a factor we use the function <span class="in">`is.factor()`</span>:</span>
 <span id="cb71-224"><a href="#cb71-224" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb71-227"><a href="#cb71-227" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-228"><a href="#cb71-228" aria-hidden="true" tabindex="-1"></a>x[<span class="dv">1</span>] <span class="sc">+</span> x[<span class="dv">2</span>]</span>
+<span id="cb71-228"><a href="#cb71-228" aria-hidden="true" tabindex="-1"></a><span class="fu">is.factor</span>(x)</span>
 <span id="cb71-229"><a href="#cb71-229" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
 <span id="cb71-230"><a href="#cb71-230" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-231"><a href="#cb71-231" aria-hidden="true" tabindex="-1"></a>At the same time, there are some useful things we can do with factors.</span>
-<span id="cb71-232"><a href="#cb71-232" aria-hidden="true" tabindex="-1"></a>For instance, the function <span class="in">`table()`</span> gives us the absolute frequencies of the</span>
-<span id="cb71-233"><a href="#cb71-233" aria-hidden="true" tabindex="-1"></a>factor elements, a task that is very common for categorical data:</span>
-<span id="cb71-234"><a href="#cb71-234" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-237"><a href="#cb71-237" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-238"><a href="#cb71-238" aria-hidden="true" tabindex="-1"></a><span class="fu">table</span>(x)</span>
-<span id="cb71-239"><a href="#cb71-239" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-240"><a href="#cb71-240" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-241"><a href="#cb71-241" aria-hidden="true" tabindex="-1"></a><span class="fu"># Data Frames</span></span>
-<span id="cb71-242"><a href="#cb71-242" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-243"><a href="#cb71-243" aria-hidden="true" tabindex="-1"></a>The <span class="in">`data.frame`</span> is a special type of list. It is among the most widespread</span>
-<span id="cb71-244"><a href="#cb71-244" aria-hidden="true" tabindex="-1"></a>data types used in data science.</span>
-<span id="cb71-245"><a href="#cb71-245" aria-hidden="true" tabindex="-1"></a>In contrast to a normal list, all elements of a <span class="in">`data.frame`</span> must have the same</span>
-<span id="cb71-246"><a href="#cb71-246" aria-hidden="true" tabindex="-1"></a>length.</span>
-<span id="cb71-247"><a href="#cb71-247" aria-hidden="true" tabindex="-1"></a>This means that you can think of a <span class="in">`data.frame`</span> as a list arranged as a</span>
-<span id="cb71-248"><a href="#cb71-248" aria-hidden="true" tabindex="-1"></a>rectangle and represented as a table. The headings of the tables then</span>
-<span id="cb71-249"><a href="#cb71-249" aria-hidden="true" tabindex="-1"></a>correspond to the names of the vector elements of the list.</span>
-<span id="cb71-250"><a href="#cb71-250" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-251"><a href="#cb71-251" aria-hidden="true" tabindex="-1"></a>Because of the close relationship, we can create a <span class="in">`data.frame`</span> directly</span>
-<span id="cb71-252"><a href="#cb71-252" aria-hidden="true" tabindex="-1"></a>from a list by using the function <span class="in">`as.data.frame()`</span>:</span>
-<span id="cb71-253"><a href="#cb71-253" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-256"><a href="#cb71-256" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-257"><a href="#cb71-257" aria-hidden="true" tabindex="-1"></a>l_3 <span class="ot">&lt;-</span> <span class="fu">list</span>(</span>
-<span id="cb71-258"><a href="#cb71-258" aria-hidden="true" tabindex="-1"></a>  <span class="st">"a"</span> <span class="ot">=</span> <span class="dv">1</span><span class="sc">:</span><span class="dv">3</span>,</span>
-<span id="cb71-259"><a href="#cb71-259" aria-hidden="true" tabindex="-1"></a>  <span class="st">"b"</span> <span class="ot">=</span> <span class="dv">4</span><span class="sc">:</span><span class="dv">6</span>,</span>
-<span id="cb71-260"><a href="#cb71-260" aria-hidden="true" tabindex="-1"></a>  <span class="st">"c"</span> <span class="ot">=</span> <span class="dv">7</span><span class="sc">:</span><span class="dv">9</span></span>
-<span id="cb71-261"><a href="#cb71-261" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb71-262"><a href="#cb71-262" aria-hidden="true" tabindex="-1"></a>df_3 <span class="ot">&lt;-</span> <span class="fu">as.data.frame</span>(l_3)</span>
-<span id="cb71-263"><a href="#cb71-263" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-264"><a href="#cb71-264" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-265"><a href="#cb71-265" aria-hidden="true" tabindex="-1"></a>Here we might think of the names of the three vectors, <span class="in">`a`</span>, <span class="in">`b`</span> and <span class="in">`c`</span> as the</span>
-<span id="cb71-266"><a href="#cb71-266" aria-hidden="true" tabindex="-1"></a>headings of a table (representing, often, variable names), and the content of</span>
-<span id="cb71-267"><a href="#cb71-267" aria-hidden="true" tabindex="-1"></a>the vectors as the cell entries of the table:</span>
-<span id="cb71-268"><a href="#cb71-268" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-271"><a href="#cb71-271" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-272"><a href="#cb71-272" aria-hidden="true" tabindex="-1"></a>df_3</span>
-<span id="cb71-273"><a href="#cb71-273" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-274"><a href="#cb71-274" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-275"><a href="#cb71-275" aria-hidden="true" tabindex="-1"></a>The relation to <span class="in">`list`</span>s becomes obvious if we call <span class="in">`typeof()`</span>, which returns</span>
-<span id="cb71-276"><a href="#cb71-276" aria-hidden="true" tabindex="-1"></a>the underlying data type:</span>
+<span id="cb71-231"><a href="#cb71-231" aria-hidden="true" tabindex="-1"></a>Not all operations that are defined for <span class="in">`integer`</span>s, however, also work for</span>
+<span id="cb71-232"><a href="#cb71-232" aria-hidden="true" tabindex="-1"></a><span class="in">`factor`</span>s:</span>
+<span id="cb71-233"><a href="#cb71-233" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-236"><a href="#cb71-236" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-237"><a href="#cb71-237" aria-hidden="true" tabindex="-1"></a>x[<span class="dv">1</span>] <span class="sc">+</span> x[<span class="dv">2</span>]</span>
+<span id="cb71-238"><a href="#cb71-238" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-239"><a href="#cb71-239" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-240"><a href="#cb71-240" aria-hidden="true" tabindex="-1"></a>At the same time, there are some useful things we can do with factors.</span>
+<span id="cb71-241"><a href="#cb71-241" aria-hidden="true" tabindex="-1"></a>For instance, the function <span class="in">`table()`</span> gives us the absolute frequencies of the</span>
+<span id="cb71-242"><a href="#cb71-242" aria-hidden="true" tabindex="-1"></a>factor elements, a task that is very common for categorical data:</span>
+<span id="cb71-243"><a href="#cb71-243" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-246"><a href="#cb71-246" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-247"><a href="#cb71-247" aria-hidden="true" tabindex="-1"></a><span class="fu">table</span>(x)</span>
+<span id="cb71-248"><a href="#cb71-248" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-249"><a href="#cb71-249" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-250"><a href="#cb71-250" aria-hidden="true" tabindex="-1"></a><span class="fu"># Data Frames</span></span>
+<span id="cb71-251"><a href="#cb71-251" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-252"><a href="#cb71-252" aria-hidden="true" tabindex="-1"></a>The <span class="in">`data.frame`</span> is a special type of list. It is among the most widespread</span>
+<span id="cb71-253"><a href="#cb71-253" aria-hidden="true" tabindex="-1"></a>data types used in data science.</span>
+<span id="cb71-254"><a href="#cb71-254" aria-hidden="true" tabindex="-1"></a>In contrast to a normal list, all elements of a <span class="in">`data.frame`</span> must have the same</span>
+<span id="cb71-255"><a href="#cb71-255" aria-hidden="true" tabindex="-1"></a>length.</span>
+<span id="cb71-256"><a href="#cb71-256" aria-hidden="true" tabindex="-1"></a>This means that you can think of a <span class="in">`data.frame`</span> as a list arranged as a</span>
+<span id="cb71-257"><a href="#cb71-257" aria-hidden="true" tabindex="-1"></a>rectangle and represented as a table. The headings of the tables then</span>
+<span id="cb71-258"><a href="#cb71-258" aria-hidden="true" tabindex="-1"></a>correspond to the names of the vector elements of the list.</span>
+<span id="cb71-259"><a href="#cb71-259" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-260"><a href="#cb71-260" aria-hidden="true" tabindex="-1"></a>Because of the close relationship, we can create a <span class="in">`data.frame`</span> directly</span>
+<span id="cb71-261"><a href="#cb71-261" aria-hidden="true" tabindex="-1"></a>from a list by using the function <span class="in">`as.data.frame()`</span>:</span>
+<span id="cb71-262"><a href="#cb71-262" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-265"><a href="#cb71-265" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-266"><a href="#cb71-266" aria-hidden="true" tabindex="-1"></a>l_3 <span class="ot">&lt;-</span> <span class="fu">list</span>(</span>
+<span id="cb71-267"><a href="#cb71-267" aria-hidden="true" tabindex="-1"></a>  <span class="st">"a"</span> <span class="ot">=</span> <span class="dv">1</span><span class="sc">:</span><span class="dv">3</span>,</span>
+<span id="cb71-268"><a href="#cb71-268" aria-hidden="true" tabindex="-1"></a>  <span class="st">"b"</span> <span class="ot">=</span> <span class="dv">4</span><span class="sc">:</span><span class="dv">6</span>,</span>
+<span id="cb71-269"><a href="#cb71-269" aria-hidden="true" tabindex="-1"></a>  <span class="st">"c"</span> <span class="ot">=</span> <span class="dv">7</span><span class="sc">:</span><span class="dv">9</span></span>
+<span id="cb71-270"><a href="#cb71-270" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb71-271"><a href="#cb71-271" aria-hidden="true" tabindex="-1"></a>df_3 <span class="ot">&lt;-</span> <span class="fu">as.data.frame</span>(l_3)</span>
+<span id="cb71-272"><a href="#cb71-272" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-273"><a href="#cb71-273" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-274"><a href="#cb71-274" aria-hidden="true" tabindex="-1"></a>Here we might think of the names of the three vectors, <span class="in">`a`</span>, <span class="in">`b`</span> and <span class="in">`c`</span> as the</span>
+<span id="cb71-275"><a href="#cb71-275" aria-hidden="true" tabindex="-1"></a>headings of a table (representing, often, variable names), and the content of</span>
+<span id="cb71-276"><a href="#cb71-276" aria-hidden="true" tabindex="-1"></a>the vectors as the cell entries of the table:</span>
 <span id="cb71-277"><a href="#cb71-277" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb71-280"><a href="#cb71-280" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-281"><a href="#cb71-281" aria-hidden="true" tabindex="-1"></a><span class="fu">typeof</span>(df_3)</span>
+<span id="cb71-281"><a href="#cb71-281" aria-hidden="true" tabindex="-1"></a>df_3</span>
 <span id="cb71-282"><a href="#cb71-282" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
 <span id="cb71-283"><a href="#cb71-283" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-284"><a href="#cb71-284" aria-hidden="true" tabindex="-1"></a>To test whether an object is a <span class="in">`data.frame`</span> we use <span class="in">`is.data.frame`</span>:</span>
-<span id="cb71-285"><a href="#cb71-285" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-288"><a href="#cb71-288" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-289"><a href="#cb71-289" aria-hidden="true" tabindex="-1"></a><span class="fu">is.data.frame</span>(df_3)</span>
-<span id="cb71-290"><a href="#cb71-290" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-293"><a href="#cb71-293" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-294"><a href="#cb71-294" aria-hidden="true" tabindex="-1"></a><span class="fu">is.data.frame</span>(l_3)</span>
-<span id="cb71-295"><a href="#cb71-295" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-296"><a href="#cb71-296" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-297"><a href="#cb71-297" aria-hidden="true" tabindex="-1"></a>The difference to a list becomes particularly obvious in the different</span>
-<span id="cb71-298"><a href="#cb71-298" aria-hidden="true" tabindex="-1"></a>printing behavior of the two:</span>
-<span id="cb71-299"><a href="#cb71-299" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-284"><a href="#cb71-284" aria-hidden="true" tabindex="-1"></a>The relation to <span class="in">`list`</span>s becomes obvious if we call <span class="in">`typeof()`</span>, which returns</span>
+<span id="cb71-285"><a href="#cb71-285" aria-hidden="true" tabindex="-1"></a>the underlying data type:</span>
+<span id="cb71-286"><a href="#cb71-286" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-289"><a href="#cb71-289" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-290"><a href="#cb71-290" aria-hidden="true" tabindex="-1"></a><span class="fu">typeof</span>(df_3)</span>
+<span id="cb71-291"><a href="#cb71-291" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-292"><a href="#cb71-292" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-293"><a href="#cb71-293" aria-hidden="true" tabindex="-1"></a>To test whether an object is a <span class="in">`data.frame`</span> we use <span class="in">`is.data.frame`</span>:</span>
+<span id="cb71-294"><a href="#cb71-294" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-297"><a href="#cb71-297" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-298"><a href="#cb71-298" aria-hidden="true" tabindex="-1"></a><span class="fu">is.data.frame</span>(df_3)</span>
+<span id="cb71-299"><a href="#cb71-299" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
 <span id="cb71-302"><a href="#cb71-302" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-303"><a href="#cb71-303" aria-hidden="true" tabindex="-1"></a>l_3</span>
+<span id="cb71-303"><a href="#cb71-303" aria-hidden="true" tabindex="-1"></a><span class="fu">is.data.frame</span>(l_3)</span>
 <span id="cb71-304"><a href="#cb71-304" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
 <span id="cb71-305"><a href="#cb71-305" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-308"><a href="#cb71-308" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-309"><a href="#cb71-309" aria-hidden="true" tabindex="-1"></a>df_3</span>
-<span id="cb71-310"><a href="#cb71-310" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-311"><a href="#cb71-311" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-312"><a href="#cb71-312" aria-hidden="true" tabindex="-1"></a>A more direct way to create a <span class="in">`data.frame`</span> is to use the function</span>
-<span id="cb71-313"><a href="#cb71-313" aria-hidden="true" tabindex="-1"></a><span class="in">`data.frame()`</span>:</span>
+<span id="cb71-306"><a href="#cb71-306" aria-hidden="true" tabindex="-1"></a>The difference to a list becomes particularly obvious in the different</span>
+<span id="cb71-307"><a href="#cb71-307" aria-hidden="true" tabindex="-1"></a>printing behavior of the two:</span>
+<span id="cb71-308"><a href="#cb71-308" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-311"><a href="#cb71-311" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-312"><a href="#cb71-312" aria-hidden="true" tabindex="-1"></a>l_3</span>
+<span id="cb71-313"><a href="#cb71-313" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
 <span id="cb71-314"><a href="#cb71-314" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb71-317"><a href="#cb71-317" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-318"><a href="#cb71-318" aria-hidden="true" tabindex="-1"></a>df_4 <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
-<span id="cb71-319"><a href="#cb71-319" aria-hidden="true" tabindex="-1"></a>  <span class="st">"gender"</span> <span class="ot">=</span> <span class="fu">c</span>(<span class="fu">rep</span>(<span class="st">"male"</span>, <span class="dv">3</span>), <span class="fu">rep</span>(<span class="st">"female"</span>, <span class="dv">2</span>)),</span>
-<span id="cb71-320"><a href="#cb71-320" aria-hidden="true" tabindex="-1"></a>  <span class="st">"height"</span> <span class="ot">=</span> <span class="fu">c</span>(<span class="dv">189</span>, <span class="dv">175</span>, <span class="dv">180</span>, <span class="dv">166</span>, <span class="dv">150</span>)</span>
-<span id="cb71-321"><a href="#cb71-321" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb71-322"><a href="#cb71-322" aria-hidden="true" tabindex="-1"></a>df_4</span>
-<span id="cb71-323"><a href="#cb71-323" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-324"><a href="#cb71-324" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-325"><a href="#cb71-325" aria-hidden="true" tabindex="-1"></a>To extract single elements, columns or rows of a <span class="in">`data.frame`</span> we can use</span>
-<span id="cb71-326"><a href="#cb71-326" aria-hidden="true" tabindex="-1"></a><span class="in">`[`</span> and <span class="in">`[[`</span> in a similar way we used it for lists, just keeping in mind that</span>
-<span id="cb71-327"><a href="#cb71-327" aria-hidden="true" tabindex="-1"></a>we now have two dimensions to deal with, instead of only one in the case of lists.</span>
-<span id="cb71-328"><a href="#cb71-328" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-329"><a href="#cb71-329" aria-hidden="true" tabindex="-1"></a>To subset columns we can call them by name:</span>
-<span id="cb71-330"><a href="#cb71-330" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-333"><a href="#cb71-333" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-334"><a href="#cb71-334" aria-hidden="true" tabindex="-1"></a>df_4[<span class="st">"gender"</span>]</span>
-<span id="cb71-335"><a href="#cb71-335" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-336"><a href="#cb71-336" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-337"><a href="#cb71-337" aria-hidden="true" tabindex="-1"></a>The result is another <span class="in">`data.frame`</span>:</span>
-<span id="cb71-338"><a href="#cb71-338" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-341"><a href="#cb71-341" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-342"><a href="#cb71-342" aria-hidden="true" tabindex="-1"></a><span class="fu">is.data.frame</span>(df_4[<span class="st">"gender"</span>])</span>
-<span id="cb71-343"><a href="#cb71-343" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-344"><a href="#cb71-344" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-345"><a href="#cb71-345" aria-hidden="true" tabindex="-1"></a>If we want to extract the underlying atomic vector we must use <span class="in">`[[`</span>:</span>
-<span id="cb71-346"><a href="#cb71-346" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-349"><a href="#cb71-349" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-350"><a href="#cb71-350" aria-hidden="true" tabindex="-1"></a>df_4[[<span class="st">"gender"</span>]]</span>
-<span id="cb71-351"><a href="#cb71-351" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-352"><a href="#cb71-352" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-353"><a href="#cb71-353" aria-hidden="true" tabindex="-1"></a>This is also helpful to inspect the underlying data type:</span>
-<span id="cb71-354"><a href="#cb71-354" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-357"><a href="#cb71-357" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-358"><a href="#cb71-358" aria-hidden="true" tabindex="-1"></a><span class="fu">typeof</span>(df_4[[<span class="st">"gender"</span>]])</span>
-<span id="cb71-359"><a href="#cb71-359" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-360"><a href="#cb71-360" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-361"><a href="#cb71-361" aria-hidden="true" tabindex="-1"></a>Data frames can become very large, so it is often useful to get a first overview</span>
-<span id="cb71-362"><a href="#cb71-362" aria-hidden="true" tabindex="-1"></a>about what the <span class="in">`data.frame`</span> contains. The functions <span class="in">`names()`</span>, <span class="in">`dplyr::glimpse()`</span>,</span>
-<span id="cb71-363"><a href="#cb71-363" aria-hidden="true" tabindex="-1"></a><span class="in">`head()`</span>, and <span class="in">`View()`</span> are useful in this context.</span>
-<span id="cb71-364"><a href="#cb71-364" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-365"><a href="#cb71-365" aria-hidden="true" tabindex="-1"></a>The function <span class="in">`names()`</span> returns a vector with all the column names:</span>
-<span id="cb71-366"><a href="#cb71-366" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-369"><a href="#cb71-369" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-370"><a href="#cb71-370" aria-hidden="true" tabindex="-1"></a><span class="fu">names</span>(df_4)</span>
-<span id="cb71-371"><a href="#cb71-371" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-372"><a href="#cb71-372" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-373"><a href="#cb71-373" aria-hidden="true" tabindex="-1"></a><span class="at">&gt; **Hint:** For large </span><span class="in">`data.frame`</span><span class="at">s it can be useful to wrap </span><span class="in">`names()`</span><span class="at"> into </span><span class="in">`sort()`</span><span class="at">, which</span></span>
-<span id="cb71-374"><a href="#cb71-374" aria-hidden="true" tabindex="-1"></a><span class="at">sorts the resulting vector in alphabetical order.</span></span>
+<span id="cb71-318"><a href="#cb71-318" aria-hidden="true" tabindex="-1"></a>df_3</span>
+<span id="cb71-319"><a href="#cb71-319" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-320"><a href="#cb71-320" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-321"><a href="#cb71-321" aria-hidden="true" tabindex="-1"></a>A more direct way to create a <span class="in">`data.frame`</span> is to use the function</span>
+<span id="cb71-322"><a href="#cb71-322" aria-hidden="true" tabindex="-1"></a><span class="in">`data.frame()`</span>:</span>
+<span id="cb71-323"><a href="#cb71-323" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-326"><a href="#cb71-326" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-327"><a href="#cb71-327" aria-hidden="true" tabindex="-1"></a>df_4 <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
+<span id="cb71-328"><a href="#cb71-328" aria-hidden="true" tabindex="-1"></a>  <span class="st">"gender"</span> <span class="ot">=</span> <span class="fu">c</span>(<span class="fu">rep</span>(<span class="st">"male"</span>, <span class="dv">3</span>), <span class="fu">rep</span>(<span class="st">"female"</span>, <span class="dv">2</span>)),</span>
+<span id="cb71-329"><a href="#cb71-329" aria-hidden="true" tabindex="-1"></a>  <span class="st">"height"</span> <span class="ot">=</span> <span class="fu">c</span>(<span class="dv">189</span>, <span class="dv">175</span>, <span class="dv">180</span>, <span class="dv">166</span>, <span class="dv">150</span>)</span>
+<span id="cb71-330"><a href="#cb71-330" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb71-331"><a href="#cb71-331" aria-hidden="true" tabindex="-1"></a>df_4</span>
+<span id="cb71-332"><a href="#cb71-332" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-333"><a href="#cb71-333" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-334"><a href="#cb71-334" aria-hidden="true" tabindex="-1"></a>To extract single elements, columns or rows of a <span class="in">`data.frame`</span> we can use</span>
+<span id="cb71-335"><a href="#cb71-335" aria-hidden="true" tabindex="-1"></a><span class="in">`[`</span> and <span class="in">`[[`</span> in a similar way we used it for lists, just keeping in mind that</span>
+<span id="cb71-336"><a href="#cb71-336" aria-hidden="true" tabindex="-1"></a>we now have two dimensions to deal with, instead of only one in the case of lists.</span>
+<span id="cb71-337"><a href="#cb71-337" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-338"><a href="#cb71-338" aria-hidden="true" tabindex="-1"></a>To subset columns we can call them by name:</span>
+<span id="cb71-339"><a href="#cb71-339" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-342"><a href="#cb71-342" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-343"><a href="#cb71-343" aria-hidden="true" tabindex="-1"></a>df_4[<span class="st">"gender"</span>]</span>
+<span id="cb71-344"><a href="#cb71-344" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-345"><a href="#cb71-345" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-346"><a href="#cb71-346" aria-hidden="true" tabindex="-1"></a>The result is another <span class="in">`data.frame`</span>:</span>
+<span id="cb71-347"><a href="#cb71-347" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-350"><a href="#cb71-350" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-351"><a href="#cb71-351" aria-hidden="true" tabindex="-1"></a><span class="fu">is.data.frame</span>(df_4[<span class="st">"gender"</span>])</span>
+<span id="cb71-352"><a href="#cb71-352" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-353"><a href="#cb71-353" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-354"><a href="#cb71-354" aria-hidden="true" tabindex="-1"></a>If we want to extract the underlying atomic vector we must use <span class="in">`[[`</span>:</span>
+<span id="cb71-355"><a href="#cb71-355" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-358"><a href="#cb71-358" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-359"><a href="#cb71-359" aria-hidden="true" tabindex="-1"></a>df_4[[<span class="st">"gender"</span>]]</span>
+<span id="cb71-360"><a href="#cb71-360" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-361"><a href="#cb71-361" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-362"><a href="#cb71-362" aria-hidden="true" tabindex="-1"></a>This is also helpful to inspect the underlying data type:</span>
+<span id="cb71-363"><a href="#cb71-363" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-366"><a href="#cb71-366" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-367"><a href="#cb71-367" aria-hidden="true" tabindex="-1"></a><span class="fu">typeof</span>(df_4[[<span class="st">"gender"</span>]])</span>
+<span id="cb71-368"><a href="#cb71-368" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-369"><a href="#cb71-369" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-370"><a href="#cb71-370" aria-hidden="true" tabindex="-1"></a>Data frames can become very large, so it is often useful to get a first overview</span>
+<span id="cb71-371"><a href="#cb71-371" aria-hidden="true" tabindex="-1"></a>about what the <span class="in">`data.frame`</span> contains. The functions <span class="in">`names()`</span>, <span class="in">`dplyr::glimpse()`</span>,</span>
+<span id="cb71-372"><a href="#cb71-372" aria-hidden="true" tabindex="-1"></a><span class="in">`head()`</span>, and <span class="in">`View()`</span> are useful in this context.</span>
+<span id="cb71-373"><a href="#cb71-373" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-374"><a href="#cb71-374" aria-hidden="true" tabindex="-1"></a>The function <span class="in">`names()`</span> returns a vector with all the column names:</span>
 <span id="cb71-375"><a href="#cb71-375" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-376"><a href="#cb71-376" aria-hidden="true" tabindex="-1"></a>To print the first <span class="in">`n`</span> rows of a <span class="in">`data.frame`</span> use <span class="in">`head()`</span>.</span>
-<span id="cb71-377"><a href="#cb71-377" aria-hidden="true" tabindex="-1"></a>By default <span class="in">`n=5`</span>, but you can set it explicitly:</span>
-<span id="cb71-378"><a href="#cb71-378" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-381"><a href="#cb71-381" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-382"><a href="#cb71-382" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(df_4, <span class="at">n =</span> <span class="dv">2</span>)</span>
-<span id="cb71-383"><a href="#cb71-383" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-378"><a href="#cb71-378" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-379"><a href="#cb71-379" aria-hidden="true" tabindex="-1"></a><span class="fu">names</span>(df_4)</span>
+<span id="cb71-380"><a href="#cb71-380" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-381"><a href="#cb71-381" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-382"><a href="#cb71-382" aria-hidden="true" tabindex="-1"></a><span class="at">&gt; **Hint:** For large </span><span class="in">`data.frame`</span><span class="at">s it can be useful to wrap </span><span class="in">`names()`</span><span class="at"> into </span><span class="in">`sort()`</span><span class="at">, which</span></span>
+<span id="cb71-383"><a href="#cb71-383" aria-hidden="true" tabindex="-1"></a><span class="at">sorts the resulting vector in alphabetical order.</span></span>
 <span id="cb71-384"><a href="#cb71-384" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-385"><a href="#cb71-385" aria-hidden="true" tabindex="-1"></a>The package <span class="in">`dplyr`</span> provides the useful function <span class="in">`dplyr::glimpse()`</span>, which</span>
-<span id="cb71-386"><a href="#cb71-386" aria-hidden="true" tabindex="-1"></a>gives a general overview about all columns and their types:</span>
+<span id="cb71-385"><a href="#cb71-385" aria-hidden="true" tabindex="-1"></a>To print the first <span class="in">`n`</span> rows of a <span class="in">`data.frame`</span> use <span class="in">`head()`</span>.</span>
+<span id="cb71-386"><a href="#cb71-386" aria-hidden="true" tabindex="-1"></a>By default <span class="in">`n=5`</span>, but you can set it explicitly:</span>
 <span id="cb71-387"><a href="#cb71-387" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-388"><a href="#cb71-388" aria-hidden="true" tabindex="-1"></a><span class="in">```{r, eval=FALSE}</span></span>
-<span id="cb71-389"><a href="#cb71-389" aria-hidden="true" tabindex="-1"></a>dplyr<span class="sc">::</span><span class="fu">glimpse</span>(df_4)</span>
-<span id="cb71-390"><a href="#cb71-390" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-391"><a href="#cb71-391" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-392"><a href="#cb71-392" aria-hidden="true" tabindex="-1"></a>Finally, if you work within R-Studio, you can use <span class="in">`View()`</span> to get an Excel-like</span>
-<span id="cb71-393"><a href="#cb71-393" aria-hidden="true" tabindex="-1"></a>representation of your data.</span>
-<span id="cb71-394"><a href="#cb71-394" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-395"><a href="#cb71-395" aria-hidden="true" tabindex="-1"></a>As you might have guessed by now, <span class="in">`data.frame`</span>s are the classic object to</span>
-<span id="cb71-396"><a href="#cb71-396" aria-hidden="true" tabindex="-1"></a>represent read-in data.</span>
-<span id="cb71-397"><a href="#cb71-397" aria-hidden="true" tabindex="-1"></a>If, for instance, you download data on GDP in Germany from the Internet and then</span>
-<span id="cb71-398"><a href="#cb71-398" aria-hidden="true" tabindex="-1"></a>import this data into <span class="in">`R`</span>, it usually gets represented as a <span class="in">`data.frame`</span>.</span>
-<span id="cb71-399"><a href="#cb71-399" aria-hidden="true" tabindex="-1"></a>This representation then allows direct analysis and manipulation of the data.</span>
+<span id="cb71-390"><a href="#cb71-390" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-391"><a href="#cb71-391" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(df_4, <span class="at">n =</span> <span class="dv">2</span>)</span>
+<span id="cb71-392"><a href="#cb71-392" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-393"><a href="#cb71-393" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-394"><a href="#cb71-394" aria-hidden="true" tabindex="-1"></a>The package <span class="in">`dplyr`</span> provides the useful function <span class="in">`dplyr::glimpse()`</span>, which</span>
+<span id="cb71-395"><a href="#cb71-395" aria-hidden="true" tabindex="-1"></a>gives a general overview about all columns and their types:</span>
+<span id="cb71-396"><a href="#cb71-396" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-397"><a href="#cb71-397" aria-hidden="true" tabindex="-1"></a><span class="in">```{r, eval=FALSE}</span></span>
+<span id="cb71-398"><a href="#cb71-398" aria-hidden="true" tabindex="-1"></a>dplyr<span class="sc">::</span><span class="fu">glimpse</span>(df_4)</span>
+<span id="cb71-399"><a href="#cb71-399" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
 <span id="cb71-400"><a href="#cb71-400" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-401"><a href="#cb71-401" aria-hidden="true" tabindex="-1"></a>At the same time, <span class="in">`data.frame`</span>s are a very old object type, the behavior of</span>
-<span id="cb71-402"><a href="#cb71-402" aria-hidden="true" tabindex="-1"></a>which sometimes feels a bit outdated. Because of this, some authors created</span>
-<span id="cb71-403"><a href="#cb71-403" aria-hidden="true" tabindex="-1"></a>a new data type, which is built upon the <span class="in">`data.frame`</span>, but behaves slightly</span>
-<span id="cb71-404"><a href="#cb71-404" aria-hidden="true" tabindex="-1"></a>different: the <span class="in">`tibble`</span>. The tibble is made available via the package <span class="in">`tibble`</span>,</span>
-<span id="cb71-405"><a href="#cb71-405" aria-hidden="true" tabindex="-1"></a>so to use tibbles, this package has to be installed first.</span>
-<span id="cb71-406"><a href="#cb71-406" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-407"><a href="#cb71-407" aria-hidden="true" tabindex="-1"></a>You can read more about tibbles in <span class="co">[</span><span class="ot">Chapter 10 of R for Data Science</span><span class="co">](https://r4ds.had.co.nz/tibbles.html)</span>.</span>
-<span id="cb71-408"><a href="#cb71-408" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-409"><a href="#cb71-409" aria-hidden="true" tabindex="-1"></a><span class="at">&gt; **Digression: Dialects of R** As with natural languages, programming languages</span></span>
-<span id="cb71-410"><a href="#cb71-410" aria-hidden="true" tabindex="-1"></a><span class="at">feature different dialects, i.e. different ways of doing the same actions. In</span></span>
-<span id="cb71-411"><a href="#cb71-411" aria-hidden="true" tabindex="-1"></a><span class="in">`R`</span><span class="at"> this becomes particularly obvious in the context of dealing with data. Here,</span></span>
-<span id="cb71-412"><a href="#cb71-412" aria-hidden="true" tabindex="-1"></a><span class="at">the different dialects show themselves in different object types used for the</span></span>
-<span id="cb71-413"><a href="#cb71-413" aria-hidden="true" tabindex="-1"></a><span class="at">data you are working with. To the best of our knowledge, there are three main</span></span>
-<span id="cb71-414"><a href="#cb71-414" aria-hidden="true" tabindex="-1"></a><span class="at">dialects, each associated with a different focus on data representation.</span></span>
-<span id="cb71-415"><a href="#cb71-415" aria-hidden="true" tabindex="-1"></a><span class="at">The *base* dialect represents data as </span><span class="in">`data.frame`</span><span class="at">s and it is the original</span></span>
-<span id="cb71-416"><a href="#cb71-416" aria-hidden="true" tabindex="-1"></a><span class="at">approach envisioned by the </span><span class="in">`R`</span><span class="at"> developers. The *tidyverse* dialect</span></span>
-<span id="cb71-417"><a href="#cb71-417" aria-hidden="true" tabindex="-1"></a><span class="at">represents data as </span><span class="in">`tibble`</span><span class="at">s and is built around a number of different packages</span></span>
-<span id="cb71-418"><a href="#cb71-418" aria-hidden="true" tabindex="-1"></a><span class="at">summarized under the name </span><span class="co">[</span><span class="ot">tidyverse</span><span class="co">](https://www.tidyverse.org/)</span><span class="at">. It is aimed</span></span>
-<span id="cb71-419"><a href="#cb71-419" aria-hidden="true" tabindex="-1"></a><span class="at">to develop a set of packages that allow you to do all tasks commonly associated</span></span>
-<span id="cb71-420"><a href="#cb71-420" aria-hidden="true" tabindex="-1"></a><span class="at">with data science within a consistent syntax and design philosophy.</span></span>
-<span id="cb71-421"><a href="#cb71-421" aria-hidden="true" tabindex="-1"></a><span class="at">The *data.table* dialect represents data as </span><span class="in">`data.table`</span><span class="at">s, which are provided by</span></span>
-<span id="cb71-422"><a href="#cb71-422" aria-hidden="true" tabindex="-1"></a><span class="at">the package </span><span class="co">[</span><span class="ot">data.table</span><span class="co">](https://github.com/Rdatatable/data.table)</span><span class="at">. It is</span></span>
-<span id="cb71-423"><a href="#cb71-423" aria-hidden="true" tabindex="-1"></a><span class="at">designed to work with large data sets and is by far the fastest and computationally</span></span>
-<span id="cb71-424"><a href="#cb71-424" aria-hidden="true" tabindex="-1"></a><span class="at">most efficient approach to data processing.</span></span>
-<span id="cb71-425"><a href="#cb71-425" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-426"><a href="#cb71-426" aria-hidden="true" tabindex="-1"></a><span class="fu"># Digression: Matrices in R {#intro-matrix}</span></span>
-<span id="cb71-427"><a href="#cb71-427" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-428"><a href="#cb71-428" aria-hidden="true" tabindex="-1"></a>Another data type that is used frequently in many</span>
-<span id="cb71-429"><a href="#cb71-429" aria-hidden="true" tabindex="-1"></a>circumstances, especially statistics and engineering, are</span>
-<span id="cb71-430"><a href="#cb71-430" aria-hidden="true" tabindex="-1"></a>matrices. These are two-dimensional objects with rows and columns,</span>
-<span id="cb71-431"><a href="#cb71-431" aria-hidden="true" tabindex="-1"></a>each of which are atomic vectors.</span>
-<span id="cb71-432"><a href="#cb71-432" aria-hidden="true" tabindex="-1"></a>Matrices are created with the function <span class="in">`matrix()`</span>.</span>
-<span id="cb71-433"><a href="#cb71-433" aria-hidden="true" tabindex="-1"></a>This function takes as its first argument the elements of the matrix and then</span>
-<span id="cb71-434"><a href="#cb71-434" aria-hidden="true" tabindex="-1"></a>the specification of the number of rows (<span class="in">`nrow`</span>) and/or the number of</span>
-<span id="cb71-435"><a href="#cb71-435" aria-hidden="true" tabindex="-1"></a>columns (<span class="in">`ncol`</span>):</span>
+<span id="cb71-401"><a href="#cb71-401" aria-hidden="true" tabindex="-1"></a>Finally, if you work within R-Studio, you can use <span class="in">`View()`</span> to get an Excel-like</span>
+<span id="cb71-402"><a href="#cb71-402" aria-hidden="true" tabindex="-1"></a>representation of your data.</span>
+<span id="cb71-403"><a href="#cb71-403" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-404"><a href="#cb71-404" aria-hidden="true" tabindex="-1"></a>As you might have guessed by now, <span class="in">`data.frame`</span>s are the classic object to</span>
+<span id="cb71-405"><a href="#cb71-405" aria-hidden="true" tabindex="-1"></a>represent read-in data.</span>
+<span id="cb71-406"><a href="#cb71-406" aria-hidden="true" tabindex="-1"></a>If, for instance, you download data on GDP in Germany from the Internet and then</span>
+<span id="cb71-407"><a href="#cb71-407" aria-hidden="true" tabindex="-1"></a>import this data into <span class="in">`R`</span>, it usually gets represented as a <span class="in">`data.frame`</span>.</span>
+<span id="cb71-408"><a href="#cb71-408" aria-hidden="true" tabindex="-1"></a>This representation then allows direct analysis and manipulation of the data.</span>
+<span id="cb71-409"><a href="#cb71-409" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-410"><a href="#cb71-410" aria-hidden="true" tabindex="-1"></a>At the same time, <span class="in">`data.frame`</span>s are a very old object type, the behavior of</span>
+<span id="cb71-411"><a href="#cb71-411" aria-hidden="true" tabindex="-1"></a>which sometimes feels a bit outdated. Because of this, some authors created</span>
+<span id="cb71-412"><a href="#cb71-412" aria-hidden="true" tabindex="-1"></a>a new data type, which is built upon the <span class="in">`data.frame`</span>, but behaves slightly</span>
+<span id="cb71-413"><a href="#cb71-413" aria-hidden="true" tabindex="-1"></a>different: the <span class="in">`tibble`</span>. The tibble is made available via the package <span class="in">`tibble`</span>,</span>
+<span id="cb71-414"><a href="#cb71-414" aria-hidden="true" tabindex="-1"></a>so to use tibbles, this package has to be installed first.</span>
+<span id="cb71-415"><a href="#cb71-415" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-416"><a href="#cb71-416" aria-hidden="true" tabindex="-1"></a>You can read more about tibbles in <span class="co">[</span><span class="ot">Chapter 10 of R for Data Science</span><span class="co">](https://r4ds.had.co.nz/tibbles.html)</span>.</span>
+<span id="cb71-417"><a href="#cb71-417" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-418"><a href="#cb71-418" aria-hidden="true" tabindex="-1"></a><span class="at">&gt; **Digression: Dialects of R** As with natural languages, programming languages</span></span>
+<span id="cb71-419"><a href="#cb71-419" aria-hidden="true" tabindex="-1"></a><span class="at">feature different dialects, i.e. different ways of doing the same actions. In</span></span>
+<span id="cb71-420"><a href="#cb71-420" aria-hidden="true" tabindex="-1"></a><span class="in">`R`</span><span class="at"> this becomes particularly obvious in the context of dealing with data. Here,</span></span>
+<span id="cb71-421"><a href="#cb71-421" aria-hidden="true" tabindex="-1"></a><span class="at">the different dialects show themselves in different object types used for the</span></span>
+<span id="cb71-422"><a href="#cb71-422" aria-hidden="true" tabindex="-1"></a><span class="at">data you are working with. To the best of our knowledge, there are three main</span></span>
+<span id="cb71-423"><a href="#cb71-423" aria-hidden="true" tabindex="-1"></a><span class="at">dialects, each associated with a different focus on data representation.</span></span>
+<span id="cb71-424"><a href="#cb71-424" aria-hidden="true" tabindex="-1"></a><span class="at">The *base* dialect represents data as </span><span class="in">`data.frame`</span><span class="at">s and it is the original</span></span>
+<span id="cb71-425"><a href="#cb71-425" aria-hidden="true" tabindex="-1"></a><span class="at">approach envisioned by the </span><span class="in">`R`</span><span class="at"> developers. The *tidyverse* dialect</span></span>
+<span id="cb71-426"><a href="#cb71-426" aria-hidden="true" tabindex="-1"></a><span class="at">represents data as </span><span class="in">`tibble`</span><span class="at">s and is built around a number of different packages</span></span>
+<span id="cb71-427"><a href="#cb71-427" aria-hidden="true" tabindex="-1"></a><span class="at">summarized under the name </span><span class="co">[</span><span class="ot">tidyverse</span><span class="co">](https://www.tidyverse.org/)</span><span class="at">. It is aimed</span></span>
+<span id="cb71-428"><a href="#cb71-428" aria-hidden="true" tabindex="-1"></a><span class="at">to develop a set of packages that allow you to do all tasks commonly associated</span></span>
+<span id="cb71-429"><a href="#cb71-429" aria-hidden="true" tabindex="-1"></a><span class="at">with data science within a consistent syntax and design philosophy.</span></span>
+<span id="cb71-430"><a href="#cb71-430" aria-hidden="true" tabindex="-1"></a><span class="at">The *data.table* dialect represents data as </span><span class="in">`data.table`</span><span class="at">s, which are provided by</span></span>
+<span id="cb71-431"><a href="#cb71-431" aria-hidden="true" tabindex="-1"></a><span class="at">the package </span><span class="co">[</span><span class="ot">data.table</span><span class="co">](https://github.com/Rdatatable/data.table)</span><span class="at">. It is</span></span>
+<span id="cb71-432"><a href="#cb71-432" aria-hidden="true" tabindex="-1"></a><span class="at">designed to work with large data sets and is by far the fastest and computationally</span></span>
+<span id="cb71-433"><a href="#cb71-433" aria-hidden="true" tabindex="-1"></a><span class="at">most efficient approach to data processing.</span></span>
+<span id="cb71-434"><a href="#cb71-434" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-435"><a href="#cb71-435" aria-hidden="true" tabindex="-1"></a><span class="fu"># Digression: Matrices in R {#intro-matrix}</span></span>
 <span id="cb71-436"><a href="#cb71-436" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-439"><a href="#cb71-439" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-440"><a href="#cb71-440" aria-hidden="true" tabindex="-1"></a>m_1 <span class="ot">&lt;-</span> <span class="fu">matrix</span>(<span class="dv">11</span><span class="sc">:</span><span class="dv">20</span>, <span class="at">nrow =</span> <span class="dv">5</span>)</span>
-<span id="cb71-441"><a href="#cb71-441" aria-hidden="true" tabindex="-1"></a>m_1</span>
-<span id="cb71-442"><a href="#cb71-442" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-443"><a href="#cb71-443" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-444"><a href="#cb71-444" aria-hidden="true" tabindex="-1"></a>We can extract and/or substitute the rows and columns as well as</span>
-<span id="cb71-445"><a href="#cb71-445" aria-hidden="true" tabindex="-1"></a>individual values as follows:</span>
-<span id="cb71-446"><a href="#cb71-446" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-449"><a href="#cb71-449" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-450"><a href="#cb71-450" aria-hidden="true" tabindex="-1"></a>m_1[,<span class="dv">1</span>] <span class="co"># First column</span></span>
+<span id="cb71-437"><a href="#cb71-437" aria-hidden="true" tabindex="-1"></a>Another data type that is used frequently in many</span>
+<span id="cb71-438"><a href="#cb71-438" aria-hidden="true" tabindex="-1"></a>circumstances, especially statistics and engineering, are</span>
+<span id="cb71-439"><a href="#cb71-439" aria-hidden="true" tabindex="-1"></a>matrices. These are two-dimensional objects with rows and columns,</span>
+<span id="cb71-440"><a href="#cb71-440" aria-hidden="true" tabindex="-1"></a>each of which are atomic vectors.</span>
+<span id="cb71-441"><a href="#cb71-441" aria-hidden="true" tabindex="-1"></a>Matrices are created with the function <span class="in">`matrix()`</span>.</span>
+<span id="cb71-442"><a href="#cb71-442" aria-hidden="true" tabindex="-1"></a>This function takes as its first argument the elements of the matrix and then</span>
+<span id="cb71-443"><a href="#cb71-443" aria-hidden="true" tabindex="-1"></a>the specification of the number of rows (<span class="in">`nrow`</span>) and/or the number of</span>
+<span id="cb71-444"><a href="#cb71-444" aria-hidden="true" tabindex="-1"></a>columns (<span class="in">`ncol`</span>):</span>
+<span id="cb71-445"><a href="#cb71-445" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-448"><a href="#cb71-448" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-449"><a href="#cb71-449" aria-hidden="true" tabindex="-1"></a>m_1 <span class="ot">&lt;-</span> <span class="fu">matrix</span>(<span class="dv">11</span><span class="sc">:</span><span class="dv">20</span>, <span class="at">nrow =</span> <span class="dv">5</span>)</span>
+<span id="cb71-450"><a href="#cb71-450" aria-hidden="true" tabindex="-1"></a>m_1</span>
 <span id="cb71-451"><a href="#cb71-451" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
 <span id="cb71-452"><a href="#cb71-452" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-455"><a href="#cb71-455" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-456"><a href="#cb71-456" aria-hidden="true" tabindex="-1"></a>m_1[<span class="dv">1</span>,] <span class="co"># First row</span></span>
-<span id="cb71-457"><a href="#cb71-457" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-458"><a href="#cb71-458" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-461"><a href="#cb71-461" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-462"><a href="#cb71-462" aria-hidden="true" tabindex="-1"></a>m_1[<span class="dv">2</span>,<span class="dv">2</span>] <span class="co"># Element [2,2]</span></span>
-<span id="cb71-463"><a href="#cb71-463" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-464"><a href="#cb71-464" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-465"><a href="#cb71-465" aria-hidden="true" tabindex="-1"></a>To test whether an object is a matrix use <span class="in">`is.matrix()`</span>:</span>
-<span id="cb71-466"><a href="#cb71-466" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-469"><a href="#cb71-469" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb71-470"><a href="#cb71-470" aria-hidden="true" tabindex="-1"></a><span class="fu">is.matrix</span>(m_1)</span>
-<span id="cb71-471"><a href="#cb71-471" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-472"><a href="#cb71-472" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-473"><a href="#cb71-473" aria-hidden="true" tabindex="-1"></a><span class="fu"># Practice</span></span>
-<span id="cb71-474"><a href="#cb71-474" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-475"><a href="#cb71-475" aria-hidden="true" tabindex="-1"></a>The <span class="in">`ObjectTypes2`</span> exercise set in the <span class="in">`DataScienceExercises`</span> package covers the</span>
-<span id="cb71-476"><a href="#cb71-476" aria-hidden="true" tabindex="-1"></a>main concepts from this tutorial:</span>
-<span id="cb71-477"><a href="#cb71-477" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-478"><a href="#cb71-478" aria-hidden="true" tabindex="-1"></a><span class="in">```{r, eval=FALSE}</span></span>
-<span id="cb71-479"><a href="#cb71-479" aria-hidden="true" tabindex="-1"></a>learnr<span class="sc">::</span><span class="fu">run_tutorial</span>(</span>
-<span id="cb71-480"><a href="#cb71-480" aria-hidden="true" tabindex="-1"></a>  <span class="at">name =</span> <span class="st">"ObjectTypes2"</span>,</span>
-<span id="cb71-481"><a href="#cb71-481" aria-hidden="true" tabindex="-1"></a>  <span class="at">package =</span> <span class="st">"DataScienceExercises"</span>,</span>
-<span id="cb71-482"><a href="#cb71-482" aria-hidden="true" tabindex="-1"></a>  <span class="at">shiny_args =</span> <span class="fu">list</span>(<span class="st">"launch.browser"</span> <span class="ot">=</span> <span class="cn">TRUE</span>)</span>
-<span id="cb71-483"><a href="#cb71-483" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb71-484"><a href="#cb71-484" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb71-485"><a href="#cb71-485" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-486"><a href="#cb71-486" aria-hidden="true" tabindex="-1"></a>See the <span class="co">[</span><span class="ot">blog post on DataScienceExercises</span><span class="co">](../blog/2026-06-16-datascienceexercises/index.qmd)</span></span>
-<span id="cb71-487"><a href="#cb71-487" aria-hidden="true" tabindex="-1"></a>for installation instructions.</span>
-<span id="cb71-488"><a href="#cb71-488" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-489"><a href="#cb71-489" aria-hidden="true" tabindex="-1"></a><span class="fu"># Further reading</span></span>
-<span id="cb71-490"><a href="#cb71-490" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-491"><a href="#cb71-491" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="co">[</span><span class="ot">Chapter 16</span><span class="co">](https://r4ds.hadley.nz/factors)</span> in R for Data Science</span>
-<span id="cb71-492"><a href="#cb71-492" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="co">[</span><span class="ot">Chapter 10</span><span class="co">](https://r4ds.had.co.nz/tibbles.html)</span> on tibbles in R for Data Science</span>
-<span id="cb71-493"><a href="#cb71-493" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb71-494"><a href="#cb71-494" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">script</span><span class="ot"> src</span><span class="op">=</span><span class="st">"https://giscus.app/client.js"</span></span>
-<span id="cb71-495"><a href="#cb71-495" aria-hidden="true" tabindex="-1"></a><span class="ot">        data-repo</span><span class="op">=</span><span class="st">"graebnerc/research-methodology-hub"</span></span>
-<span id="cb71-496"><a href="#cb71-496" aria-hidden="true" tabindex="-1"></a><span class="ot">        data-repo-id</span><span class="op">=</span><span class="st">"R_kgDOS7J-4w"</span></span>
-<span id="cb71-497"><a href="#cb71-497" aria-hidden="true" tabindex="-1"></a><span class="ot">        data-category</span><span class="op">=</span><span class="st">"Comments"</span></span>
-<span id="cb71-498"><a href="#cb71-498" aria-hidden="true" tabindex="-1"></a><span class="ot">        data-category-id</span><span class="op">=</span><span class="st">"DIC_kwDOS7J-484C_N51"</span></span>
-<span id="cb71-499"><a href="#cb71-499" aria-hidden="true" tabindex="-1"></a><span class="ot">        data-mapping</span><span class="op">=</span><span class="st">"pathname"</span></span>
-<span id="cb71-500"><a href="#cb71-500" aria-hidden="true" tabindex="-1"></a><span class="ot">        data-strict</span><span class="op">=</span><span class="st">"0"</span></span>
-<span id="cb71-501"><a href="#cb71-501" aria-hidden="true" tabindex="-1"></a><span class="ot">        data-reactions-enabled</span><span class="op">=</span><span class="st">"1"</span></span>
-<span id="cb71-502"><a href="#cb71-502" aria-hidden="true" tabindex="-1"></a><span class="ot">        data-emit-metadata</span><span class="op">=</span><span class="st">"0"</span></span>
-<span id="cb71-503"><a href="#cb71-503" aria-hidden="true" tabindex="-1"></a><span class="ot">        data-input-position</span><span class="op">=</span><span class="st">"bottom"</span></span>
-<span id="cb71-504"><a href="#cb71-504" aria-hidden="true" tabindex="-1"></a><span class="ot">        data-theme</span><span class="op">=</span><span class="st">"preferred_color_scheme"</span></span>
-<span id="cb71-505"><a href="#cb71-505" aria-hidden="true" tabindex="-1"></a><span class="ot">        data-lang</span><span class="op">=</span><span class="st">"en"</span></span>
-<span id="cb71-506"><a href="#cb71-506" aria-hidden="true" tabindex="-1"></a><span class="ot">        crossorigin</span><span class="op">=</span><span class="st">"anonymous"</span></span>
-<span id="cb71-507"><a href="#cb71-507" aria-hidden="true" tabindex="-1"></a><span class="ot">        async</span><span class="dt">&gt;</span></span>
-<span id="cb71-508"><a href="#cb71-508" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;/</span><span class="kw">script</span><span class="dt">&gt;</span></span>
+<span id="cb71-453"><a href="#cb71-453" aria-hidden="true" tabindex="-1"></a>We can extract and/or substitute the rows and columns as well as</span>
+<span id="cb71-454"><a href="#cb71-454" aria-hidden="true" tabindex="-1"></a>individual values as follows:</span>
+<span id="cb71-455"><a href="#cb71-455" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-458"><a href="#cb71-458" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-459"><a href="#cb71-459" aria-hidden="true" tabindex="-1"></a>m_1[,<span class="dv">1</span>] <span class="co"># First column</span></span>
+<span id="cb71-460"><a href="#cb71-460" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-461"><a href="#cb71-461" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-464"><a href="#cb71-464" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-465"><a href="#cb71-465" aria-hidden="true" tabindex="-1"></a>m_1[<span class="dv">1</span>,] <span class="co"># First row</span></span>
+<span id="cb71-466"><a href="#cb71-466" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-467"><a href="#cb71-467" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-470"><a href="#cb71-470" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-471"><a href="#cb71-471" aria-hidden="true" tabindex="-1"></a>m_1[<span class="dv">2</span>,<span class="dv">2</span>] <span class="co"># Element [2,2]</span></span>
+<span id="cb71-472"><a href="#cb71-472" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-473"><a href="#cb71-473" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-474"><a href="#cb71-474" aria-hidden="true" tabindex="-1"></a>To test whether an object is a matrix use <span class="in">`is.matrix()`</span>:</span>
+<span id="cb71-475"><a href="#cb71-475" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-478"><a href="#cb71-478" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb71-479"><a href="#cb71-479" aria-hidden="true" tabindex="-1"></a><span class="fu">is.matrix</span>(m_1)</span>
+<span id="cb71-480"><a href="#cb71-480" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-481"><a href="#cb71-481" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-482"><a href="#cb71-482" aria-hidden="true" tabindex="-1"></a><span class="fu"># Practice</span></span>
+<span id="cb71-483"><a href="#cb71-483" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-484"><a href="#cb71-484" aria-hidden="true" tabindex="-1"></a>The <span class="in">`ObjectTypes2`</span> exercise set in the <span class="in">`DataScienceExercises`</span> package covers the</span>
+<span id="cb71-485"><a href="#cb71-485" aria-hidden="true" tabindex="-1"></a>main concepts from this tutorial:</span>
+<span id="cb71-486"><a href="#cb71-486" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-487"><a href="#cb71-487" aria-hidden="true" tabindex="-1"></a><span class="in">```{r, eval=FALSE}</span></span>
+<span id="cb71-488"><a href="#cb71-488" aria-hidden="true" tabindex="-1"></a>learnr<span class="sc">::</span><span class="fu">run_tutorial</span>(</span>
+<span id="cb71-489"><a href="#cb71-489" aria-hidden="true" tabindex="-1"></a>  <span class="at">name =</span> <span class="st">"ObjectTypes2"</span>,</span>
+<span id="cb71-490"><a href="#cb71-490" aria-hidden="true" tabindex="-1"></a>  <span class="at">package =</span> <span class="st">"DataScienceExercises"</span>,</span>
+<span id="cb71-491"><a href="#cb71-491" aria-hidden="true" tabindex="-1"></a>  <span class="at">shiny_args =</span> <span class="fu">list</span>(<span class="st">"launch.browser"</span> <span class="ot">=</span> <span class="cn">TRUE</span>)</span>
+<span id="cb71-492"><a href="#cb71-492" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb71-493"><a href="#cb71-493" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb71-494"><a href="#cb71-494" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-495"><a href="#cb71-495" aria-hidden="true" tabindex="-1"></a>See the <span class="co">[</span><span class="ot">blog post on DataScienceExercises</span><span class="co">](../blog/2026-06-16-datascienceexercises/index.qmd)</span></span>
+<span id="cb71-496"><a href="#cb71-496" aria-hidden="true" tabindex="-1"></a>for installation instructions.</span>
+<span id="cb71-497"><a href="#cb71-497" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-498"><a href="#cb71-498" aria-hidden="true" tabindex="-1"></a><span class="fu"># Further reading</span></span>
+<span id="cb71-499"><a href="#cb71-499" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-500"><a href="#cb71-500" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="co">[</span><span class="ot">Chapter 16</span><span class="co">](https://r4ds.hadley.nz/factors)</span> in R for Data Science</span>
+<span id="cb71-501"><a href="#cb71-501" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="co">[</span><span class="ot">Chapter 10</span><span class="co">](https://r4ds.had.co.nz/tibbles.html)</span> on tibbles in R for Data Science</span>
+<span id="cb71-502"><a href="#cb71-502" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb71-503"><a href="#cb71-503" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">script</span><span class="ot"> src</span><span class="op">=</span><span class="st">"https://giscus.app/client.js"</span></span>
+<span id="cb71-504"><a href="#cb71-504" aria-hidden="true" tabindex="-1"></a><span class="ot">        data-repo</span><span class="op">=</span><span class="st">"graebnerc/research-methodology-hub"</span></span>
+<span id="cb71-505"><a href="#cb71-505" aria-hidden="true" tabindex="-1"></a><span class="ot">        data-repo-id</span><span class="op">=</span><span class="st">"R_kgDOS7J-4w"</span></span>
+<span id="cb71-506"><a href="#cb71-506" aria-hidden="true" tabindex="-1"></a><span class="ot">        data-category</span><span class="op">=</span><span class="st">"Comments"</span></span>
+<span id="cb71-507"><a href="#cb71-507" aria-hidden="true" tabindex="-1"></a><span class="ot">        data-category-id</span><span class="op">=</span><span class="st">"DIC_kwDOS7J-484C_N51"</span></span>
+<span id="cb71-508"><a href="#cb71-508" aria-hidden="true" tabindex="-1"></a><span class="ot">        data-mapping</span><span class="op">=</span><span class="st">"pathname"</span></span>
+<span id="cb71-509"><a href="#cb71-509" aria-hidden="true" tabindex="-1"></a><span class="ot">        data-strict</span><span class="op">=</span><span class="st">"0"</span></span>
+<span id="cb71-510"><a href="#cb71-510" aria-hidden="true" tabindex="-1"></a><span class="ot">        data-reactions-enabled</span><span class="op">=</span><span class="st">"1"</span></span>
+<span id="cb71-511"><a href="#cb71-511" aria-hidden="true" tabindex="-1"></a><span class="ot">        data-emit-metadata</span><span class="op">=</span><span class="st">"0"</span></span>
+<span id="cb71-512"><a href="#cb71-512" aria-hidden="true" tabindex="-1"></a><span class="ot">        data-input-position</span><span class="op">=</span><span class="st">"bottom"</span></span>
+<span id="cb71-513"><a href="#cb71-513" aria-hidden="true" tabindex="-1"></a><span class="ot">        data-theme</span><span class="op">=</span><span class="st">"preferred_color_scheme"</span></span>
+<span id="cb71-514"><a href="#cb71-514" aria-hidden="true" tabindex="-1"></a><span class="ot">        data-lang</span><span class="op">=</span><span class="st">"en"</span></span>
+<span id="cb71-515"><a href="#cb71-515" aria-hidden="true" tabindex="-1"></a><span class="ot">        crossorigin</span><span class="op">=</span><span class="st">"anonymous"</span></span>
+<span id="cb71-516"><a href="#cb71-516" aria-hidden="true" tabindex="-1"></a><span class="ot">        async</span><span class="dt">&gt;</span></span>
+<span id="cb71-517"><a href="#cb71-517" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;/</span><span class="kw">script</span><span class="dt">&gt;</span></span>
 </code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
 </div></div></div></div></div>
 </div> <!-- /content -->

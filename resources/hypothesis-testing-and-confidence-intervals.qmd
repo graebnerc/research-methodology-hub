@@ -34,12 +34,15 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/hypothesis-testing-and-confidence-intervals
 ---
 
-::: {.callout-note collapse="true"}
-## Part of the Statistics Recap Track
-This page is the last entry in the [Statistics Recap track](../tracks/statistics-recap.qmd).
+```{=html}
+<div class="track-nav">
+  <span class="track-nav-label">Statistics Recap</span>
+  <span class="track-nav-position">Step 6 of 6</span>
+  <span class="track-nav-links">← <a href="sampling-and-inference.qmd">Sampling and Inference</a></span>
+  <a href="../tracks/statistics-recap.qmd" class="track-nav-full">View full track →</a>
+</div>
+```
 
-**Previous resource:** [Sampling and Statistical Inference](sampling-and-inference.qmd)
-:::
 
 ```{r}
 #| code-summary: "Packages used for R examples"

@@ -30,6 +30,15 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/r-object-types-i-functions
 ---
 
+```{=html}
+<div class="track-nav">
+  <span class="track-nav-label">Getting Started with R</span>
+  <span class="track-nav-position">Step 4 of 7</span>
+  <span class="track-nav-links">← <a href="first-steps-in-r.qmd">First Steps in R</a> &ensp;·&ensp; <a href="r-object-types-ii-vectors.qmd">Object Types in R II: Vectors</a> →</span>
+  <a href="../tracks/getting-started-with-r.qmd" class="track-nav-full">View full track →</a>
+</div>
+```
+
 # Video lecture {.unnumbered}
 
 ```{=html}

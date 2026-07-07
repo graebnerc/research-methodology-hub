@@ -31,14 +31,15 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/data-fundamentals
 ---
 
-::: {.callout-note collapse="true"}
-## Part of the Statistics Recap Track
-This page is part of the [Statistics Recap track](../tracks/statistics-recap.qmd).
+```{=html}
+<div class="track-nav">
+  <span class="track-nav-label">Statistics Recap</span>
+  <span class="track-nav-position">Step 2 of 6</span>
+  <span class="track-nav-links">← <a href="conceptual-foundations-of-statistics.qmd">Conceptual Foundations</a> &ensp;·&ensp; <a href="descriptive-statistics.qmd">Descriptive Statistics in R</a> →</span>
+  <a href="../tracks/statistics-recap.qmd" class="track-nav-full">View full track →</a>
+</div>
+```
 
-**Previous resource:** [Conceptual Foundations of Statistics](conceptual-foundations-of-statistics.qmd)
-
-**Next resource:** [Descriptive Statistics in R](descriptive-statistics.qmd)
-:::
 
 # Data Types and Scales of Measurement
 

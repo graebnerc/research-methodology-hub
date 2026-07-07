@@ -34,6 +34,19 @@ citation:
 knitr::opts_chunk$set(comment = "#>", warning = F, message = F)
 ```
 
+```{=html}
+<div class="track-nav">
+  <span class="track-nav-label">Getting Started with R</span>
+  <span class="track-nav-position">Step 3 of 7</span>
+  <span class="track-nav-links">
+    ← <a href="installing-r-packages.qmd">Installing R Packages</a>
+    &ensp;·&ensp;
+    <a href="r-object-types-i-functions.qmd">Object Types in R I: Functions</a> →
+  </span>
+  <a href="../tracks/getting-started-with-r.qmd" class="track-nav-full">View full track →</a>
+</div>
+```
+
 # Video lecture {.unnumbered}
 
 ```{=html}

@@ -34,6 +34,15 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/multiple-regression-categorical-interactions
 ---
 
+```{=html}
+<div class="track-nav">
+  <span class="track-nav-label">Introduction to Regression in R</span>
+  <span class="track-nav-position">Step 4 of 4</span>
+  <span class="track-nav-links">← <a href="regression-residuals-diagnostics.qmd">Regression Diagnostics</a></span>
+  <a href="../tracks/introduction-to-regression-in-r.qmd" class="track-nav-full">View full track →</a>
+</div>
+```
+
 # Introduction
 
 The [Linear Regression in R](linear-regression-r.qmd) tutorial covered simple and multiple regression with continuous predictors. Most real datasets also contain **categorical variables** — gender, region, industry, educational attainment — and ignoring them means omitting potentially important predictors or misspecifying the model.

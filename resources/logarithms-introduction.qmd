@@ -33,6 +33,15 @@ citation:
 ---
 
 
+```{=html}
+<div class="track-nav">
+  <span class="track-nav-label">Introduction to Regression in R</span>
+  <span class="track-nav-position">Step 1 of 4</span>
+  <span class="track-nav-links"><a href="linear-regression-r.qmd">Linear Regression in R</a> →</span>
+  <a href="../tracks/introduction-to-regression-in-r.qmd" class="track-nav-full">View full track →</a>
+</div>
+```
+
 ```{r}
 #| code-summary: "R Packages"
 library(tibble)

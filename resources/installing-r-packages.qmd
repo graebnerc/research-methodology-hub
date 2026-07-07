@@ -29,6 +29,15 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/installing-r-packages
 ---
 
+```{=html}
+<div class="track-nav">
+  <span class="track-nav-label">Getting Started with R</span>
+  <span class="track-nav-position">Step 2 of 7</span>
+  <span class="track-nav-links">← <a href="installing-r-and-rstudio.qmd">Installing R and RStudio</a> &ensp;·&ensp; <a href="first-steps-in-r.qmd">First Steps in R</a> →</span>
+  <a href="../tracks/getting-started-with-r.qmd" class="track-nav-full">View full track →</a>
+</div>
+```
+
 ```{r, echo=FALSE, message=FALSE}
 knitr::opts_chunk$set(out.width='90%')
 ```

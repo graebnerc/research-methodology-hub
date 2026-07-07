@@ -66,6 +66,9 @@ format:
     theme:
       - cosmo
       - assets/styles/custom.scss
+    grid:
+      sidebar-width: 0px
+      body-width: 1000px
     toc: true
     code-fold: true
     code-tools: true

@@ -34,6 +34,15 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/regression-residuals-diagnostics
 ---
 
+```{=html}
+<div class="track-nav">
+  <span class="track-nav-label">Introduction to Regression in R</span>
+  <span class="track-nav-position">Step 3 of 4</span>
+  <span class="track-nav-links">← <a href="linear-regression-r.qmd">Linear Regression in R</a> &ensp;·&ensp; <a href="multiple-regression-categorical-interactions.qmd">Categorical Variables and Interactions</a> →</span>
+  <a href="../tracks/introduction-to-regression-in-r.qmd" class="track-nav-full">View full track →</a>
+</div>
+```
+
 ```{r}
 #| code-summary: "R Packages Used"
 

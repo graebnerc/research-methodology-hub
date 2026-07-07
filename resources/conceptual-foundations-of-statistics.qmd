@@ -32,12 +32,15 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/conceptual-foundations-of-statistics
 ---
 
-::: {.callout-note collapse="true"}
-## Part of the Statistics Recap Track
-This page is the first entry in the [Statistics Recap track](../tracks/statistics-recap.qmd).
+```{=html}
+<div class="track-nav">
+  <span class="track-nav-label">Statistics Recap</span>
+  <span class="track-nav-position">Step 1 of 6</span>
+  <span class="track-nav-links"><a href="data-fundamentals.qmd">Data Fundamentals</a> →</span>
+  <a href="../tracks/statistics-recap.qmd" class="track-nav-full">View full track →</a>
+</div>
+```
 
-**Next resource:** [Data Fundamentals: Types, Scales, and Notation](data-fundamentals.qmd)
-:::
 
 ```{r}
 #| code-summary: "Packages used for R examples"

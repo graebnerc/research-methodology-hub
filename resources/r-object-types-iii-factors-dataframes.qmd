@@ -30,6 +30,15 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/r-object-types-iii-factors-dataframes
 ---
 
+```{=html}
+<div class="track-nav">
+  <span class="track-nav-label">Getting Started with R</span>
+  <span class="track-nav-position">Step 6 of 7</span>
+  <span class="track-nav-links">← <a href="r-object-types-ii-vectors.qmd">Object Types in R II: Vectors</a> &ensp;·&ensp; <a href="setting-up-an-r-project.qmd">Setting Up an R Project</a> →</span>
+  <a href="../tracks/getting-started-with-r.qmd" class="track-nav-full">View full track →</a>
+</div>
+```
+
 # Video lecture {.unnumbered}
 
 The second part of the session 4 video covers advanced object types (factors and data frames):

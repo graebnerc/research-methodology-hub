@@ -30,6 +30,15 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/setting-up-an-r-project
 ---
 
+```{=html}
+<div class="track-nav">
+  <span class="track-nav-label">Getting Started with R</span>
+  <span class="track-nav-position">Step 7 of 7</span>
+  <span class="track-nav-links">← <a href="r-object-types-iii-factors-dataframes.qmd">Object Types in R III: Factors and Data Frames</a></span>
+  <a href="../tracks/getting-started-with-r.qmd" class="track-nav-full">View full track →</a>
+</div>
+```
+
 # Introduction
 
 This tutorial is about how you set up an adequate project environment.

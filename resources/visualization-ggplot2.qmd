@@ -31,6 +31,15 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/visualization-ggplot2
 ---
 
+```{=html}
+<div class="track-nav">
+  <span class="track-nav-label">Data Workflow in R</span>
+  <span class="track-nav-position">Step 3 of 4</span>
+  <span class="track-nav-links">← <a href="data-preparation-tidyverse.qmd">Data Preparation with the Tidyverse</a> &ensp;·&ensp; <a href="getting-started-with-quarto.qmd">Getting Started with Quarto</a> →</span>
+  <a href="../tracks/data-workflow-in-r.qmd" class="track-nav-full">View full track →</a>
+</div>
+```
+
 # Video lecture {.unnumbered}
 
 ```{=html}

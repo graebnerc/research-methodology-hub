@@ -34,14 +34,15 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/probability-theory-essentials
 ---
 
-::: {.callout-note collapse="true"}
-## Part of the Statistics Recap Track
-This page is part of the [Statistics Recap track](../tracks/statistics-recap.qmd).
+```{=html}
+<div class="track-nav">
+  <span class="track-nav-label">Statistics Recap</span>
+  <span class="track-nav-position">Step 4 of 6</span>
+  <span class="track-nav-links">← <a href="descriptive-statistics.qmd">Descriptive Statistics</a> &ensp;·&ensp; <a href="sampling-and-inference.qmd">Sampling and Statistical Inference</a> →</span>
+  <a href="../tracks/statistics-recap.qmd" class="track-nav-full">View full track →</a>
+</div>
+```
 
-**Previous resource:** [Descriptive Statistics in R](descriptive-statistics.qmd)
-
-**Next resource:** [Sampling and Statistical Inference](sampling-and-inference.qmd)
-:::
 
 ```{r}
 #| code-summary: "Packages used for R examples"

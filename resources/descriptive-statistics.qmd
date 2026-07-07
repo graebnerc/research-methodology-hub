@@ -33,14 +33,15 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/descriptive-statistics
 ---
 
-::: {.callout-note collapse="true"}
-## Part of the Statistics Recap Track
-This page is part of the [Statistics Recap track](../tracks/statistics-recap.qmd).
+```{=html}
+<div class="track-nav">
+  <span class="track-nav-label">Statistics Recap</span>
+  <span class="track-nav-position">Step 3 of 6</span>
+  <span class="track-nav-links">← <a href="data-fundamentals.qmd">Data Fundamentals</a> &ensp;·&ensp; <a href="probability-theory-essentials.qmd">Probability Theory Essentials</a> →</span>
+  <a href="../tracks/statistics-recap.qmd" class="track-nav-full">View full track →</a>
+</div>
+```
 
-**Previous resource:** [Data Fundamentals: Types, Scales, and Notation](data-fundamentals.qmd)
-
-**Next resource:** [Essentials of Probability Theory for Statistics](probability-theory-essentials.qmd)
-:::
 
 ```{r}
 #| code-summary: "Packages used in R examples"

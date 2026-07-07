@@ -267,6 +267,45 @@ code:not(.sourceCode) {
 }
 
 // ===== Resource listing filter panel ===========================
+// ===== Track navigation banner =================================
+// Horizontal banner shown at the top of resource pages that belong
+// to a learning track. Always visible (not a callout, so not touched
+// by the global collapse script).
+.track-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.3rem 0.8rem;
+  background: $euf-blue-wash;
+  border-left: 4px solid $euf-blue;
+  border-radius: 0 0.3rem 0.3rem 0;
+  padding: 0.5rem 0.9rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.85rem;
+
+  .track-nav-label {
+    font-weight: 600;
+    color: $euf-blue;
+  }
+
+  .track-nav-position {
+    color: $euf-gray;
+    font-size: 0.78rem;
+  }
+
+  .track-nav-links {
+    flex: 1 1 auto;
+    color: $body-color;
+  }
+
+  .track-nav-full {
+    margin-left: auto;
+    white-space: nowrap;
+    font-size: 0.78rem;
+  }
+}
+
+// ===== Resource listing filter panel ===========================
 .listing-filter-section-title {
   font-size: 0.7rem;
   font-weight: 600;

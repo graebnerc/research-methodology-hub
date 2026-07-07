@@ -31,6 +31,15 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/data-preparation-tidyverse
 ---
 
+```{=html}
+<div class="track-nav">
+  <span class="track-nav-label">Data Workflow in R</span>
+  <span class="track-nav-position">Step 2 of 4</span>
+  <span class="track-nav-links">← <a href="importing-exporting-data.qmd">Importing and Exporting Data</a> &ensp;·&ensp; <a href="visualization-ggplot2.qmd">Visualization with ggplot2</a> →</span>
+  <a href="../tracks/data-workflow-in-r.qmd" class="track-nav-full">View full track →</a>
+</div>
+```
+
 # Video lecture {.unnumbered}
 
 ```{=html}
