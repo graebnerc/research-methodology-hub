@@ -1,0 +1,92 @@
+<script>
+(function () {
+  var LEVEL_TAGS = new Set(['BA', 'MA', 'PhD']);
+  var TYPE_TAGS  = new Set(['concept', 'tutorial', 'reading', 'exercise', 'video', 'slides']);
+
+  function section(tag) {
+    if (LEVEL_TAGS.has(tag)) return 'level';
+    if (TYPE_TAGS.has(tag))  return 'type';
+    return 'topic';
+  }
+
+  // One Set per section; AND across sections, OR within
+  var active = { topic: new Set(), level: new Set(), type: new Set() };
+
+  function hasActive() {
+    return active.topic.size > 0 || active.level.size > 0 || active.type.size > 0;
+  }
+
+  function applyFilter() {
+    var snap = {
+      topic: new Set(active.topic),
+      level: new Set(active.level),
+      type:  new Set(active.type)
+    };
+
+    Object.values(window['quarto-listings'] || {}).forEach(function (list) {
+      if (!list) return;
+      if (!hasActive()) {
+        list.filter();
+      } else {
+        list.filter(function (item) {
+          var raw = item.values().categories;
+          if (!raw) return false;
+          var cats = new Set(decodeURIComponent(atob(raw)).split(','));
+          for (var sec of ['topic', 'level', 'type']) {
+            for (var t of snap[sec]) {
+              if (!cats.has(t)) return false;
+            }
+          }
+          return true;
+        });
+      }
+    });
+
+    // Sync visual active state
+    document.querySelectorAll('.quarto-listing-category .category').forEach(function (btn) {
+      var raw = btn.getAttribute('data-category');
+      var isAll = raw === '';
+      var isActive = isAll
+        ? !hasActive()
+        : (function () {
+            var tag = decodeURIComponent(atob(raw));
+            return active[section(tag)].has(tag);
+          }());
+      btn.classList.toggle('active', isActive);
+    });
+  }
+
+  function toggle(tag) {
+    if (tag === '') {
+      active.topic.clear(); active.level.clear(); active.type.clear();
+    } else {
+      var sec = section(tag);
+      if (active[sec].has(tag)) { active[sec].delete(tag); }
+      else                      { active[sec].add(tag); }
+    }
+    applyFilter();
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    // Replace Quarto's single-select onclick handlers with multi-select
+    document.querySelectorAll('.quarto-listing-category .category').forEach(function (btn) {
+      var raw = btn.getAttribute('data-category');
+      btn.onclick = function () {
+        toggle(raw === '' ? '' : decodeURIComponent(atob(raw)));
+        return false;
+      };
+    });
+
+    // Panel title ("Filter by") also resets
+    var titleEl = document.querySelector('.quarto-listing-category-title');
+    if (titleEl) {
+      titleEl.onclick = function () { toggle(''); return false; };
+    }
+
+    // Card-badge clicks also feed the same multi-select
+    window.quartoListingCategory = function (encoded) {
+      toggle(decodeURIComponent(atob(encoded)));
+    };
+  });
+}());
+</script>

@@ -4,8 +4,8 @@ number-sections: false
 listing:
   id: resource-listing
   type: grid
-  contents: "*/*.qmd"
-  filter-ui: [title, description, author, categories]
+  contents: "*.qmd"
+  filter-ui: [title, description, categories]
   sort-ui: true
   categories: true
   sort: "date desc"
@@ -18,7 +18,7 @@ listing:
 ::: {.g-col-12 .g-col-md-8}
 The resource library is a searchable collection of individual pages covering research methods in the social sciences. Each page addresses one task or concept — working through a page takes roughly 20–40 minutes. Resources are written at BA level by default, with MA/PhD extensions where relevant.
 
-Use the filters below to browse by topic, level, or content type.
+Use the **Filter by** panel on the right to narrow the library. It has three sections: **Topics** (thematic tags such as `statistics`, `R`, or `qualitative-methods`), **Level** (`BA`, `MA`, `PhD`), and **Content type** (`tutorial`, `concept`, `exercise`, `reading`). You can also use the search bar to filter by keyword or title.
 :::
 
 ::: {.g-col-12 .g-col-md-4}

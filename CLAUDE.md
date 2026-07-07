@@ -34,7 +34,7 @@ description: ""
 author: "Claudius Gräbner-Radkowitsch"
 date: YYYY-MM-DD
 date-modified: YYYY-MM-DD
-image: ../../assets/images/placeholder.png
+image: ../assets/images/placeholder.png
 
 learning-objectives:             # MANDATORY — 2–4 bullet points, each a concrete skill or understanding
   - "Understand what tidy data is and why it matters"
@@ -53,7 +53,7 @@ citation:
   container-title: "Method and Inquiry"
   editor:
     - name: "Claudius Gräbner-Radkowitsch"
-  url: https://euf-methodology-hub.netlify.app/resources/[category]/[slug]
+  url: https://euf-methodology-hub.netlify.app/resources/[slug]
 ---
 ```
 
@@ -101,18 +101,20 @@ Default to Pattern 1. Switch to Pattern 2 only when you find yourself writing a 
 ### Tags
 Use existing tags from the taxonomy before inventing new ones. Current tags:
 
-**Thematic:** `data-cleaning`, `R`, `visualization`, `experiments`, `statistics`, `regression`, `causal-inference`, `literature-review`, `research-design`, `qualitative-methods`, `reproducibility`, `quarto`, `survey-methods`, `epistemology`, `tidyverse`, `artificial-intelligence`, `philosophy`, `logic`, `argumentation`, `mixed-methods`, `interviews`, `case-study`
+**Thematic** (go in `categories:`): `data-cleaning`, `R`, `visualization`, `experiments`, `statistics`, `regression`, `causal-inference`, `literature-review`, `research-design`, `qualitative-methods`, `reproducibility`, `quarto`, `survey-methods`, `epistemology`, `artificial-intelligence`, `philosophy`, `logic`, `argumentation`, `mixed-methods`, `interviews`, `case-study`
 
-**Content type:** `tutorial`, `video`, `slides`, `reading`, `exercise`, `concept`
+**Content type** (go in `content-type:` field, NOT in `categories:`): `tutorial`, `video`, `slides`, `reading`, `exercise`, `concept`
 
-**Level:** `BA`, `MA`, `PhD`
+**Level** (go in `level:` field, NOT in `categories:`): `BA`, `MA`, `PhD`
+
+Note: `tidyverse` has been retired as a tag — use `R` instead. The `categories:` field should contain only thematic tags; level and content-type have dedicated fields and are exposed as separate search filters.
 
 New thematic tags may be added when genuinely needed — add them to this file.
 
 ### Data files
 - **In the repo:** synthetic/self-generated data, small modified external datasets, small freely redistributable datasets
 - **On OSF (linked, not hosted):** large datasets, verbatim third-party data, datasets where acquisition is part of the learning
-- Data files live **co-located with the resource page** that uses them, in a `data/` subfolder within the resource's category folder
+- Data files live in `resources/data/` — co-located with the resource library (all pages are in `resources/`, so `resources/data/` is shared across all pages)
 - R scripts go **in the `.qmd` file as code blocks** by default; standalone `.R` files only when genuinely needed
 
 ### File naming
@@ -152,7 +154,7 @@ citation:
     - name: "Anna-Katharina Kothe"
   editor:
     - name: "Claudius Gräbner-Radkowitsch"
-  url: https://euf-methodology-hub.netlify.app/resources/[category]/[slug]
+  url: https://euf-methodology-hub.netlify.app/resources/[slug]
 ```
 
 Single-author pages need only the single-string `author:` shown in the schema above; they are unaffected by this merge.
@@ -199,16 +201,8 @@ methods-hub/
 │
 ├── resources/
 │   ├── index.qmd                 ← Quarto listing (searchable, filterable)
-│   ├── data-cleaning/
-│   │   ├── [resource].qmd
-│   │   └── data/
-│   ├── r-programming/
-│   ├── visualization/
-│   ├── experiments/
-│   ├── statistics/
-│   ├── literature-review/
-│   ├── research-design/
-│   └── [grow as needed]
+│   ├── [resource-slug].qmd       ← all resource pages live here, flat
+│   └── data/                     ← shared data folder for all resource pages
 │
 ├── tracks/
 │   ├── index.qmd
@@ -225,13 +219,7 @@ methods-hub/
     └── images/
 ```
 
-### Folder conventions for r-programming/ vs causal-inference/
-
-`r-programming/` is the folder for **implementation-first** pages — the primary purpose is to show how to do something in R. The thematic domain (regression, causal inference, visualization) is conveyed via tags, not by moving the file.
-
-`causal-inference/` is the folder for **concept-first** pages — the primary focus is a methodological or conceptual framework (e.g., DAGs, potential outcomes), with R used to illustrate. These pages would be meaningful even without any R code.
-
-A page can be in `r-programming/` and carry the `causal-inference` tag if its focus is on *implementing* a causal inference method in R. Tags govern discovery; the folder governs only physical location.
+**Flat structure rationale:** All resource pages live directly in `resources/` with no subfolders. URLs are `/resources/[slug]` — permanently tied to content identity, not to any organisational category that might change. Discovery and browsing are entirely tag-driven via the listing's filter panel.
 
 ## Deployment
 
@@ -247,12 +235,12 @@ Netlify configuration:
 
 **While writing a single page** — live preview, only that file re-renders on save:
 ```bash
-quarto preview resources/[category]/[page].qmd
+quarto preview resources/[page].qmd
 ```
 
 **After finishing a page** — render the page and update the listing:
 ```bash
-quarto render resources/[category]/[page].qmd
+quarto render resources/[page].qmd
 quarto render resources/index.qmd
 ```
 
@@ -282,7 +270,7 @@ Netlify picks up the new `_site/` immediately. No build triggered.
 - Create resource pages without the full front matter schema, including `learning-objectives`
 - Write `learning-objectives` as page descriptions rather than concrete student-facing skills ("This page covers X" is wrong; "Explain X" or "Apply X to Y" is correct)
 - Invent new tags without adding them to the taxonomy in this file
-- Put data files in a global `/data` folder — always co-locate with the resource page
+- Put data files anywhere other than `resources/data/`
 - Write course-specific content into resource pages — resource pages are general
 - Create a `courses/` folder or any course-specific pages — course sites are separate deployments
 - Duplicate content that already exists as a resource page

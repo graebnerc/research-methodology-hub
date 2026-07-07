@@ -23,6 +23,8 @@ number-sections: false
 
 Resources are written to stand on their own. Each page covers one task or concept, takes 20–40 minutes to work through, and generates its own citation so you can reference it in a course outline or research paper.
 
+Please note that this hub is a work in progress and gets updated and extended regularly. Feedback is very welcome. Please use the [Github Issue Tracker](https://github.com/graebnerc/research-methodology-hub/issues).^[This requiers a Github account. I strongly recommend having one and this would also facilitate the work for me tremendously. In case you do not have and do not want such account, please [contact Claudius](https://www.uni-flensburg.de/en/pluralist-economics/about-us) directly.]
+
 ---
 
 ## Where do you want to go?

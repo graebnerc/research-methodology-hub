@@ -80,7 +80,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-d31696e011675b5e12e5633f027f3c8c.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-dc3606978f6cbbfe9429051235e1664a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-e96e54098f165ff40189b07ec1c3b6fa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -340,6 +340,146 @@ document.addEventListener('DOMContentLoaded', function () {
     header.appendChild(btn);
   });
 });
+</script>
+<script>
+(function () {
+  var LEVEL_TAGS  = new Set(['BA', 'MA', 'PhD']);
+  var TYPE_TAGS   = new Set(['concept', 'tutorial', 'reading', 'exercise', 'video', 'slides']);
+
+  function makeHeader(text) {
+    var h = document.createElement('div');
+    h.className = 'listing-filter-section-title';
+    h.textContent = text;
+    return h;
+  }
+
+  function organise() {
+    var panel = document.querySelector('.quarto-listing-category');
+    if (!panel) return;
+
+    var title = document.querySelector('.quarto-listing-category-title');
+    if (title) title.textContent = 'Filter by';
+
+    var items = Array.from(panel.querySelectorAll('.category'));
+    var allItem    = items.filter(function (el) { return el.dataset.category === ''; });
+    var levelItems = items.filter(function (el) { return LEVEL_TAGS.has(el.textContent.trim().split(' ')[0]); });
+    var typeItems  = items.filter(function (el) { return TYPE_TAGS.has(el.textContent.trim().split(' ')[0]); });
+    var topicItems = items.filter(function (el) {
+      var tag = el.textContent.trim().split(' ')[0];
+      return el.dataset.category !== '' && !LEVEL_TAGS.has(tag) && !TYPE_TAGS.has(tag);
+    });
+
+    panel.innerHTML = '';
+    allItem.forEach(function (el) { panel.appendChild(el); });
+
+    if (topicItems.length) {
+      panel.appendChild(makeHeader('Topics'));
+      topicItems.forEach(function (el) { panel.appendChild(el); });
+    }
+    if (levelItems.length) {
+      panel.appendChild(makeHeader('Level'));
+      levelItems.forEach(function (el) { panel.appendChild(el); });
+    }
+    if (typeItems.length) {
+      panel.appendChild(makeHeader('Content type'));
+      typeItems.forEach(function (el) { panel.appendChild(el); });
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', organise);
+}());
+</script>
+<script>
+(function () {
+  var LEVEL_TAGS = new Set(['BA', 'MA', 'PhD']);
+  var TYPE_TAGS  = new Set(['concept', 'tutorial', 'reading', 'exercise', 'video', 'slides']);
+
+  function section(tag) {
+    if (LEVEL_TAGS.has(tag)) return 'level';
+    if (TYPE_TAGS.has(tag))  return 'type';
+    return 'topic';
+  }
+
+  // One Set per section; AND across sections, OR within
+  var active = { topic: new Set(), level: new Set(), type: new Set() };
+
+  function hasActive() {
+    return active.topic.size > 0 || active.level.size > 0 || active.type.size > 0;
+  }
+
+  function applyFilter() {
+    var snap = {
+      topic: new Set(active.topic),
+      level: new Set(active.level),
+      type:  new Set(active.type)
+    };
+
+    Object.values(window['quarto-listings'] || {}).forEach(function (list) {
+      if (!list) return;
+      if (!hasActive()) {
+        list.filter();
+      } else {
+        list.filter(function (item) {
+          var raw = item.values().categories;
+          if (!raw) return false;
+          var cats = new Set(decodeURIComponent(atob(raw)).split(','));
+          for (var sec of ['topic', 'level', 'type']) {
+            for (var t of snap[sec]) {
+              if (!cats.has(t)) return false;
+            }
+          }
+          return true;
+        });
+      }
+    });
+
+    // Sync visual active state
+    document.querySelectorAll('.quarto-listing-category .category').forEach(function (btn) {
+      var raw = btn.getAttribute('data-category');
+      var isAll = raw === '';
+      var isActive = isAll
+        ? !hasActive()
+        : (function () {
+            var tag = decodeURIComponent(atob(raw));
+            return active[section(tag)].has(tag);
+          }());
+      btn.classList.toggle('active', isActive);
+    });
+  }
+
+  function toggle(tag) {
+    if (tag === '') {
+      active.topic.clear(); active.level.clear(); active.type.clear();
+    } else {
+      var sec = section(tag);
+      if (active[sec].has(tag)) { active[sec].delete(tag); }
+      else                      { active[sec].add(tag); }
+    }
+    applyFilter();
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    // Replace Quarto's single-select onclick handlers with multi-select
+    document.querySelectorAll('.quarto-listing-category .category').forEach(function (btn) {
+      var raw = btn.getAttribute('data-category');
+      btn.onclick = function () {
+        toggle(raw === '' ? '' : decodeURIComponent(atob(raw)));
+        return false;
+      };
+    });
+
+    // Panel title ("Filter by") also resets
+    var titleEl = document.querySelector('.quarto-listing-category-title');
+    if (titleEl) {
+      titleEl.onclick = function () { toggle(''); return false; };
+    }
+
+    // Card-badge clicks also feed the same multi-select
+    window.quartoListingCategory = function (encoded) {
+      toggle(decodeURIComponent(atob(encoded)));
+    };
+  });
+}());
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {

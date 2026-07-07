@@ -6,7 +6,7 @@ project:
     - "about.qmd"
     - "teaching.qmd"
     - "CONTRIBUTING.md"
-    - "resources/**/*.qmd"
+    - "resources/*.qmd"
     - "tracks/**/*.qmd"
     - "blog/**/*.qmd"
 
@@ -42,39 +42,6 @@ website:
         href: https://github.com/graebnerc/research-methodology-hub
         aria-label: GitHub
 
-  sidebar:
-    - id: resources-sidebar
-      title: "Browse by Category"
-      style: "docked"
-      background: light
-      collapse-level: 1
-      contents:
-        - resources/index.qmd
-        - section: "R Programming"
-          contents:
-            - auto: resources/r-programming/*
-        - section: "Philosophy"
-          contents:
-            - auto: resources/philosophy/*
-        - section: "Qualitative Methods"
-          contents:
-            - auto: resources/qualitative-methods/*
-        - section: "Research Design"
-          contents:
-            - auto: resources/research-design/*
-        - section: "Literature Review"
-          contents:
-            - auto: resources/literature-review/*
-        - section: "Epistemology"
-          contents:
-            - auto: resources/epistemology/*
-        - section: "Causal Inference"
-          contents:
-            - auto: resources/causal-inference/*
-        - section: "Statistics"
-          contents:
-            - auto: resources/statistics/*
-
   page-footer:
     left: "© 2026 Claudius Gräbner-Radkowitsch"
     right:
@@ -106,4 +73,7 @@ format:
     highlight-style: github
     number-sections: true
     number-depth: 2
-    include-after-body: assets/scripts/collapse-callouts.html
+    include-after-body:
+      - assets/scripts/collapse-callouts.html
+      - assets/scripts/rename-categories-to-tags.html
+      - assets/scripts/multi-select-filter.html

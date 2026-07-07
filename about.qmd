@@ -10,9 +10,9 @@ The hub is designed to serve students at the BA, MA, and PhD levels. Resources a
 
 ## Editorial model
 
-The hub has a single editor: **Claudius Gräbner-Radkowitsch** (European University Flensburg / Johannes Kepler University Linz). The editor is responsible for maintaining consistency, quality, and scope across all pages.
+The hub is edited by [Claudius Gräbner-Radkowitsch](https://claudius-graebner.netlify.app/). As editor, he is responsible for maintaining consistency, quality, and scope across all pages.
 
-Future contributors who write resource pages appear as the **author** of those pages. The `editor` field on all pages remains Claudius Gräbner-Radkowitsch, reflecting editorial responsibility for the hub as a whole.
+Future contributors who write resource pages appear as the **author** of those pages. Claudius remains the `editor`, reflecting editorial responsibility for the hub as a whole.
 
 ## How to cite resources
 
@@ -26,6 +26,12 @@ You can also export citations in BibTeX or other formats from the citation block
 
 ## Independence from courses
 
-The Method and Inquiry is independent of any single course. Courses taught by Claudius Gräbner-Radkowitsch and others may link into the hub for specific resources, but the hub itself is not a course companion. Its resources are written as general-purpose references that remain useful regardless of where a student encounters them.
+The Method and Inquiry is independent of any single course. Courses taught by Claudius and others may link into the hub for specific resources, but the hub itself is not a course companion. Its resources are written as general-purpose references that remain useful regardless of where a student encounters them.
 
 See [Teaching](teaching.qmd) for an index of courses that use the hub.
+
+## Feedback and evolving character of the hub
+
+This hub is a work in progress and gets updated and extended regularly. Therefore, feedback is especially welcome. 
+I value all of your thoughts, be it praise of criticism. 
+Please use the [Github Issue Tracker](https://github.com/graebnerc/research-methodology-hub/issues) to give feedback of any sort.^[This requiers a Github account. I strongly recommend having one and this would also facilitate the work for me tremendously. In case you do not have and do not want such account, please [contact Claudius](https://www.uni-flensburg.de/en/pluralist-economics/about-us) directly.]

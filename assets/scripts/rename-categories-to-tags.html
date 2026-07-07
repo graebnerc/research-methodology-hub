@@ -1,0 +1,48 @@
+<script>
+(function () {
+  var LEVEL_TAGS  = new Set(['BA', 'MA', 'PhD']);
+  var TYPE_TAGS   = new Set(['concept', 'tutorial', 'reading', 'exercise', 'video', 'slides']);
+
+  function makeHeader(text) {
+    var h = document.createElement('div');
+    h.className = 'listing-filter-section-title';
+    h.textContent = text;
+    return h;
+  }
+
+  function organise() {
+    var panel = document.querySelector('.quarto-listing-category');
+    if (!panel) return;
+
+    var title = document.querySelector('.quarto-listing-category-title');
+    if (title) title.textContent = 'Filter by';
+
+    var items = Array.from(panel.querySelectorAll('.category'));
+    var allItem    = items.filter(function (el) { return el.dataset.category === ''; });
+    var levelItems = items.filter(function (el) { return LEVEL_TAGS.has(el.textContent.trim().split(' ')[0]); });
+    var typeItems  = items.filter(function (el) { return TYPE_TAGS.has(el.textContent.trim().split(' ')[0]); });
+    var topicItems = items.filter(function (el) {
+      var tag = el.textContent.trim().split(' ')[0];
+      return el.dataset.category !== '' && !LEVEL_TAGS.has(tag) && !TYPE_TAGS.has(tag);
+    });
+
+    panel.innerHTML = '';
+    allItem.forEach(function (el) { panel.appendChild(el); });
+
+    if (topicItems.length) {
+      panel.appendChild(makeHeader('Topics'));
+      topicItems.forEach(function (el) { panel.appendChild(el); });
+    }
+    if (levelItems.length) {
+      panel.appendChild(makeHeader('Level'));
+      levelItems.forEach(function (el) { panel.appendChild(el); });
+    }
+    if (typeItems.length) {
+      panel.appendChild(makeHeader('Content type'));
+      typeItems.forEach(function (el) { panel.appendChild(el); });
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', organise);
+}());
+</script>

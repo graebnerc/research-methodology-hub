@@ -17,7 +17,7 @@ level:
 
 listing:
   - id: related-regression-resources
-    contents: "../resources/*/*.qmd"
+    contents: "../resources/*.qmd"
     include:
       categories: [regression, R]
     type: table
@@ -52,25 +52,25 @@ The track covers *linear regression for BA-level students*. For extensions into 
 
 ## 1. Logarithms
 
-[Logarithms: A Gentle Introduction](../resources/r-programming/logarithms-introduction.qmd)
+[Logarithms: A Gentle Introduction](logarithms-introduction.qmd)
 
 Why logarithms appear so often in regression models, how to work with them in R, and how to interpret coefficients when variables are log-transformed. A short conceptual page that pays dividends in every regression you run.
 
 ## 2. Linear Regression in R
 
-[Linear Regression in R](../resources/r-programming/linear-regression-r.qmd)
+[Linear Regression in R](linear-regression-r.qmd)
 
 Fit a bivariate and multiple regression with `lm()`, interpret coefficients and R², understand what omitted variable bias means in practice, and apply log and quadratic transformations. The methodological core of this track.
 
 ## 3. Regression Diagnostics
 
-[Regression Residuals and Model Diagnostics](../resources/r-programming/regression-residuals-diagnostics.qmd)
+[Regression Residuals and Model Diagnostics](regression-residuals-diagnostics.qmd)
 
 Learn what the four standard diagnostic plots are checking, how to spot problems (non-linearity, heteroskedasticity, outliers), and what to do about them. A model that has not been diagnosed is a model that should not be trusted.
 
 ## 4. Categorical Variables and Interactions
 
-[Categorical Variables and Interaction Terms in Regression](../resources/r-programming/multiple-regression-categorical-interactions.qmd)
+[Categorical Variables and Interaction Terms in Regression](multiple-regression-categorical-interactions.qmd)
 
 Extend your regression toolkit to handle binary and multi-category predictors: how R encodes them as dummies, how to choose a reference category, and how to specify and interpret interaction terms when the relationship between two variables depends on a third.
 
