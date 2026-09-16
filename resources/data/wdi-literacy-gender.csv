@@ -1,0 +1,1326 @@
+country,iso2c,iso3c,year,status,lastupdated,LiteracyFemale,LiteracyMale,GDPpc,region,capital,longitude,latitude,income,lending
+Afghanistan,AF,AFG,2022,,2026-07-13,26.6000003814697,NA,2122.65936199211,South Asia,Kabul,69.1761,34.5228,Low income,IDA
+Afghanistan,AF,AFG,2018,,2026-07-13,NA,NA,2432.27670083336,South Asia,Kabul,69.1761,34.5228,Low income,IDA
+Afghanistan,AF,AFG,2019,,2026-07-13,NA,NA,2583.48533239877,South Asia,Kabul,69.1761,34.5228,Low income,IDA
+Afghanistan,AF,AFG,2021,,2026-07-13,22.6000003814697,52.060001373291,2144.16657002819,South Asia,Kabul,69.1761,34.5228,Low income,IDA
+Afghanistan,AF,AFG,2020,,2026-07-13,21.6729293602948,50.397282669946,2561.98176058622,South Asia,Kabul,69.1761,34.5228,Low income,IDA
+Africa Eastern and Southern,ZH,AFE,2020,,2026-07-13,67.6100006103516,78.5999984741211,3707.03361237873,Aggregates,,,,Aggregates,Aggregates
+Africa Eastern and Southern,ZH,AFE,2019,,2026-07-13,67.3499984741211,78.5199966430664,3804.53383380234,Aggregates,,,,Aggregates,Aggregates
+Africa Eastern and Southern,ZH,AFE,2018,,2026-07-13,66,77.620002746582,3727.71078455171,Aggregates,,,,Aggregates,Aggregates
+Africa Eastern and Southern,ZH,AFE,2021,,2026-07-13,67.4899978637695,78.1900024414062,4022.27765875061,Aggregates,,,,Aggregates,Aggregates
+Africa Eastern and Southern,ZH,AFE,2022,,2026-07-13,68.0100021362305,78.3399963378906,4359.59140659761,Aggregates,,,,Aggregates,Aggregates
+Africa Western and Central,ZI,AFW,2020,,2026-07-13,51.8499984741211,68.6500015258789,5423.59440539157,Aggregates,,,,Aggregates,Aggregates
+Africa Western and Central,ZI,AFW,2019,,2026-07-13,51.6300010681152,68.629997253418,5491.6879349745705,Aggregates,,,,Aggregates,Aggregates
+Africa Western and Central,ZI,AFW,2021,,2026-07-13,52.1599998474121,68.8499984741211,5702.13488630478,Aggregates,,,,Aggregates,Aggregates
+Africa Western and Central,ZI,AFW,2018,,2026-07-13,51.6500015258789,69.0599975585938,5188.36799985052,Aggregates,,,,Aggregates,Aggregates
+Africa Western and Central,ZI,AFW,2022,,2026-07-13,52.4700012207031,69.0800018310547,6232.32301367722,Aggregates,,,,Aggregates,Aggregates
+Albania,AL,ALB,2022,,2026-07-13,NA,NA,22138.4966146921,Europe & Central Asia,Tirane,19.8172,41.3317,Upper middle income,IBRD
+Albania,AL,ALB,2020,,2026-07-13,NA,NA,16287.6136733864,Europe & Central Asia,Tirane,19.8172,41.3317,Upper middle income,IBRD
+Albania,AL,ALB,2021,,2026-07-13,NA,NA,18212.794718288,Europe & Central Asia,Tirane,19.8172,41.3317,Upper middle income,IBRD
+Albania,AL,ALB,2019,,2026-07-13,NA,NA,16442.0254754945,Europe & Central Asia,Tirane,19.8172,41.3317,Upper middle income,IBRD
+Albania,AL,ALB,2018,,2026-07-13,NA,NA,15055.3473824585,Europe & Central Asia,Tirane,19.8172,41.3317,Upper middle income,IBRD
+Algeria,DZ,DZA,2019,,2026-07-13,74.2099990844727,NA,13892.5333446205,Middle East & North Africa,Algiers,3.05097,36.7397,Upper middle income,IBRD
+Algeria,DZ,DZA,2022,,2026-07-13,NA,NA,15833.5847271335,Middle East & North Africa,Algiers,3.05097,36.7397,Upper middle income,IBRD
+Algeria,DZ,DZA,2020,,2026-07-13,NA,NA,12676.5130564294,Middle East & North Africa,Algiers,3.05097,36.7397,Upper middle income,IBRD
+Algeria,DZ,DZA,2018,,2026-07-13,NA,NA,13727.1266357859,Middle East & North Africa,Algiers,3.05097,36.7397,Upper middle income,IBRD
+Algeria,DZ,DZA,2021,,2026-07-13,NA,NA,14496.8654697299,Middle East & North Africa,Algiers,3.05097,36.7397,Upper middle income,IBRD
+American Samoa,AS,ASM,2021,,2026-07-13,NA,NA,NA,East Asia & Pacific,Pago Pago,-170.691,-14.2846,High income,Not classified
+American Samoa,AS,ASM,2020,,2026-07-13,NA,NA,NA,East Asia & Pacific,Pago Pago,-170.691,-14.2846,High income,Not classified
+American Samoa,AS,ASM,2019,,2026-07-13,NA,NA,NA,East Asia & Pacific,Pago Pago,-170.691,-14.2846,High income,Not classified
+American Samoa,AS,ASM,2018,,2026-07-13,NA,NA,NA,East Asia & Pacific,Pago Pago,-170.691,-14.2846,High income,Not classified
+American Samoa,AS,ASM,2022,,2026-07-13,NA,NA,NA,East Asia & Pacific,Pago Pago,-170.691,-14.2846,High income,Not classified
+Andorra,AD,AND,2021,,2026-07-13,NA,NA,59332.2029100127,Europe & Central Asia,Andorra la Vella,1.5218,42.5075,High income,Not classified
+Andorra,AD,AND,2020,,2026-07-13,NA,NA,52095.8414004627,Europe & Central Asia,Andorra la Vella,1.5218,42.5075,High income,Not classified
+Andorra,AD,AND,2018,,2026-07-13,NA,NA,55244.6554088177,Europe & Central Asia,Andorra la Vella,1.5218,42.5075,High income,Not classified
+Andorra,AD,AND,2019,,2026-07-13,NA,NA,57475.0692842215,Europe & Central Asia,Andorra la Vella,1.5218,42.5075,High income,Not classified
+Andorra,AD,AND,2022,,2026-07-13,NA,NA,68459.2247863103,Europe & Central Asia,Andorra la Vella,1.5218,42.5075,High income,Not classified
+Angola,AO,AGO,2018,,2026-07-13,NA,NA,8370.22875787099,Sub-Saharan Africa,Luanda,13.242,-8.81155,Lower middle income,IBRD
+Angola,AO,AGO,2022,,2026-07-13,NA,NA,9373.4083091956,Sub-Saharan Africa,Luanda,13.242,-8.81155,Lower middle income,IBRD
+Angola,AO,AGO,2021,,2026-07-13,NA,NA,8720.18768742123,Sub-Saharan Africa,Luanda,13.242,-8.81155,Lower middle income,IBRD
+Angola,AO,AGO,2020,,2026-07-13,NA,NA,7782.15153413853,Sub-Saharan Africa,Luanda,13.242,-8.81155,Lower middle income,IBRD
+Angola,AO,AGO,2019,,2026-07-13,NA,NA,8621.65930812477,Sub-Saharan Africa,Luanda,13.242,-8.81155,Lower middle income,IBRD
+Antigua and Barbuda,AG,ATG,2020,,2026-07-13,NA,NA,22370.0918693813,Latin America & Caribbean,Saint John's,-61.8456,17.1175,High income,IBRD
+Antigua and Barbuda,AG,ATG,2019,,2026-07-13,NA,NA,26550.589844733,Latin America & Caribbean,Saint John's,-61.8456,17.1175,High income,IBRD
+Antigua and Barbuda,AG,ATG,2018,,2026-07-13,NA,NA,24524.2137953887,Latin America & Caribbean,Saint John's,-61.8456,17.1175,High income,IBRD
+Antigua and Barbuda,AG,ATG,2022,,2026-07-13,NA,NA,29761.8058055292,Latin America & Caribbean,Saint John's,-61.8456,17.1175,High income,IBRD
+Antigua and Barbuda,AG,ATG,2021,,2026-07-13,NA,NA,25745.4958067746,Latin America & Caribbean,Saint John's,-61.8456,17.1175,High income,IBRD
+Arab World,1A,ARB,2020,,2026-07-13,70,84.4400024414062,14338.4686513157,Aggregates,,,,Aggregates,Aggregates
+Arab World,1A,ARB,2018,,2026-07-13,69.0299987792969,84.0199966430664,15578.8139057756,Aggregates,,,,Aggregates,Aggregates
+Arab World,1A,ARB,2019,,2026-07-13,69.4800033569336,84.129997253418,15767.3970459926,Aggregates,,,,Aggregates,Aggregates
+Arab World,1A,ARB,2021,,2026-07-13,70.4400024414062,84.6600036621094,16056.1999979133,Aggregates,,,,Aggregates,Aggregates
+Arab World,1A,ARB,2022,,2026-07-13,70.9899978637695,84.9400024414062,17982.9465916669,Aggregates,,,,Aggregates,Aggregates
+Argentina,AR,ARG,2018,,2026-07-13,NA,NA,24410.3919063335,Latin America & Caribbean,Buenos Aires,-58.4173,-34.6118,Upper middle income,IBRD
+Argentina,AR,ARG,2019,,2026-07-13,NA,NA,23516.826198088602,Latin America & Caribbean,Buenos Aires,-58.4173,-34.6118,Upper middle income,IBRD
+Argentina,AR,ARG,2022,,2026-07-13,NA,NA,29804.0832363731,Latin America & Caribbean,Buenos Aires,-58.4173,-34.6118,Upper middle income,IBRD
+Argentina,AR,ARG,2020,,2026-07-13,99.1600036621094,99.129997253418,22393.3479575353,Latin America & Caribbean,Buenos Aires,-58.4173,-34.6118,Upper middle income,IBRD
+Argentina,AR,ARG,2021,,2026-07-13,NA,NA,26300.274261175,Latin America & Caribbean,Buenos Aires,-58.4173,-34.6118,Upper middle income,IBRD
+Armenia,AM,ARM,2021,,2026-07-13,NA,NA,15921.705281964,Europe & Central Asia,Yerevan,44.509,40.1596,Upper middle income,IBRD
+Armenia,AM,ARM,2022,,2026-07-13,99.9000015258789,99.7300033569336,19158.3333506542,Europe & Central Asia,Yerevan,44.509,40.1596,Upper middle income,IBRD
+Armenia,AM,ARM,2018,,2026-07-13,100,100,12877.4937543553,Europe & Central Asia,Yerevan,44.509,40.1596,Upper middle income,IBRD
+Armenia,AM,ARM,2019,,2026-07-13,100,100,14975.7539538157,Europe & Central Asia,Yerevan,44.509,40.1596,Upper middle income,IBRD
+Armenia,AM,ARM,2020,,2026-07-13,99.7399978637695,99.8399963378906,14706.3173043422,Europe & Central Asia,Yerevan,44.509,40.1596,Upper middle income,IBRD
+Aruba,AW,ABW,2022,,2026-07-13,NA,NA,41863.2739964163,Latin America & Caribbean,Oranjestad,-70.0167,12.5167,High income,Not classified
+Aruba,AW,ABW,2019,,2026-07-13,NA,NA,38554.7167828184,Latin America & Caribbean,Oranjestad,-70.0167,12.5167,High income,Not classified
+Aruba,AW,ABW,2020,,2026-07-13,NA,NA,28733.6045108643,Latin America & Caribbean,Oranjestad,-70.0167,12.5167,High income,Not classified
+Aruba,AW,ABW,2018,,2026-07-13,NA,NA,39287.0597126122,Latin America & Caribbean,Oranjestad,-70.0167,12.5167,High income,Not classified
+Aruba,AW,ABW,2021,,2026-07-13,NA,NA,35207.1709088639,Latin America & Caribbean,Oranjestad,-70.0167,12.5167,High income,Not classified
+Australia,AU,AUS,2018,,2026-07-13,NA,NA,50371.233830782,East Asia & Pacific,Canberra,149.129,-35.282,High income,Not classified
+Australia,AU,AUS,2021,,2026-07-13,NA,NA,58327.4146842325,East Asia & Pacific,Canberra,149.129,-35.282,High income,Not classified
+Australia,AU,AUS,2019,,2026-07-13,NA,NA,52885.8313816377,East Asia & Pacific,Canberra,149.129,-35.282,High income,Not classified
+Australia,AU,AUS,2022,,2026-07-13,NA,NA,66103.1797066957,East Asia & Pacific,Canberra,149.129,-35.282,High income,Not classified
+Australia,AU,AUS,2020,,2026-07-13,NA,NA,54184.1614486854,East Asia & Pacific,Canberra,149.129,-35.282,High income,Not classified
+Austria,AT,AUT,2020,,2026-07-13,NA,NA,58523.0337816246,Europe & Central Asia,Vienna,16.3798,48.2201,High income,Not classified
+Austria,AT,AUT,2022,,2026-07-13,NA,NA,72286.6352565355,Europe & Central Asia,Vienna,16.3798,48.2201,High income,Not classified
+Austria,AT,AUT,2019,,2026-07-13,NA,NA,60354.9279422121,Europe & Central Asia,Vienna,16.3798,48.2201,High income,Not classified
+Austria,AT,AUT,2021,,2026-07-13,NA,NA,62968.8538770186,Europe & Central Asia,Vienna,16.3798,48.2201,High income,Not classified
+Austria,AT,AUT,2018,,2026-07-13,NA,NA,56636.4953030542,Europe & Central Asia,Vienna,16.3798,48.2201,High income,Not classified
+Azerbaijan,AZ,AZE,2019,,2026-07-13,99.7300033569336,99.870002746582,16675.3179361558,Europe & Central Asia,Baku,49.8932,40.3834,Upper middle income,IBRD
+Azerbaijan,AZ,AZE,2018,,2026-07-13,NA,NA,15282.9995232298,Europe & Central Asia,Baku,49.8932,40.3834,Upper middle income,IBRD
+Azerbaijan,AZ,AZE,2022,,2026-07-13,NA,NA,22548.5145929929,Europe & Central Asia,Baku,49.8932,40.3834,Upper middle income,IBRD
+Azerbaijan,AZ,AZE,2021,,2026-07-13,NA,NA,20111.3756952109,Europe & Central Asia,Baku,49.8932,40.3834,Upper middle income,IBRD
+Azerbaijan,AZ,AZE,2020,,2026-07-13,NA,NA,15163.5703327282,Europe & Central Asia,Baku,49.8932,40.3834,Upper middle income,IBRD
+"Bahamas, The",BS,BHS,2019,,2026-07-13,NA,NA,36116.0002025353,Latin America & Caribbean,Nassau,-77.339,25.0661,High income,Not classified
+"Bahamas, The",BS,BHS,2020,,2026-07-13,NA,NA,27204.625909518,Latin America & Caribbean,Nassau,-77.339,25.0661,High income,Not classified
+"Bahamas, The",BS,BHS,2022,,2026-07-13,NA,NA,36785.570331727104,Latin America & Caribbean,Nassau,-77.339,25.0661,High income,Not classified
+"Bahamas, The",BS,BHS,2021,,2026-07-13,NA,NA,31064.6822166194,Latin America & Caribbean,Nassau,-77.339,25.0661,High income,Not classified
+"Bahamas, The",BS,BHS,2018,,2026-07-13,NA,NA,35227.7619063243,Latin America & Caribbean,Nassau,-77.339,25.0661,High income,Not classified
+Bahrain,BH,BHR,2022,,2026-07-13,96.1100006103516,98.8300018310547,61667.8791526737,Middle East & North Africa,Manama,50.5354,26.1921,High income,Not classified
+Bahrain,BH,BHR,2021,,2026-07-13,NA,NA,54954.6757895532,Middle East & North Africa,Manama,50.5354,26.1921,High income,Not classified
+Bahrain,BH,BHR,2020,,2026-07-13,NA,NA,53436.0316999712,Middle East & North Africa,Manama,50.5354,26.1921,High income,Not classified
+Bahrain,BH,BHR,2019,,2026-07-13,NA,NA,56599.5214364411,Middle East & North Africa,Manama,50.5354,26.1921,High income,Not classified
+Bahrain,BH,BHR,2018,,2026-07-13,NA,NA,51993.1307818652,Middle East & North Africa,Manama,50.5354,26.1921,High income,Not classified
+Bangladesh,BD,BGD,2022,,2026-07-13,76.5400009155273,81.3899993896484,8449.2097793137309,South Asia,Dhaka,90.4113,23.7055,Lower middle income,IDA
+Bangladesh,BD,BGD,2018,,2026-07-13,71.1800003051758,76.6699981689453,5490.15881865179,South Asia,Dhaka,90.4113,23.7055,Lower middle income,IDA
+Bangladesh,BD,BGD,2019,,2026-07-13,71.9499969482422,77.4400024414062,6047.12401504125,South Asia,Dhaka,90.4113,23.7055,Lower middle income,IDA
+Bangladesh,BD,BGD,2021,,2026-07-13,73.6399993896484,79.2099990844727,7441.06913961254,South Asia,Dhaka,90.4113,23.7055,Lower middle income,IDA
+Bangladesh,BD,BGD,2020,,2026-07-13,72,77.8199996948242,6640.58437331062,South Asia,Dhaka,90.4113,23.7055,Lower middle income,IDA
+Barbados,BB,BRB,2019,,2026-07-13,NA,NA,19986.8728665755,Latin America & Caribbean,Bridgetown,-59.6105,13.0935,High income,IBRD
+Barbados,BB,BRB,2022,,2026-07-13,NA,NA,21952.2087434223,Latin America & Caribbean,Bridgetown,-59.6105,13.0935,High income,IBRD
+Barbados,BB,BRB,2021,,2026-07-13,NA,NA,17686.7469386289,Latin America & Caribbean,Bridgetown,-59.6105,13.0935,High income,IBRD
+Barbados,BB,BRB,2020,,2026-07-13,NA,NA,16543.717996277,Latin America & Caribbean,Bridgetown,-59.6105,13.0935,High income,IBRD
+Barbados,BB,BRB,2018,,2026-07-13,NA,NA,19774.263591082,Latin America & Caribbean,Bridgetown,-59.6105,13.0935,High income,IBRD
+Belarus,BY,BLR,2019,,2026-07-13,99.879997253418,99.870002746582,22301.5932411839,Europe & Central Asia,Minsk,27.5766,53.9678,Upper middle income,IBRD
+Belarus,BY,BLR,2020,,2026-07-13,NA,NA,24872.3066744528,Europe & Central Asia,Minsk,27.5766,53.9678,Upper middle income,IBRD
+Belarus,BY,BLR,2021,,2026-07-13,NA,NA,27611.1801135157,Europe & Central Asia,Minsk,27.5766,53.9678,Upper middle income,IBRD
+Belarus,BY,BLR,2022,,2026-07-13,NA,NA,28424.9893656867,Europe & Central Asia,Minsk,27.5766,53.9678,Upper middle income,IBRD
+Belarus,BY,BLR,2018,,2026-07-13,NA,NA,20025.9815543598,Europe & Central Asia,Minsk,27.5766,53.9678,Upper middle income,IBRD
+Belgium,BE,BEL,2020,,2026-07-13,NA,NA,56120.0958420466,Europe & Central Asia,Brussels,4.36761,50.8371,High income,Not classified
+Belgium,BE,BEL,2021,,2026-07-13,NA,NA,60669.2137746534,Europe & Central Asia,Brussels,4.36761,50.8371,High income,Not classified
+Belgium,BE,BEL,2022,,2026-07-13,NA,NA,68878.9167847285,Europe & Central Asia,Brussels,4.36761,50.8371,High income,Not classified
+Belgium,BE,BEL,2019,,2026-07-13,NA,NA,56712.469571978,Europe & Central Asia,Brussels,4.36761,50.8371,High income,Not classified
+Belgium,BE,BEL,2018,,2026-07-13,NA,NA,52466.7330784599,Europe & Central Asia,Brussels,4.36761,50.8371,High income,Not classified
+Belize,BZ,BLZ,2021,,2026-07-13,NA,NA,11716.3267818656,Latin America & Caribbean,Belmopan,-88.7713,17.2534,Upper middle income,Blend
+Belize,BZ,BLZ,2020,,2026-07-13,NA,NA,9638.89513695889,Latin America & Caribbean,Belmopan,-88.7713,17.2534,Upper middle income,Blend
+Belize,BZ,BLZ,2019,,2026-07-13,NA,NA,10499.962073199,Latin America & Caribbean,Belmopan,-88.7713,17.2534,Upper middle income,Blend
+Belize,BZ,BLZ,2022,,2026-07-13,87.879997253418,87.879997253418,13459.0765078205,Latin America & Caribbean,Belmopan,-88.7713,17.2534,Upper middle income,Blend
+Belize,BZ,BLZ,2018,,2026-07-13,NA,NA,9497.23480443418,Latin America & Caribbean,Belmopan,-88.7713,17.2534,Upper middle income,Blend
+Benin,BJ,BEN,2018,,2026-07-13,NA,NA,2965.30628143664,Sub-Saharan Africa,Porto-Novo,2.6323,6.4779,Lower middle income,IDA
+Benin,BJ,BEN,2021,,2026-07-13,33.1300010681152,56.4599990844727,3464.2886286745,Sub-Saharan Africa,Porto-Novo,2.6323,6.4779,Lower middle income,IDA
+Benin,BJ,BEN,2020,,2026-07-13,NA,NA,3244.58772756805,Sub-Saharan Africa,Porto-Novo,2.6323,6.4779,Lower middle income,IDA
+Benin,BJ,BEN,2022,,2026-07-13,41.5099983215332,62.6199989318848,3843.54493453525,Sub-Saharan Africa,Porto-Novo,2.6323,6.4779,Lower middle income,IDA
+Benin,BJ,BEN,2019,,2026-07-13,38.0999984741211,61.4199981689453,3148.97969597838,Sub-Saharan Africa,Porto-Novo,2.6323,6.4779,Lower middle income,IDA
+Bermuda,BM,BMU,2019,,2026-07-13,NA,NA,90984.4576708318,North America,Hamilton,-64.706,32.3293,High income,Not classified
+Bermuda,BM,BMU,2020,,2026-07-13,NA,NA,85146.4006275696,North America,Hamilton,-64.706,32.3293,High income,Not classified
+Bermuda,BM,BMU,2018,,2026-07-13,NA,NA,85978.2177227009,North America,Hamilton,-64.706,32.3293,High income,Not classified
+Bermuda,BM,BMU,2022,,2026-07-13,NA,NA,104909.257552793,North America,Hamilton,-64.706,32.3293,High income,Not classified
+Bermuda,BM,BMU,2021,,2026-07-13,NA,NA,92319.6714861222,North America,Hamilton,-64.706,32.3293,High income,Not classified
+Bhutan,BT,BTN,2021,,2026-07-13,NA,NA,13458.812666743,South Asia,Thimphu,89.6177,27.5768,Lower middle income,IDA
+Bhutan,BT,BTN,2022,,2026-07-13,57,73.3899993896484,15061.4232582306,South Asia,Thimphu,89.6177,27.5768,Lower middle income,IDA
+Bhutan,BT,BTN,2020,,2026-07-13,NA,NA,12475.048003428,South Asia,Thimphu,89.6177,27.5768,Lower middle income,IDA
+Bhutan,BT,BTN,2018,,2026-07-13,NA,NA,11969.5615003305,South Asia,Thimphu,89.6177,27.5768,Lower middle income,IDA
+Bhutan,BT,BTN,2019,,2026-07-13,NA,NA,12909.1009840399,South Asia,Thimphu,89.6177,27.5768,Lower middle income,IDA
+Bolivia,BO,BOL,2022,,2026-07-13,NA,NA,12304.7789380156,Latin America & Caribbean,La Paz,-66.1936,-13.9908,Lower middle income,IBRD
+Bolivia,BO,BOL,2018,,2026-07-13,NA,NA,10758.4075594003,Latin America & Caribbean,La Paz,-66.1936,-13.9908,Lower middle income,IBRD
+Bolivia,BO,BOL,2021,,2026-07-13,NA,NA,11202.4409836707,Latin America & Caribbean,La Paz,-66.1936,-13.9908,Lower middle income,IBRD
+Bolivia,BO,BOL,2020,,2026-07-13,90.5,97.4400024414062,9580.98962081658,Latin America & Caribbean,La Paz,-66.1936,-13.9908,Lower middle income,IBRD
+Bolivia,BO,BOL,2019,,2026-07-13,NA,NA,11005.3541169156,Latin America & Caribbean,La Paz,-66.1936,-13.9908,Lower middle income,IBRD
+Bosnia and Herzegovina,BA,BIH,2020,,2026-07-13,NA,NA,16369.9392465531,Europe & Central Asia,Sarajevo,18.4214,43.8607,Upper middle income,IBRD
+Bosnia and Herzegovina,BA,BIH,2021,,2026-07-13,NA,NA,18286.6614977175,Europe & Central Asia,Sarajevo,18.4214,43.8607,Upper middle income,IBRD
+Bosnia and Herzegovina,BA,BIH,2022,,2026-07-13,NA,NA,21651.3043527017,Europe & Central Asia,Sarajevo,18.4214,43.8607,Upper middle income,IBRD
+Bosnia and Herzegovina,BA,BIH,2019,,2026-07-13,NA,NA,16428.7132755213,Europe & Central Asia,Sarajevo,18.4214,43.8607,Upper middle income,IBRD
+Bosnia and Herzegovina,BA,BIH,2018,,2026-07-13,NA,NA,14858.6247595644,Europe & Central Asia,Sarajevo,18.4214,43.8607,Upper middle income,IBRD
+Botswana,BW,BWA,2019,,2026-07-13,NA,NA,15960.0156143903,Sub-Saharan Africa,Gaborone,25.9201,-24.6544,Upper middle income,IBRD
+Botswana,BW,BWA,2020,,2026-07-13,NA,NA,15292.2624673252,Sub-Saharan Africa,Gaborone,25.9201,-24.6544,Upper middle income,IBRD
+Botswana,BW,BWA,2021,,2026-07-13,NA,NA,17960.6254447437,Sub-Saharan Africa,Gaborone,25.9201,-24.6544,Upper middle income,IBRD
+Botswana,BW,BWA,2018,,2026-07-13,NA,NA,15785.819633781,Sub-Saharan Africa,Gaborone,25.9201,-24.6544,Upper middle income,IBRD
+Botswana,BW,BWA,2022,,2026-07-13,NA,NA,19973.6684436048,Sub-Saharan Africa,Gaborone,25.9201,-24.6544,Upper middle income,IBRD
+Brazil,BR,BRA,2019,,2026-07-13,94.1479802818569,93.6192838862727,16069.8380152627,Latin America & Caribbean,Brasilia,-47.9292,-15.7801,Upper middle income,IBRD
+Brazil,BR,BRA,2021,,2026-07-13,95.0289789623558,94.498081416589,18075.7060049068,Latin America & Caribbean,Brasilia,-47.9292,-15.7801,Upper middle income,IBRD
+Brazil,BR,BRA,2022,,2026-07-13,94.6464003280731,94.0878828490769,19873.7032623309,Latin America & Caribbean,Brasilia,-47.9292,-15.7801,Upper middle income,IBRD
+Brazil,BR,BRA,2018,,2026-07-13,93.4300003051758,93.0100021362305,15463.7426393889,Latin America & Caribbean,Brasilia,-47.9292,-15.7801,Upper middle income,IBRD
+Brazil,BR,BRA,2020,,2026-07-13,94.969898576159,94.5029985717557,16101.6183063466,Latin America & Caribbean,Brasilia,-47.9292,-15.7801,Upper middle income,IBRD
+British Virgin Islands,VG,VGB,2022,,2026-07-13,NA,NA,NA,Latin America & Caribbean,Road Town,-64.623056,18.431389,High income,Not classified
+British Virgin Islands,VG,VGB,2021,,2026-07-13,NA,NA,NA,Latin America & Caribbean,Road Town,-64.623056,18.431389,High income,Not classified
+British Virgin Islands,VG,VGB,2018,,2026-07-13,NA,NA,NA,Latin America & Caribbean,Road Town,-64.623056,18.431389,High income,Not classified
+British Virgin Islands,VG,VGB,2020,,2026-07-13,NA,NA,NA,Latin America & Caribbean,Road Town,-64.623056,18.431389,High income,Not classified
+British Virgin Islands,VG,VGB,2019,,2026-07-13,NA,NA,NA,Latin America & Caribbean,Road Town,-64.623056,18.431389,High income,Not classified
+Brunei Darussalam,BN,BRN,2019,,2026-07-13,NA,NA,69353.6799514849,East Asia & Pacific,Bandar Seri Begawan,114.946,4.94199,High income,Not classified
+Brunei Darussalam,BN,BRN,2022,,2026-07-13,NA,NA,81788.7819525501,East Asia & Pacific,Bandar Seri Begawan,114.946,4.94199,High income,Not classified
+Brunei Darussalam,BN,BRN,2018,,2026-07-13,NA,NA,65148.8264035521,East Asia & Pacific,Bandar Seri Begawan,114.946,4.94199,High income,Not classified
+Brunei Darussalam,BN,BRN,2021,,2026-07-13,NA,NA,78248.797127611,East Asia & Pacific,Bandar Seri Begawan,114.946,4.94199,High income,Not classified
+Brunei Darussalam,BN,BRN,2020,,2026-07-13,NA,NA,69787.9632795717,East Asia & Pacific,Bandar Seri Begawan,114.946,4.94199,High income,Not classified
+Bulgaria,BG,BGR,2020,,2026-07-13,NA,NA,27351.8659900682,Europe & Central Asia,Sofia,23.3238,42.7105,High income,IBRD
+Bulgaria,BG,BGR,2019,,2026-07-13,NA,NA,26765.556194772,Europe & Central Asia,Sofia,23.3238,42.7105,High income,IBRD
+Bulgaria,BG,BGR,2022,,2026-07-13,NA,NA,36320.2814407535,Europe & Central Asia,Sofia,23.3238,42.7105,High income,IBRD
+Bulgaria,BG,BGR,2021,,2026-07-13,NA,NA,30958.9830238332,Europe & Central Asia,Sofia,23.3238,42.7105,High income,IBRD
+Bulgaria,BG,BGR,2018,,2026-07-13,NA,NA,23997.7941525242,Europe & Central Asia,Sofia,23.3238,42.7105,High income,IBRD
+Burkina Faso,BF,BFA,2019,,2026-07-13,24.6800003051758,35.4099998474121,2232.16282016585,Sub-Saharan Africa,Ouagadougou,-1.53395,12.3605,Low income,IDA
+Burkina Faso,BF,BFA,2022,,2026-07-13,33.7299995422363,49.7799987792969,2644.82146127902,Sub-Saharan Africa,Ouagadougou,-1.53395,12.3605,Low income,IDA
+Burkina Faso,BF,BFA,2020,,2026-07-13,NA,NA,2380.72282781802,Sub-Saharan Africa,Ouagadougou,-1.53395,12.3605,Low income,IDA
+Burkina Faso,BF,BFA,2018,,2026-07-13,31.0400009155273,49.1699981689453,2073.3235382155,Sub-Saharan Africa,Ouagadougou,-1.53395,12.3605,Low income,IDA
+Burkina Faso,BF,BFA,2021,,2026-07-13,31.0300006866455,44.1199989318848,2486.43093147762,Sub-Saharan Africa,Ouagadougou,-1.53395,12.3605,Low income,IDA
+Burundi,BI,BDI,2020,,2026-07-13,66.1104503329775,77.8940778217164,946.413218223156,Sub-Saharan Africa,Bujumbura,29.3639,-3.3784,Low income,IDA
+Burundi,BI,BDI,2022,,2026-07-13,NA,NA,1101.23579609841,Sub-Saharan Africa,Bujumbura,29.3639,-3.3784,Low income,IDA
+Burundi,BI,BDI,2021,,2026-07-13,NA,NA,1032.38274081999,Sub-Saharan Africa,Bujumbura,29.3639,-3.3784,Low income,IDA
+Burundi,BI,BDI,2019,,2026-07-13,NA,NA,868.423731660834,Sub-Saharan Africa,Bujumbura,29.3639,-3.3784,Low income,IDA
+Burundi,BI,BDI,2018,,2026-07-13,NA,NA,823.013102241659,Sub-Saharan Africa,Bujumbura,29.3639,-3.3784,Low income,IDA
+Cabo Verde,CV,CPV,2022,,2026-07-13,NA,NA,9479.57079016694,Sub-Saharan Africa,Praia,-23.5087,14.9218,Lower middle income,Blend
+Cabo Verde,CV,CPV,2021,,2026-07-13,NA,NA,7685.41921393669,Sub-Saharan Africa,Praia,-23.5087,14.9218,Lower middle income,Blend
+Cabo Verde,CV,CPV,2018,,2026-07-13,NA,NA,7916.42115326174,Sub-Saharan Africa,Praia,-23.5087,14.9218,Lower middle income,Blend
+Cabo Verde,CV,CPV,2020,,2026-07-13,NA,NA,6852.57669930355,Sub-Saharan Africa,Praia,-23.5087,14.9218,Lower middle income,Blend
+Cabo Verde,CV,CPV,2019,,2026-07-13,NA,NA,8645.75646859343,Sub-Saharan Africa,Praia,-23.5087,14.9218,Lower middle income,Blend
+Cambodia,KH,KHM,2020,,2026-07-13,77.8829774060075,87.6957517538333,5942.45380373929,East Asia & Pacific,Phnom Penh,104.874,11.5556,Lower middle income,IDA
+Cambodia,KH,KHM,2022,,2026-07-13,NA,NA,6917.7197730003,East Asia & Pacific,Phnom Penh,104.874,11.5556,Lower middle income,IDA
+Cambodia,KH,KHM,2021,,2026-07-13,63.6399993896484,81.4700012207031,6225.53265474741,East Asia & Pacific,Phnom Penh,104.874,11.5556,Lower middle income,IDA
+Cambodia,KH,KHM,2019,,2026-07-13,84.7900009155273,90.8600006103516,6153.99439528427,East Asia & Pacific,Phnom Penh,104.874,11.5556,Lower middle income,IDA
+Cambodia,KH,KHM,2018,,2026-07-13,NA,NA,5616.98087023303,East Asia & Pacific,Phnom Penh,104.874,11.5556,Lower middle income,IDA
+Cameroon,CM,CMR,2019,,2026-07-13,NA,NA,4241.11174920592,Sub-Saharan Africa,Yaounde,11.5174,3.8721,Lower middle income,Blend
+Cameroon,CM,CMR,2021,,2026-07-13,NA,NA,4793.55628200196,Sub-Saharan Africa,Yaounde,11.5174,3.8721,Lower middle income,Blend
+Cameroon,CM,CMR,2022,,2026-07-13,NA,NA,5188.15515765322,Sub-Saharan Africa,Yaounde,11.5174,3.8721,Lower middle income,Blend
+Cameroon,CM,CMR,2018,,2026-07-13,66.1600036621094,79.7099990844727,4010.76360069526,Sub-Saharan Africa,Yaounde,11.5174,3.8721,Lower middle income,Blend
+Cameroon,CM,CMR,2020,,2026-07-13,NA,NA,4365.44704128392,Sub-Saharan Africa,Yaounde,11.5174,3.8721,Lower middle income,Blend
+Canada,CA,CAN,2021,,2026-07-13,NA,NA,56995.0952020711,North America,Ottawa,-75.6919,45.4215,High income,Not classified
+Canada,CA,CAN,2020,,2026-07-13,NA,NA,48590.748859725,North America,Ottawa,-75.6919,45.4215,High income,Not classified
+Canada,CA,CAN,2022,,2026-07-13,NA,NA,64217.0443455227,North America,Ottawa,-75.6919,45.4215,High income,Not classified
+Canada,CA,CAN,2019,,2026-07-13,NA,NA,50499.0822425462,North America,Ottawa,-75.6919,45.4215,High income,Not classified
+Canada,CA,CAN,2018,,2026-07-13,NA,NA,49982.6446255492,North America,Ottawa,-75.6919,45.4215,High income,Not classified
+Caribbean small states,S3,CSS,2019,,2026-07-13,NA,NA,22156.1172344598,Aggregates,,,,Aggregates,Aggregates
+Caribbean small states,S3,CSS,2018,,2026-07-13,NA,NA,21259.1014637807,Aggregates,,,,Aggregates,Aggregates
+Caribbean small states,S3,CSS,2020,,2026-07-13,NA,NA,20169.8826381617,Aggregates,,,,Aggregates,Aggregates
+Caribbean small states,S3,CSS,2021,,2026-07-13,NA,NA,23495.159073502098,Aggregates,,,,Aggregates,Aggregates
+Caribbean small states,S3,CSS,2022,,2026-07-13,NA,NA,28945.6087800083,Aggregates,,,,Aggregates,Aggregates
+Cayman Islands,KY,CYM,2019,,2026-07-13,NA,NA,72697.3672861884,Latin America & Caribbean,George Town,-81.3857,19.3022,High income,Not classified
+Cayman Islands,KY,CYM,2020,,2026-07-13,NA,NA,66118.6540859028,Latin America & Caribbean,George Town,-81.3857,19.3022,High income,Not classified
+Cayman Islands,KY,CYM,2022,,2026-07-13,NA,NA,82193.1801927387,Latin America & Caribbean,George Town,-81.3857,19.3022,High income,Not classified
+Cayman Islands,KY,CYM,2021,,2026-07-13,NA,NA,74160.4914000191,Latin America & Caribbean,George Town,-81.3857,19.3022,High income,Not classified
+Cayman Islands,KY,CYM,2018,,2026-07-13,NA,NA,71811.8917405219,Latin America & Caribbean,George Town,-81.3857,19.3022,High income,Not classified
+Central African Republic,CF,CAF,2021,,2026-07-13,NA,NA,1128.55237996459,Sub-Saharan Africa,Bangui,21.6407,5.63056,Low income,IDA
+Central African Republic,CF,CAF,2022,,2026-07-13,NA,NA,1217.6567661451,Sub-Saharan Africa,Bangui,21.6407,5.63056,Low income,IDA
+Central African Republic,CF,CAF,2020,,2026-07-13,NA,NA,1066.29005423151,Sub-Saharan Africa,Bangui,21.6407,5.63056,Low income,IDA
+Central African Republic,CF,CAF,2018,,2026-07-13,NA,NA,905.817788941094,Sub-Saharan Africa,Bangui,21.6407,5.63056,Low income,IDA
+Central African Republic,CF,CAF,2019,,2026-07-13,27.1299991607666,59.8400001525879,984.843183678857,Sub-Saharan Africa,Bangui,21.6407,5.63056,Low income,IDA
+Central Europe and the Baltics,B8,CEB,2018,,2026-07-13,99.379997253418,99.4599990844727,32302.4166123144,Aggregates,,,,Aggregates,Aggregates
+Central Europe and the Baltics,B8,CEB,2019,,2026-07-13,99.4100036621094,99.4700012207031,35861.647806839,Aggregates,,,,Aggregates,Aggregates
+Central Europe and the Baltics,B8,CEB,2020,,2026-07-13,99.4300003051758,99.4800033569336,36454.227425867,Aggregates,,,,Aggregates,Aggregates
+Central Europe and the Baltics,B8,CEB,2021,,2026-07-13,99.4599990844727,99.4800033569336,40122.3609600588,Aggregates,,,,Aggregates,Aggregates
+Central Europe and the Baltics,B8,CEB,2022,,2026-07-13,99.4700012207031,99.4899978637695,45264.7376182599,Aggregates,,,,Aggregates,Aggregates
+Chad,TD,TCD,2018,,2026-07-13,NA,NA,2227.81335372611,Sub-Saharan Africa,N'Djamena,15.0445,12.1048,Low income,IDA
+Chad,TD,TCD,2019,,2026-07-13,18.6399993896484,44.5200004577637,2351.65339767739,Sub-Saharan Africa,N'Djamena,15.0445,12.1048,Low income,IDA
+Chad,TD,TCD,2020,,2026-07-13,NA,NA,2185.99034173537,Sub-Saharan Africa,N'Djamena,15.0445,12.1048,Low income,IDA
+Chad,TD,TCD,2022,,2026-07-13,NA,NA,2623.702025997,Sub-Saharan Africa,N'Djamena,15.0445,12.1048,Low income,IDA
+Chad,TD,TCD,2021,,2026-07-13,NA,NA,2435.07274651099,Sub-Saharan Africa,N'Djamena,15.0445,12.1048,Low income,IDA
+Channel Islands,JG,CHI,2020,,2026-07-13,NA,NA,NA,Europe & Central Asia,,,,High income,Not classified
+Channel Islands,JG,CHI,2019,,2026-07-13,NA,NA,NA,Europe & Central Asia,,,,High income,Not classified
+Channel Islands,JG,CHI,2018,,2026-07-13,NA,NA,NA,Europe & Central Asia,,,,High income,Not classified
+Channel Islands,JG,CHI,2022,,2026-07-13,NA,NA,NA,Europe & Central Asia,,,,High income,Not classified
+Channel Islands,JG,CHI,2021,,2026-07-13,NA,NA,NA,Europe & Central Asia,,,,High income,Not classified
+Chile,CL,CHL,2022,,2026-07-13,NA,NA,30918.9258262719,Latin America & Caribbean,Santiago,-70.6475,-33.475,High income,IBRD
+Chile,CL,CHL,2020,,2026-07-13,NA,NA,25357.0056990873,Latin America & Caribbean,Santiago,-70.6475,-33.475,High income,IBRD
+Chile,CL,CHL,2021,,2026-07-13,NA,NA,29106.6356522053,Latin America & Caribbean,Santiago,-70.6475,-33.475,High income,IBRD
+Chile,CL,CHL,2019,,2026-07-13,NA,NA,25613.9095717623,Latin America & Caribbean,Santiago,-70.6475,-33.475,High income,IBRD
+Chile,CL,CHL,2018,,2026-07-13,NA,NA,25305.0903462611,Latin America & Caribbean,Santiago,-70.6475,-33.475,High income,IBRD
+China,CN,CHN,2021,,2026-07-13,NA,NA,20843.2978347377,East Asia & Pacific,Beijing,116.286,40.0495,Upper middle income,IBRD
+China,CN,CHN,2022,,2026-07-13,NA,NA,23028.4517927066,East Asia & Pacific,Beijing,116.286,40.0495,Upper middle income,IBRD
+China,CN,CHN,2020,,2026-07-13,95.0500030517578,98.379997253418,18267.4783455827,East Asia & Pacific,Beijing,116.286,40.0495,Upper middle income,IBRD
+China,CN,CHN,2019,,2026-07-13,NA,NA,17600.8907568493,East Asia & Pacific,Beijing,116.286,40.0495,Upper middle income,IBRD
+China,CN,CHN,2018,,2026-07-13,NA,NA,16298.2050619109,East Asia & Pacific,Beijing,116.286,40.0495,Upper middle income,IBRD
+Colombia,CO,COL,2019,,2026-07-13,95.4700012207031,95.0199966430664,16181.5908990662,Latin America & Caribbean,Bogota,-74.082,4.60987,Upper middle income,IBRD
+Colombia,CO,COL,2020,,2026-07-13,95.879997253418,95.379997253418,15519.2101694656,Latin America & Caribbean,Bogota,-74.082,4.60987,Upper middle income,IBRD
+Colombia,CO,COL,2021,,2026-07-13,95.8280558120094,95.4825767213963,17383.0901728295,Latin America & Caribbean,Bogota,-74.082,4.60987,Upper middle income,IBRD
+Colombia,CO,COL,2018,,2026-07-13,95.3199996948242,94.8499984741211,15239.4049488277,Latin America & Caribbean,Bogota,-74.082,4.60987,Upper middle income,IBRD
+Colombia,CO,COL,2022,,2026-07-13,95.4888520798825,95.117028897215,20854.002999162,Latin America & Caribbean,Bogota,-74.082,4.60987,Upper middle income,IBRD
+Comoros,KM,COM,2019,,2026-07-13,NA,NA,3312.74957050545,Sub-Saharan Africa,Moroni,43.2418,-11.6986,Lower middle income,IDA
+Comoros,KM,COM,2018,,2026-07-13,NA,NA,3304.54845189026,Sub-Saharan Africa,Moroni,43.2418,-11.6986,Lower middle income,IDA
+Comoros,KM,COM,2020,,2026-07-13,NA,NA,3261.59496762747,Sub-Saharan Africa,Moroni,43.2418,-11.6986,Lower middle income,IDA
+Comoros,KM,COM,2021,,2026-07-13,71.9807330653801,79.5758625233812,3449.0435745318,Sub-Saharan Africa,Moroni,43.2418,-11.6986,Lower middle income,IDA
+Comoros,KM,COM,2022,,2026-07-13,NA,NA,3712.34821507981,Sub-Saharan Africa,Moroni,43.2418,-11.6986,Lower middle income,IDA
+"Congo, Dem. Rep.",CD,COD,2021,,2026-07-13,NA,NA,1402.38560295221,Sub-Saharan Africa,Kinshasa,15.3222,-4.325,Low income,IDA
+"Congo, Dem. Rep.",CD,COD,2022,,2026-07-13,NA,NA,1589.91203243059,Sub-Saharan Africa,Kinshasa,15.3222,-4.325,Low income,IDA
+"Congo, Dem. Rep.",CD,COD,2020,,2026-07-13,56.1173353404895,NA,1088.7890035637,Sub-Saharan Africa,Kinshasa,15.3222,-4.325,Low income,IDA
+"Congo, Dem. Rep.",CD,COD,2019,,2026-07-13,NA,NA,1056.17206659241,Sub-Saharan Africa,Kinshasa,15.3222,-4.325,Low income,IDA
+"Congo, Dem. Rep.",CD,COD,2018,,2026-07-13,61.5999984741211,87.5100021362305,1048.86502855672,Sub-Saharan Africa,Kinshasa,15.3222,-4.325,Low income,IDA
+"Congo, Rep.",CG,COG,2019,,2026-07-13,NA,NA,5719.59977338291,Sub-Saharan Africa,Brazzaville,15.2662,-4.2767,Lower middle income,Blend
+"Congo, Rep.",CG,COG,2018,,2026-07-13,NA,NA,5593.19370578686,Sub-Saharan Africa,Brazzaville,15.2662,-4.2767,Lower middle income,Blend
+"Congo, Rep.",CG,COG,2022,,2026-07-13,NA,NA,6646.44331964568,Sub-Saharan Africa,Brazzaville,15.2662,-4.2767,Lower middle income,Blend
+"Congo, Rep.",CG,COG,2021,,2026-07-13,NA,NA,6263.21161292636,Sub-Saharan Africa,Brazzaville,15.2662,-4.2767,Lower middle income,Blend
+"Congo, Rep.",CG,COG,2020,,2026-07-13,NA,NA,4770.96449758365,Sub-Saharan Africa,Brazzaville,15.2662,-4.2767,Lower middle income,Blend
+Costa Rica,CR,CRI,2019,,2026-07-13,NA,NA,23461.2875330597,Latin America & Caribbean,San Jose,-84.0089,9.63701,Upper middle income,IBRD
+Costa Rica,CR,CRI,2018,,2026-07-13,94.120002746582,NA,21548.8700973441,Latin America & Caribbean,San Jose,-84.0089,9.63701,Upper middle income,IBRD
+Costa Rica,CR,CRI,2021,,2026-07-13,NA,NA,24083.5988182437,Latin America & Caribbean,San Jose,-84.0089,9.63701,Upper middle income,IBRD
+Costa Rica,CR,CRI,2020,,2026-07-13,NA,NA,22245.432879344098,Latin America & Caribbean,San Jose,-84.0089,9.63701,Upper middle income,IBRD
+Costa Rica,CR,CRI,2022,,2026-07-13,NA,NA,26891.9730070246,Latin America & Caribbean,San Jose,-84.0089,9.63701,Upper middle income,IBRD
+Cote d'Ivoire,CI,CIV,2019,,2026-07-13,46.9915937932265,67.6449650791718,5516.39055126829,Sub-Saharan Africa,Yamoussoukro,-4.0305,5.332,Lower middle income,IDA
+Cote d'Ivoire,CI,CIV,2018,,2026-07-13,NA,NA,4945.62520575915,Sub-Saharan Africa,Yamoussoukro,-4.0305,5.332,Lower middle income,IDA
+Cote d'Ivoire,CI,CIV,2020,,2026-07-13,NA,NA,5543.85096318939,Sub-Saharan Africa,Yamoussoukro,-4.0305,5.332,Lower middle income,IDA
+Cote d'Ivoire,CI,CIV,2021,,2026-07-13,40.2599983215332,60.2000007629395,6045.20480490881,Sub-Saharan Africa,Yamoussoukro,-4.0305,5.332,Lower middle income,IDA
+Cote d'Ivoire,CI,CIV,2022,,2026-07-13,NA,68.0498399688586,6718.37891572875,Sub-Saharan Africa,Yamoussoukro,-4.0305,5.332,Lower middle income,IDA
+Croatia,HR,HRV,2020,,2026-07-13,NA,NA,31594.0082486835,Europe & Central Asia,Zagreb,15.9614,45.8069,High income,IBRD
+Croatia,HR,HRV,2022,,2026-07-13,NA,NA,42125.1926231817,Europe & Central Asia,Zagreb,15.9614,45.8069,High income,IBRD
+Croatia,HR,HRV,2021,,2026-07-13,NA,NA,36930.076102199,Europe & Central Asia,Zagreb,15.9614,45.8069,High income,IBRD
+Croatia,HR,HRV,2019,,2026-07-13,NA,NA,33063.9987060793,Europe & Central Asia,Zagreb,15.9614,45.8069,High income,IBRD
+Croatia,HR,HRV,2018,,2026-07-13,NA,NA,29789.4340021154,Europe & Central Asia,Zagreb,15.9614,45.8069,High income,IBRD
+Cuba,CU,CUB,2022,,2026-07-13,NA,NA,NA,Latin America & Caribbean,Havana,-82.3667,23.1333,Upper middle income,Not classified
+Cuba,CU,CUB,2019,,2026-07-13,96.3499984741211,99.0299987792969,NA,Latin America & Caribbean,Havana,-82.3667,23.1333,Upper middle income,Not classified
+Cuba,CU,CUB,2018,,2026-07-13,NA,NA,NA,Latin America & Caribbean,Havana,-82.3667,23.1333,Upper middle income,Not classified
+Cuba,CU,CUB,2021,,2026-07-13,NA,NA,NA,Latin America & Caribbean,Havana,-82.3667,23.1333,Upper middle income,Not classified
+Cuba,CU,CUB,2020,,2026-07-13,NA,NA,NA,Latin America & Caribbean,Havana,-82.3667,23.1333,Upper middle income,Not classified
+Curacao,CW,CUW,2022,,2026-07-13,NA,NA,28636.1483744106,Latin America & Caribbean,Willemstad,,,High income,Not classified
+Curacao,CW,CUW,2019,,2026-07-13,NA,NA,25396.9967729561,Latin America & Caribbean,Willemstad,,,High income,Not classified
+Curacao,CW,CUW,2018,,2026-07-13,NA,NA,24623.0413085512,Latin America & Caribbean,Willemstad,,,High income,Not classified
+Curacao,CW,CUW,2021,,2026-07-13,NA,NA,24905.7684266978,Latin America & Caribbean,Willemstad,,,High income,Not classified
+Curacao,CW,CUW,2020,,2026-07-13,NA,NA,21722.0174102902,Latin America & Caribbean,Willemstad,,,High income,Not classified
+Cyprus,CY,CYP,2022,,2026-07-13,NA,NA,55876.3828125,Europe & Central Asia,Nicosia,33.3736,35.1676,High income,Not classified
+Cyprus,CY,CYP,2020,,2026-07-13,NA,NA,42569.06640625,Europe & Central Asia,Nicosia,33.3736,35.1676,High income,Not classified
+Cyprus,CY,CYP,2019,,2026-07-13,NA,NA,44393.72265625,Europe & Central Asia,Nicosia,33.3736,35.1676,High income,Not classified
+Cyprus,CY,CYP,2021,,2026-07-13,NA,NA,47632.5703125,Europe & Central Asia,Nicosia,33.3736,35.1676,High income,Not classified
+Cyprus,CY,CYP,2018,,2026-07-13,NA,NA,40262.48828125,Europe & Central Asia,Nicosia,33.3736,35.1676,High income,Not classified
+Czechia,CZ,CZE,2022,,2026-07-13,NA,NA,52946.9660854462,Europe & Central Asia,Prague,14.4205,50.0878,High income,Not classified
+Czechia,CZ,CZE,2020,,2026-07-13,NA,NA,44839.4822099455,Europe & Central Asia,Prague,14.4205,50.0878,High income,Not classified
+Czechia,CZ,CZE,2021,,2026-07-13,NA,NA,47796.0337408466,Europe & Central Asia,Prague,14.4205,50.0878,High income,Not classified
+Czechia,CZ,CZE,2018,,2026-07-13,NA,NA,41638.1831076596,Europe & Central Asia,Prague,14.4205,50.0878,High income,Not classified
+Czechia,CZ,CZE,2019,,2026-07-13,NA,NA,45614.0171132532,Europe & Central Asia,Prague,14.4205,50.0878,High income,Not classified
+Denmark,DK,DNK,2022,,2026-07-13,NA,NA,78554.1217617983,Europe & Central Asia,Copenhagen,12.5681,55.6763,High income,Not classified
+Denmark,DK,DNK,2019,,2026-07-13,NA,NA,60594.966400191,Europe & Central Asia,Copenhagen,12.5681,55.6763,High income,Not classified
+Denmark,DK,DNK,2021,,2026-07-13,NA,NA,69327.998216527,Europe & Central Asia,Copenhagen,12.5681,55.6763,High income,Not classified
+Denmark,DK,DNK,2018,,2026-07-13,NA,NA,57233.6231685618,Europe & Central Asia,Copenhagen,12.5681,55.6763,High income,Not classified
+Denmark,DK,DNK,2020,,2026-07-13,NA,NA,62682.2899474389,Europe & Central Asia,Copenhagen,12.5681,55.6763,High income,Not classified
+Djibouti,DJ,DJI,2018,,2026-07-13,NA,NA,5083.11077030183,Middle East & North Africa,Djibouti,43.1425,11.5806,Lower middle income,IDA
+Djibouti,DJ,DJI,2019,,2026-07-13,NA,NA,5398.00036773984,Middle East & North Africa,Djibouti,43.1425,11.5806,Lower middle income,IDA
+Djibouti,DJ,DJI,2022,,2026-07-13,NA,NA,6620.28103140186,Middle East & North Africa,Djibouti,43.1425,11.5806,Lower middle income,IDA
+Djibouti,DJ,DJI,2020,,2026-07-13,NA,NA,5527.00185229888,Middle East & North Africa,Djibouti,43.1425,11.5806,Lower middle income,IDA
+Djibouti,DJ,DJI,2021,,2026-07-13,NA,NA,5960.10807396825,Middle East & North Africa,Djibouti,43.1425,11.5806,Lower middle income,IDA
+Dominica,DM,DMA,2021,,2026-07-13,NA,NA,15808.9743503945,Latin America & Caribbean,Roseau,-61.39,15.2976,Upper middle income,Blend
+Dominica,DM,DMA,2022,,2026-07-13,NA,NA,18799.1022306558,Latin America & Caribbean,Roseau,-61.39,15.2976,Upper middle income,Blend
+Dominica,DM,DMA,2020,,2026-07-13,NA,NA,14243.7623123898,Latin America & Caribbean,Roseau,-61.39,15.2976,Upper middle income,Blend
+Dominica,DM,DMA,2019,,2026-07-13,NA,NA,16020.5944720217,Latin America & Caribbean,Roseau,-61.39,15.2976,Upper middle income,Blend
+Dominica,DM,DMA,2018,,2026-07-13,NA,NA,15069.8972415303,Latin America & Caribbean,Roseau,-61.39,15.2976,Upper middle income,Blend
+Dominican Republic,DO,DOM,2019,,2026-07-13,87.370002746582,93.5753501225915,19766.7628586981,Latin America & Caribbean,Santo Domingo,-69.8908,18.479,Upper middle income,IBRD
+Dominican Republic,DO,DOM,2021,,2026-07-13,93.5510177941839,93.9368736836782,22053.4589869955,Latin America & Caribbean,Santo Domingo,-69.8908,18.479,Upper middle income,IBRD
+Dominican Republic,DO,DOM,2022,,2026-07-13,93.7060812731136,93.7296001335673,24621.9061494267,Latin America & Caribbean,Santo Domingo,-69.8908,18.479,Upper middle income,IBRD
+Dominican Republic,DO,DOM,2020,,2026-07-13,93.6810404682045,93.7781510500993,18998.3069667315,Latin America & Caribbean,Santo Domingo,-69.8908,18.479,Upper middle income,IBRD
+Dominican Republic,DO,DOM,2018,,2026-07-13,93.4987244094518,93.4134481299418,17994.8382742736,Latin America & Caribbean,Santo Domingo,-69.8908,18.479,Upper middle income,IBRD
+Early-demographic dividend,V2,EAR,2022,,2026-07-13,76.0299987792969,86.3499984741211,12179.6777105287,Aggregates,,,,Aggregates,Aggregates
+Early-demographic dividend,V2,EAR,2021,,2026-07-13,75.370002746582,85.9499969482422,10723.3712238292,Aggregates,,,,Aggregates,Aggregates
+Early-demographic dividend,V2,EAR,2018,,2026-07-13,73.9700012207031,85.2799987792969,9528.54183592407,Aggregates,,,,Aggregates,Aggregates
+Early-demographic dividend,V2,EAR,2020,,2026-07-13,74.8399963378906,85.6500015258789,9606.79804230566,Aggregates,,,,Aggregates,Aggregates
+Early-demographic dividend,V2,EAR,2019,,2026-07-13,74.2099990844727,85.25,9858.57637742462,Aggregates,,,,Aggregates,Aggregates
+East Asia & Pacific,Z4,EAS,2018,,2026-07-13,94.0699996948242,97.370002746582,18016.3685078978,Aggregates,,,,Aggregates,Aggregates
+East Asia & Pacific,Z4,EAS,2020,,2026-07-13,94.5500030517578,97.6100006103516,19443.1770050374,Aggregates,,,,Aggregates,Aggregates
+East Asia & Pacific,Z4,EAS,2021,,2026-07-13,94.75,97.6900024414062,21598.5847592384,Aggregates,,,,Aggregates,Aggregates
+East Asia & Pacific,Z4,EAS,2019,,2026-07-13,94.2900009155273,97.4499969482422,19109.0873516499,Aggregates,,,,Aggregates,Aggregates
+East Asia & Pacific,Z4,EAS,2022,,2026-07-13,94.9499969482422,97.7699966430664,23800.6462225106,Aggregates,,,,Aggregates,Aggregates
+East Asia & Pacific (excluding high income),4E,EAP,2019,,2026-07-13,94.4899978637695,97.6999969482422,15683.1259243092,Aggregates,,,,Aggregates,Aggregates
+East Asia & Pacific (excluding high income),4E,EAP,2022,,2026-07-13,95.1600036621094,98.0100021362305,19923.1740251324,Aggregates,,,,Aggregates,Aggregates
+East Asia & Pacific (excluding high income),4E,EAP,2018,,2026-07-13,94.2799987792969,97.620002746582,14588.5359546838,Aggregates,,,,Aggregates,Aggregates
+East Asia & Pacific (excluding high income),4E,EAP,2020,,2026-07-13,94.7600021362305,97.8600006103516,16013.4753426599,Aggregates,,,,Aggregates,Aggregates
+East Asia & Pacific (excluding high income),4E,EAP,2021,,2026-07-13,94.9599990844727,97.9400024414062,17966.100209993,Aggregates,,,,Aggregates,Aggregates
+East Asia & Pacific (IDA & IBRD countries),T4,TEA,2018,,2026-07-13,94.1999969482422,97.5899963378906,14752.3323183285,Aggregates,,,,Aggregates,Aggregates
+East Asia & Pacific (IDA & IBRD countries),T4,TEA,2022,,2026-07-13,95.0999984741211,97.9899978637695,20146.7246328844,Aggregates,,,,Aggregates,Aggregates
+East Asia & Pacific (IDA & IBRD countries),T4,TEA,2021,,2026-07-13,94.8899993896484,97.9100036621094,18167.4009161466,Aggregates,,,,Aggregates,Aggregates
+East Asia & Pacific (IDA & IBRD countries),T4,TEA,2020,,2026-07-13,94.6900024414062,97.8399963378906,16192.8182039717,Aggregates,,,,Aggregates,Aggregates
+East Asia & Pacific (IDA & IBRD countries),T4,TEA,2019,,2026-07-13,94.4100036621094,97.6699981689453,15858.9260387373,Aggregates,,,,Aggregates,Aggregates
+Ecuador,EC,ECU,2019,,2026-07-13,NA,NA,12543.0148243925,Latin America & Caribbean,Quito,-78.5243,-0.229498,Upper middle income,IBRD
+Ecuador,EC,ECU,2018,,2026-07-13,NA,NA,12186.8846084388,Latin America & Caribbean,Quito,-78.5243,-0.229498,Upper middle income,IBRD
+Ecuador,EC,ECU,2020,,2026-07-13,92.4899978637695,94.8099975585938,11526.8013009278,Latin America & Caribbean,Quito,-78.5243,-0.229498,Upper middle income,IBRD
+Ecuador,EC,ECU,2021,,2026-07-13,94.0500030517578,94.9400024414062,13507.4445638375,Latin America & Caribbean,Quito,-78.5243,-0.229498,Upper middle income,IBRD
+Ecuador,EC,ECU,2022,,2026-07-13,95.7200012207031,96.8499984741211,15195.6639594842,Latin America & Caribbean,Quito,-78.5243,-0.229498,Upper middle income,IBRD
+"Egypt, Arab Rep.",EG,EGY,2019,,2026-07-13,NA,NA,13363.732696323,Middle East & North Africa,Cairo,31.2461,30.0982,Lower middle income,IBRD
+"Egypt, Arab Rep.",EG,EGY,2021,,2026-07-13,75.6989799128955,88.1085556264738,15579.0160861551,Middle East & North Africa,Cairo,31.2461,30.0982,Lower middle income,IBRD
+"Egypt, Arab Rep.",EG,EGY,2020,,2026-07-13,NA,NA,15231.865417764,Middle East & North Africa,Cairo,31.2461,30.0982,Lower middle income,IBRD
+"Egypt, Arab Rep.",EG,EGY,2018,,2026-07-13,NA,NA,12329.2446781436,Middle East & North Africa,Cairo,31.2461,30.0982,Lower middle income,IBRD
+"Egypt, Arab Rep.",EG,EGY,2022,,2026-07-13,73.2952391702726,85.2851482862437,17524.0240491999,Middle East & North Africa,Cairo,31.2461,30.0982,Lower middle income,IBRD
+El Salvador,SV,SLV,2021,,2026-07-13,87.313739777043,91.174115824713,10809.713399518,Latin America & Caribbean,San Salvador,-89.2073,13.7034,Upper middle income,IBRD
+El Salvador,SV,SLV,2022,,2026-07-13,87.5932537503433,91.5026197019061,11874.0814242931,Latin America & Caribbean,San Salvador,-89.2073,13.7034,Upper middle income,IBRD
+El Salvador,SV,SLV,2020,,2026-07-13,88.5400009155273,91.7300033569336,9392.68913817943,Latin America & Caribbean,San Salvador,-89.2073,13.7034,Upper middle income,IBRD
+El Salvador,SV,SLV,2019,,2026-07-13,87.3199996948242,91.3099975585938,9756.7521864595,Latin America & Caribbean,San Salvador,-89.2073,13.7034,Upper middle income,IBRD
+El Salvador,SV,SLV,2018,,2026-07-13,87.2300033569336,91.0999984741211,9203.76216310773,Latin America & Caribbean,San Salvador,-89.2073,13.7034,Upper middle income,IBRD
+Equatorial Guinea,GQ,GNQ,2018,,2026-07-13,NA,NA,18413.1294204577,Sub-Saharan Africa,Malabo,8.7741,3.7523,Upper middle income,IBRD
+Equatorial Guinea,GQ,GNQ,2021,,2026-07-13,NA,NA,16821.4486470413,Sub-Saharan Africa,Malabo,8.7741,3.7523,Upper middle income,IBRD
+Equatorial Guinea,GQ,GNQ,2019,,2026-07-13,NA,NA,16451.3641478324,Sub-Saharan Africa,Malabo,8.7741,3.7523,Upper middle income,IBRD
+Equatorial Guinea,GQ,GNQ,2022,,2026-07-13,NA,NA,18137.114494644,Sub-Saharan Africa,Malabo,8.7741,3.7523,Upper middle income,IBRD
+Equatorial Guinea,GQ,GNQ,2020,,2026-07-13,NA,NA,13677.110587517,Sub-Saharan Africa,Malabo,8.7741,3.7523,Upper middle income,IBRD
+Eritrea,ER,ERI,2022,,2026-07-13,NA,NA,NA,Sub-Saharan Africa,Asmara,38.9183,15.3315,Low income,IDA
+Eritrea,ER,ERI,2018,,2026-07-13,NA,NA,NA,Sub-Saharan Africa,Asmara,38.9183,15.3315,Low income,IDA
+Eritrea,ER,ERI,2021,,2026-07-13,NA,NA,NA,Sub-Saharan Africa,Asmara,38.9183,15.3315,Low income,IDA
+Eritrea,ER,ERI,2020,,2026-07-13,NA,NA,NA,Sub-Saharan Africa,Asmara,38.9183,15.3315,Low income,IDA
+Eritrea,ER,ERI,2019,,2026-07-13,NA,NA,NA,Sub-Saharan Africa,Asmara,38.9183,15.3315,Low income,IDA
+Estonia,EE,EST,2019,,2026-07-13,NA,NA,40586.3784378888,Europe & Central Asia,Tallinn,24.7586,59.4392,High income,Not classified
+Estonia,EE,EST,2020,,2026-07-13,NA,NA,40672.1340402132,Europe & Central Asia,Tallinn,24.7586,59.4392,High income,Not classified
+Estonia,EE,EST,2021,,2026-07-13,NA,NA,44247.4198971873,Europe & Central Asia,Tallinn,24.7586,59.4392,High income,Not classified
+Estonia,EE,EST,2018,,2026-07-13,NA,NA,37120.9879761677,Europe & Central Asia,Tallinn,24.7586,59.4392,High income,Not classified
+Estonia,EE,EST,2022,,2026-07-13,NA,NA,48029.83322897,Europe & Central Asia,Tallinn,24.7586,59.4392,High income,Not classified
+Eswatini,SZ,SWZ,2018,,2026-07-13,NA,NA,8535.25593160454,Sub-Saharan Africa,Mbabane,31.4659,-26.5225,Lower middle income,Blend
+Eswatini,SZ,SWZ,2022,,2026-07-13,90.4100036621094,91.1100006103516,10633.7069148254,Sub-Saharan Africa,Mbabane,31.4659,-26.5225,Lower middle income,Blend
+Eswatini,SZ,SWZ,2021,,2026-07-13,NA,NA,9990.43491951205,Sub-Saharan Africa,Mbabane,31.4659,-26.5225,Lower middle income,Blend
+Eswatini,SZ,SWZ,2019,,2026-07-13,NA,NA,9248.32206714455,Sub-Saharan Africa,Mbabane,31.4659,-26.5225,Lower middle income,Blend
+Eswatini,SZ,SWZ,2020,,2026-07-13,NA,NA,9329.30453360939,Sub-Saharan Africa,Mbabane,31.4659,-26.5225,Lower middle income,Blend
+Ethiopia,ET,ETH,2022,,2026-07-13,49.9599990844727,71.0400009155273,2844.47188098448,Sub-Saharan Africa,Addis Ababa,38.7468,9.02274,Low income,IDA
+Ethiopia,ET,ETH,2021,,2026-07-13,44.1196998962641,65.9517103258294,2588.41310213778,Sub-Saharan Africa,Addis Ababa,38.7468,9.02274,Low income,IDA
+Ethiopia,ET,ETH,2018,,2026-07-13,NA,NA,2095.3175782979,Sub-Saharan Africa,Addis Ababa,38.7468,9.02274,Low income,IDA
+Ethiopia,ET,ETH,2020,,2026-07-13,NA,NA,2406.78938480121,Sub-Saharan Africa,Addis Ababa,38.7468,9.02274,Low income,IDA
+Ethiopia,ET,ETH,2019,,2026-07-13,44.6199989318848,66.4300003051758,2242.44488312932,Sub-Saharan Africa,Addis Ababa,38.7468,9.02274,Low income,IDA
+Euro area,XC,EMU,2019,,2026-07-13,NA,NA,50791.823466043,Aggregates,,,,Aggregates,Aggregates
+Euro area,XC,EMU,2018,,2026-07-13,NA,NA,47318.5743379282,Aggregates,,,,Aggregates,Aggregates
+Euro area,XC,EMU,2020,,2026-07-13,NA,NA,49280.0229070473,Aggregates,,,,Aggregates,Aggregates
+Euro area,XC,EMU,2021,,2026-07-13,NA,NA,53780.959568799,Aggregates,,,,Aggregates,Aggregates
+Euro area,XC,EMU,2022,,2026-07-13,NA,NA,60679.2730178163,Aggregates,,,,Aggregates,Aggregates
+Europe & Central Asia,Z7,ECS,2019,,2026-07-13,98.1800003051758,99,38621.8354876282,Aggregates,,,,Aggregates,Aggregates
+Europe & Central Asia,Z7,ECS,2018,,2026-07-13,98.0899963378906,98.9599990844727,36005.7438495717,Aggregates,,,,Aggregates,Aggregates
+Europe & Central Asia,Z7,ECS,2020,,2026-07-13,98.2300033569336,99.0299987792969,38111.8684660125,Aggregates,,,,Aggregates,Aggregates
+Europe & Central Asia,Z7,ECS,2022,,2026-07-13,98.4199981689453,99.120002746582,47853.0774254467,Aggregates,,,,Aggregates,Aggregates
+Europe & Central Asia,Z7,ECS,2021,,2026-07-13,98.4000015258789,99.120002746582,42434.0454804633,Aggregates,,,,Aggregates,Aggregates
+Europe & Central Asia (excluding high income),7E,ECA,2021,,2026-07-13,98.1699981689453,99.629997253418,22179.1768626,Aggregates,,,,Aggregates,Aggregates
+Europe & Central Asia (excluding high income),7E,ECA,2019,,2026-07-13,98.0500030517578,99.6100006103516,19511.551470697,Aggregates,,,,Aggregates,Aggregates
+Europe & Central Asia (excluding high income),7E,ECA,2020,,2026-07-13,98.0899963378906,99.620002746582,19846.6527118457,Aggregates,,,,Aggregates,Aggregates
+Europe & Central Asia (excluding high income),7E,ECA,2018,,2026-07-13,97.8399963378906,99.5500030517578,18367.137563627,Aggregates,,,,Aggregates,Aggregates
+Europe & Central Asia (excluding high income),7E,ECA,2022,,2026-07-13,98.2300033569336,99.6399993896484,25303.5664518492,Aggregates,,,,Aggregates,Aggregates
+Europe & Central Asia (IDA & IBRD countries),T7,TEC,2018,,2026-07-13,98.8000030517578,99.6500015258789,23563.3304708478,Aggregates,,,,Aggregates,Aggregates
+Europe & Central Asia (IDA & IBRD countries),T7,TEC,2022,,2026-07-13,99,99.6999969482422,33113.9262458023,Aggregates,,,,Aggregates,Aggregates
+Europe & Central Asia (IDA & IBRD countries),T7,TEC,2019,,2026-07-13,98.9000015258789,99.6800003051758,25430.3956536262,Aggregates,,,,Aggregates,Aggregates
+Europe & Central Asia (IDA & IBRD countries),T7,TEC,2020,,2026-07-13,98.9300003051758,99.6900024414062,25868.6126368479,Aggregates,,,,Aggregates,Aggregates
+Europe & Central Asia (IDA & IBRD countries),T7,TEC,2021,,2026-07-13,98.9700012207031,99.6999969482422,29918.4650718143,Aggregates,,,,Aggregates,Aggregates
+European Union,EU,EUU,2020,,2026-07-13,NA,NA,47566.4351629128,Aggregates,,,,Aggregates,Aggregates
+European Union,EU,EUU,2019,,2026-07-13,NA,NA,48588.1245287343,Aggregates,,,,Aggregates,Aggregates
+European Union,EU,EUU,2018,,2026-07-13,NA,NA,45055.2034320701,Aggregates,,,,Aggregates,Aggregates
+European Union,EU,EUU,2022,,2026-07-13,NA,NA,58573.2066494976,Aggregates,,,,Aggregates,Aggregates
+European Union,EU,EUU,2021,,2026-07-13,NA,NA,51968.4388292725,Aggregates,,,,Aggregates,Aggregates
+Faroe Islands,FO,FRO,2022,,2026-07-13,NA,NA,75266.2952690413,Europe & Central Asia,Torshavn,-6.91181,61.8926,High income,Not classified
+Faroe Islands,FO,FRO,2020,,2026-07-13,NA,NA,61655.542982019,Europe & Central Asia,Torshavn,-6.91181,61.8926,High income,Not classified
+Faroe Islands,FO,FRO,2019,,2026-07-13,NA,NA,62225.8459648561,Europe & Central Asia,Torshavn,-6.91181,61.8926,High income,Not classified
+Faroe Islands,FO,FRO,2018,,2026-07-13,NA,NA,58931.9758558052,Europe & Central Asia,Torshavn,-6.91181,61.8926,High income,Not classified
+Faroe Islands,FO,FRO,2021,,2026-07-13,NA,NA,68433.2144298182,Europe & Central Asia,Torshavn,-6.91181,61.8926,High income,Not classified
+Fiji,FJ,FJI,2022,,2026-07-13,NA,NA,12980.234013809,East Asia & Pacific,Suva,178.399,-18.1149,Upper middle income,Blend
+Fiji,FJ,FJI,2021,,2026-07-13,92.4300003051758,NA,10322.4279638854,East Asia & Pacific,Suva,178.399,-18.1149,Upper middle income,Blend
+Fiji,FJ,FJI,2019,,2026-07-13,NA,NA,12978.0990352704,East Asia & Pacific,Suva,178.399,-18.1149,Upper middle income,Blend
+Fiji,FJ,FJI,2020,,2026-07-13,NA,NA,10716.2914367663,East Asia & Pacific,Suva,178.399,-18.1149,Upper middle income,Blend
+Fiji,FJ,FJI,2018,,2026-07-13,NA,NA,12984.2072545454,East Asia & Pacific,Suva,178.399,-18.1149,Upper middle income,Blend
+Finland,FI,FIN,2022,,2026-07-13,NA,NA,62133.1375219912,Europe & Central Asia,Helsinki,24.9525,60.1608,High income,Not classified
+Finland,FI,FIN,2019,,2026-07-13,NA,NA,52276.1115723992,Europe & Central Asia,Helsinki,24.9525,60.1608,High income,Not classified
+Finland,FI,FIN,2018,,2026-07-13,NA,NA,49248.6775395866,Europe & Central Asia,Helsinki,24.9525,60.1608,High income,Not classified
+Finland,FI,FIN,2021,,2026-07-13,NA,NA,56790.3766177692,Europe & Central Asia,Helsinki,24.9525,60.1608,High income,Not classified
+Finland,FI,FIN,2020,,2026-07-13,NA,NA,53296.5792798852,Europe & Central Asia,Helsinki,24.9525,60.1608,High income,Not classified
+France,FR,FRA,2019,,2026-07-13,NA,NA,51130.4723140578,Europe & Central Asia,Paris,2.35097,48.8566,High income,Not classified
+France,FR,FRA,2018,,2026-07-13,NA,NA,46381.0590629457,Europe & Central Asia,Paris,2.35097,48.8566,High income,Not classified
+France,FR,FRA,2020,,2026-07-13,NA,NA,49481.8044309655,Europe & Central Asia,Paris,2.35097,48.8566,High income,Not classified
+France,FR,FRA,2022,,2026-07-13,NA,NA,57012.0586826676,Europe & Central Asia,Paris,2.35097,48.8566,High income,Not classified
+France,FR,FRA,2021,,2026-07-13,NA,NA,52517.3354905855,Europe & Central Asia,Paris,2.35097,48.8566,High income,Not classified
+French Polynesia,PF,PYF,2019,,2026-07-13,NA,NA,NA,East Asia & Pacific,Papeete,-149.57,-17.535,High income,Not classified
+French Polynesia,PF,PYF,2021,,2026-07-13,NA,NA,NA,East Asia & Pacific,Papeete,-149.57,-17.535,High income,Not classified
+French Polynesia,PF,PYF,2022,,2026-07-13,NA,NA,NA,East Asia & Pacific,Papeete,-149.57,-17.535,High income,Not classified
+French Polynesia,PF,PYF,2018,,2026-07-13,NA,NA,NA,East Asia & Pacific,Papeete,-149.57,-17.535,High income,Not classified
+French Polynesia,PF,PYF,2020,,2026-07-13,NA,NA,NA,East Asia & Pacific,Papeete,-149.57,-17.535,High income,Not classified
+Gabon,GA,GAB,2022,,2026-07-13,NA,NA,19989.3886367516,Sub-Saharan Africa,Libreville,9.45162,0.38832,Upper middle income,IBRD
+Gabon,GA,GAB,2018,,2026-07-13,NA,NA,15432.0430535353,Sub-Saharan Africa,Libreville,9.45162,0.38832,Upper middle income,IBRD
+Gabon,GA,GAB,2021,,2026-07-13,87.0699996948242,90.7900009155273,18523.5798032135,Sub-Saharan Africa,Libreville,9.45162,0.38832,Upper middle income,IBRD
+Gabon,GA,GAB,2020,,2026-07-13,NA,NA,14477.1308291818,Sub-Saharan Africa,Libreville,9.45162,0.38832,Upper middle income,IBRD
+Gabon,GA,GAB,2019,,2026-07-13,NA,NA,15949.6373739622,Sub-Saharan Africa,Libreville,9.45162,0.38832,Upper middle income,IBRD
+"Gambia, The",GM,GMB,2022,,2026-07-13,NA,NA,3066.82429529872,Sub-Saharan Africa,Banjul,-16.5885,13.4495,Low income,IDA
+"Gambia, The",GM,GMB,2021,,2026-07-13,40.4500007629395,65.2699966430664,2777.79620978324,Sub-Saharan Africa,Banjul,-16.5885,13.4495,Low income,IDA
+"Gambia, The",GM,GMB,2018,,2026-07-13,43.3499984741211,64.9300003051758,2277.44236224191,Sub-Saharan Africa,Banjul,-16.5885,13.4495,Low income,IDA
+"Gambia, The",GM,GMB,2019,,2026-07-13,NA,NA,2421.72318070615,Sub-Saharan Africa,Banjul,-16.5885,13.4495,Low income,IDA
+"Gambia, The",GM,GMB,2020,,2026-07-13,NA,NA,2530.80414937307,Sub-Saharan Africa,Banjul,-16.5885,13.4495,Low income,IDA
+Georgia,GE,GEO,2018,,2026-07-13,99.6500015258789,99.6600036621094,15021.9057577433,Europe & Central Asia,Tbilisi,44.793,41.71,Upper middle income,IBRD
+Georgia,GE,GEO,2020,,2026-07-13,99.943799919436,100,16791.2598654465,Europe & Central Asia,Tbilisi,44.793,41.71,Upper middle income,IBRD
+Georgia,GE,GEO,2022,,2026-07-13,99.5400009155273,99.620002746582,22457.7729614408,Europe & Central Asia,Tbilisi,44.793,41.71,Upper middle income,IBRD
+Georgia,GE,GEO,2021,,2026-07-13,99.9427048582422,100,18915.6534005263,Europe & Central Asia,Tbilisi,44.793,41.71,Upper middle income,IBRD
+Georgia,GE,GEO,2019,,2026-07-13,99.9062814435877,99.9536233601122,16770.1333771469,Europe & Central Asia,Tbilisi,44.793,41.71,Upper middle income,IBRD
+Germany,DE,DEU,2019,,2026-07-13,NA,NA,59310.9693966204,Europe & Central Asia,Berlin,13.4115,52.5235,High income,Not classified
+Germany,DE,DEU,2021,,2026-07-13,NA,NA,62630.7748127737,Europe & Central Asia,Berlin,13.4115,52.5235,High income,Not classified
+Germany,DE,DEU,2018,,2026-07-13,NA,NA,56320.6026829454,Europe & Central Asia,Berlin,13.4115,52.5235,High income,Not classified
+Germany,DE,DEU,2020,,2026-07-13,NA,NA,58704.5861986404,Europe & Central Asia,Berlin,13.4115,52.5235,High income,Not classified
+Germany,DE,DEU,2022,,2026-07-13,NA,NA,69669.6495435563,Europe & Central Asia,Berlin,13.4115,52.5235,High income,Not classified
+Ghana,GH,GHA,2021,,2026-07-13,72.1399993896484,81.3300018310547,6607.50297378321,Sub-Saharan Africa,Accra,-0.20795,5.57045,Lower middle income,IDA
+Ghana,GH,GHA,2019,,2026-07-13,NA,NA,6002.55044678386,Sub-Saharan Africa,Accra,-0.20795,5.57045,Lower middle income,IDA
+Ghana,GH,GHA,2018,,2026-07-13,NA,NA,5536.49795400218,Sub-Saharan Africa,Accra,-0.20795,5.57045,Lower middle income,IDA
+Ghana,GH,GHA,2022,,2026-07-13,NA,NA,7207.01563645025,Sub-Saharan Africa,Accra,-0.20795,5.57045,Lower middle income,IDA
+Ghana,GH,GHA,2020,,2026-07-13,NA,NA,6047.30111673554,Sub-Saharan Africa,Accra,-0.20795,5.57045,Lower middle income,IDA
+Gibraltar,GI,GIB,2019,,2026-07-13,NA,NA,NA,Europe & Central Asia,,,,High income,Not classified
+Gibraltar,GI,GIB,2021,,2026-07-13,NA,NA,NA,Europe & Central Asia,,,,High income,Not classified
+Gibraltar,GI,GIB,2022,,2026-07-13,NA,NA,NA,Europe & Central Asia,,,,High income,Not classified
+Gibraltar,GI,GIB,2018,,2026-07-13,NA,NA,NA,Europe & Central Asia,,,,High income,Not classified
+Gibraltar,GI,GIB,2020,,2026-07-13,NA,NA,NA,Europe & Central Asia,,,,High income,Not classified
+Greece,GR,GRC,2021,,2026-07-13,NA,NA,33528.2271202515,Europe & Central Asia,Athens,23.7166,37.9792,High income,Not classified
+Greece,GR,GRC,2022,,2026-07-13,NA,NA,39447.813910406,Europe & Central Asia,Athens,23.7166,37.9792,High income,Not classified
+Greece,GR,GRC,2020,,2026-07-13,NA,NA,29533.087740299,Europe & Central Asia,Athens,23.7166,37.9792,High income,Not classified
+Greece,GR,GRC,2018,,2026-07-13,NA,NA,29792.0592519585,Europe & Central Asia,Athens,23.7166,37.9792,High income,Not classified
+Greece,GR,GRC,2019,,2026-07-13,NA,NA,31927.3792151369,Europe & Central Asia,Athens,23.7166,37.9792,High income,Not classified
+Greenland,GL,GRL,2021,,2026-07-13,NA,NA,69302.0088788237,Europe & Central Asia,Nuuk,-51.7214,64.1836,High income,Not classified
+Greenland,GL,GRL,2022,,2026-07-13,NA,NA,75708.4296211883,Europe & Central Asia,Nuuk,-51.7214,64.1836,High income,Not classified
+Greenland,GL,GRL,2020,,2026-07-13,NA,NA,64999.4435683064,Europe & Central Asia,Nuuk,-51.7214,64.1836,High income,Not classified
+Greenland,GL,GRL,2018,,2026-07-13,NA,NA,61806.8271308174,Europe & Central Asia,Nuuk,-51.7214,64.1836,High income,Not classified
+Greenland,GL,GRL,2019,,2026-07-13,NA,NA,64264.0564607393,Europe & Central Asia,Nuuk,-51.7214,64.1836,High income,Not classified
+Grenada,GD,GRD,2018,,2026-07-13,NA,NA,15974.8591933124,Latin America & Caribbean,Saint George's,-61.7449,12.0653,Upper middle income,Blend
+Grenada,GD,GRD,2020,,2026-07-13,NA,NA,14361.1267154452,Latin America & Caribbean,Saint George's,-61.7449,12.0653,Upper middle income,Blend
+Grenada,GD,GRD,2022,,2026-07-13,NA,NA,17541.2011831673,Latin America & Caribbean,Saint George's,-61.7449,12.0653,Upper middle income,Blend
+Grenada,GD,GRD,2021,,2026-07-13,NA,NA,15290.250903138,Latin America & Caribbean,Saint George's,-61.7449,12.0653,Upper middle income,Blend
+Grenada,GD,GRD,2019,,2026-07-13,NA,NA,16446.1138871871,Latin America & Caribbean,Saint George's,-61.7449,12.0653,Upper middle income,Blend
+Guam,GU,GUM,2018,,2026-07-13,NA,NA,NA,East Asia & Pacific,Agana,144.794,13.4443,High income,Not classified
+Guam,GU,GUM,2019,,2026-07-13,NA,NA,NA,East Asia & Pacific,Agana,144.794,13.4443,High income,Not classified
+Guam,GU,GUM,2020,,2026-07-13,NA,NA,NA,East Asia & Pacific,Agana,144.794,13.4443,High income,Not classified
+Guam,GU,GUM,2021,,2026-07-13,NA,NA,NA,East Asia & Pacific,Agana,144.794,13.4443,High income,Not classified
+Guam,GU,GUM,2022,,2026-07-13,NA,NA,NA,East Asia & Pacific,Agana,144.794,13.4443,High income,Not classified
+Guatemala,GT,GTM,2019,,2026-07-13,NA,NA,10755.8801029589,Latin America & Caribbean,Guatemala City,-90.5328,14.6248,Upper middle income,IBRD
+Guatemala,GT,GTM,2020,,2026-07-13,NA,NA,10947.3711292197,Latin America & Caribbean,Guatemala City,-90.5328,14.6248,Upper middle income,IBRD
+Guatemala,GT,GTM,2021,,2026-07-13,NA,NA,11825.141273764,Latin America & Caribbean,Guatemala City,-90.5328,14.6248,Upper middle income,IBRD
+Guatemala,GT,GTM,2022,,2026-07-13,78.6100006103516,88.3600006103516,13008.2565459863,Latin America & Caribbean,Guatemala City,-90.5328,14.6248,Upper middle income,IBRD
+Guatemala,GT,GTM,2018,,2026-07-13,76.7200012207031,85.3399963378906,9946.80252245268,Latin America & Caribbean,Guatemala City,-90.5328,14.6248,Upper middle income,IBRD
+Guinea,GN,GIN,2020,,2026-07-13,NA,NA,3331.85663003801,Sub-Saharan Africa,Conakry,-13.7,9.51667,Lower middle income,IDA
+Guinea,GN,GIN,2022,,2026-07-13,NA,NA,4061.71755990026,Sub-Saharan Africa,Conakry,-13.7,9.51667,Lower middle income,IDA
+Guinea,GN,GIN,2019,,2026-07-13,NA,NA,3105.82789015443,Sub-Saharan Africa,Conakry,-13.7,9.51667,Lower middle income,IDA
+Guinea,GN,GIN,2021,,2026-07-13,NA,NA,3738.8051255133,Sub-Saharan Africa,Conakry,-13.7,9.51667,Lower middle income,IDA
+Guinea,GN,GIN,2018,,2026-07-13,27.6900005340576,54.4300003051758,2844.46427670549,Sub-Saharan Africa,Conakry,-13.7,9.51667,Lower middle income,IDA
+Guinea-Bissau,GW,GNB,2020,,2026-07-13,NA,NA,2339.79956661743,Sub-Saharan Africa,Bissau,-15.1804,11.8037,Low income,IDA
+Guinea-Bissau,GW,GNB,2022,,2026-07-13,52.1599998474121,77.3199996948242,2785.7846268362,Sub-Saharan Africa,Bissau,-15.1804,11.8037,Low income,IDA
+Guinea-Bissau,GW,GNB,2019,,2026-07-13,40.3400001525879,71.3399963378906,2247.29524698075,Sub-Saharan Africa,Bissau,-15.1804,11.8037,Low income,IDA
+Guinea-Bissau,GW,GNB,2021,,2026-07-13,NA,NA,2522.12869240841,Sub-Saharan Africa,Bissau,-15.1804,11.8037,Low income,IDA
+Guinea-Bissau,GW,GNB,2018,,2026-07-13,NA,NA,2057.96969129146,Sub-Saharan Africa,Bissau,-15.1804,11.8037,Low income,IDA
+Guyana,GY,GUY,2021,,2026-07-13,NA,NA,22865.9270968882,Latin America & Caribbean,Georgetown,-58.1548,6.80461,High income,IDA
+Guyana,GY,GUY,2018,,2026-07-13,NA,NA,12442.5087185876,Latin America & Caribbean,Georgetown,-58.1548,6.80461,High income,IDA
+Guyana,GY,GUY,2019,,2026-07-13,NA,NA,13240.9713761155,Latin America & Caribbean,Georgetown,-58.1548,6.80461,High income,IDA
+Guyana,GY,GUY,2022,,2026-07-13,NA,NA,39704.6761521236,Latin America & Caribbean,Georgetown,-58.1548,6.80461,High income,IDA
+Guyana,GY,GUY,2020,,2026-07-13,86.9000015258789,84.2099990844727,16819.4228714695,Latin America & Caribbean,Georgetown,-58.1548,6.80461,High income,IDA
+Haiti,HT,HTI,2021,,2026-07-13,NA,NA,3116.56505397604,Latin America & Caribbean,Port-au-Prince,-72.3288,18.5392,Lower middle income,IDA
+Haiti,HT,HTI,2020,,2026-07-13,NA,NA,3103.18066312462,Latin America & Caribbean,Port-au-Prince,-72.3288,18.5392,Lower middle income,IDA
+Haiti,HT,HTI,2019,,2026-07-13,NA,NA,3236.97492504607,Latin America & Caribbean,Port-au-Prince,-72.3288,18.5392,Lower middle income,IDA
+Haiti,HT,HTI,2018,,2026-07-13,NA,NA,3196.97386370614,Latin America & Caribbean,Port-au-Prince,-72.3288,18.5392,Lower middle income,IDA
+Haiti,HT,HTI,2022,,2026-07-13,NA,NA,3245.27176023069,Latin America & Caribbean,Port-au-Prince,-72.3288,18.5392,Lower middle income,IDA
+Heavily indebted poor countries (HIPC),XE,HPC,2021,,2026-07-13,58.6800003051758,72.3499984741211,3038.71814072197,Aggregates,,,,Aggregates,Aggregates
+Heavily indebted poor countries (HIPC),XE,HPC,2020,,2026-07-13,58.060001373291,72.0500030517578,2819.59419004653,Aggregates,,,,Aggregates,Aggregates
+Heavily indebted poor countries (HIPC),XE,HPC,2019,,2026-07-13,57.7000007629395,71.9199981689453,2821.57243709207,Aggregates,,,,Aggregates,Aggregates
+Heavily indebted poor countries (HIPC),XE,HPC,2018,,2026-07-13,57.2799987792969,72,2696.73763647632,Aggregates,,,,Aggregates,Aggregates
+Heavily indebted poor countries (HIPC),XE,HPC,2022,,2026-07-13,59.2700004577637,72.6399993896484,3315.17526375206,Aggregates,,,,Aggregates,Aggregates
+High income,XD,,2022,,2026-07-13,NA,NA,61763.8921910397,NA,NA,NA,NA,NA,NA
+High income,XD,,2018,,2026-07-13,NA,NA,48641.7039453571,NA,NA,NA,NA,NA,NA
+High income,XD,,2019,,2026-07-13,NA,NA,51030.0596237958,NA,NA,NA,NA,NA,NA
+High income,XD,,2020,,2026-07-13,NA,98.129997253418,50047.16318369,NA,NA,NA,NA,NA,NA
+High income,XD,,2021,,2026-07-13,NA,NA,55735.7734268154,NA,NA,NA,NA,NA,NA
+Honduras,HN,HND,2018,,2026-07-13,87.2699966430664,87.1399993896484,5633.3832384519,Latin America & Caribbean,Tegucigalpa,-87.4667,15.1333,Lower middle income,IDA
+Honduras,HN,HND,2019,,2026-07-13,88.7300033569336,88.25,5784.93081057111,Latin America & Caribbean,Tegucigalpa,-87.4667,15.1333,Lower middle income,IDA
+Honduras,HN,HND,2021,,2026-07-13,NA,NA,6202.98078812037,Latin America & Caribbean,Tegucigalpa,-87.4667,15.1333,Lower middle income,IDA
+Honduras,HN,HND,2020,,2026-07-13,NA,NA,5384.69831983038,Latin America & Caribbean,Tegucigalpa,-87.4667,15.1333,Lower middle income,IDA
+Honduras,HN,HND,2022,,2026-07-13,88.9231965153054,87.5788593410573,6804.41504589356,Latin America & Caribbean,Tegucigalpa,-87.4667,15.1333,Lower middle income,IDA
+"Hong Kong SAR, China",HK,HKG,2021,,2026-07-13,NA,NA,65884.9376260603,East Asia & Pacific,,114.109,22.3964,High income,Not classified
+"Hong Kong SAR, China",HK,HKG,2022,,2026-07-13,NA,NA,68590.1858741565,East Asia & Pacific,,114.109,22.3964,High income,Not classified
+"Hong Kong SAR, China",HK,HKG,2020,,2026-07-13,NA,NA,58187.4764072535,East Asia & Pacific,,114.109,22.3964,High income,Not classified
+"Hong Kong SAR, China",HK,HKG,2019,,2026-07-13,NA,NA,61221.4195400701,East Asia & Pacific,,114.109,22.3964,High income,Not classified
+"Hong Kong SAR, China",HK,HKG,2018,,2026-07-13,NA,NA,60900.2752924537,East Asia & Pacific,,114.109,22.3964,High income,Not classified
+Hungary,HU,HUN,2021,,2026-07-13,NA,NA,38887.1909527154,Europe & Central Asia,Budapest,19.0408,47.4984,High income,Not classified
+Hungary,HU,HUN,2018,,2026-07-13,NA,NA,32258.2577892511,Europe & Central Asia,Budapest,19.0408,47.4984,High income,Not classified
+Hungary,HU,HUN,2019,,2026-07-13,NA,NA,35627.2315520858,Europe & Central Asia,Budapest,19.0408,47.4984,High income,Not classified
+Hungary,HU,HUN,2020,,2026-07-13,NA,NA,35583.5855675637,Europe & Central Asia,Budapest,19.0408,47.4984,High income,Not classified
+Hungary,HU,HUN,2022,,2026-07-13,NA,NA,44232.4363539167,Europe & Central Asia,Budapest,19.0408,47.4984,High income,Not classified
+IBRD only,XF,IBD,2018,,2026-07-13,86,92.5599975585938,13663.8085391697,Aggregates,,,,Aggregates,Aggregates
+IBRD only,XF,IBD,2021,,2026-07-13,86.7900009155273,92.9100036621094,16390.9943192501,Aggregates,,,,Aggregates,Aggregates
+IBRD only,XF,IBD,2019,,2026-07-13,86.120002746582,92.5400009155273,14477.6913232968,Aggregates,,,,Aggregates,Aggregates
+IBRD only,XF,IBD,2022,,2026-07-13,87.1900024414062,93.129997253418,18226.9940818677,Aggregates,,,,Aggregates,Aggregates
+IBRD only,XF,IBD,2020,,2026-07-13,86.4899978637695,92.7699966430664,14525.8229564665,Aggregates,,,,Aggregates,Aggregates
+Iceland,IS,ISL,2021,,2026-07-13,NA,NA,62720.7916832797,Europe & Central Asia,Reykjavik,-21.8952,64.1353,High income,Not classified
+Iceland,IS,ISL,2020,,2026-07-13,NA,NA,56840.7423583166,Europe & Central Asia,Reykjavik,-21.8952,64.1353,High income,Not classified
+Iceland,IS,ISL,2019,,2026-07-13,NA,NA,61270.1315624391,Europe & Central Asia,Reykjavik,-21.8952,64.1353,High income,Not classified
+Iceland,IS,ISL,2022,,2026-07-13,NA,NA,76592.3392429534,Europe & Central Asia,Reykjavik,-21.8952,64.1353,High income,Not classified
+Iceland,IS,ISL,2018,,2026-07-13,NA,NA,58105.5882495515,Europe & Central Asia,Reykjavik,-21.8952,64.1353,High income,Not classified
+IDA & IBRD total,ZT,IBT,2019,,2026-07-13,80.5899963378906,88.7200012207031,11821.5980307367,Aggregates,,,,Aggregates,Aggregates
+IDA & IBRD total,ZT,IBT,2018,,2026-07-13,80.4700012207031,88.7699966430664,11193.8922004109,Aggregates,,,,Aggregates,Aggregates
+IDA & IBRD total,ZT,IBT,2021,,2026-07-13,81.1800003051758,89.0299987792969,13235.8358387854,Aggregates,,,,Aggregates,Aggregates
+IDA & IBRD total,ZT,IBT,2022,,2026-07-13,81.5400009155273,89.2300033569336,14655.7063384128,Aggregates,,,,Aggregates,Aggregates
+IDA & IBRD total,ZT,IBT,2020,,2026-07-13,80.8899993896484,88.8899993896484,11830.5520689244,Aggregates,,,,Aggregates,Aggregates
+IDA blend,XH,IDB,2019,,2026-07-13,59.3600006103516,75.5599975585938,6080.97764858023,Aggregates,,,,Aggregates,Aggregates
+IDA blend,XH,IDB,2020,,2026-07-13,59.810001373291,75.8300018310547,6037.07966729885,Aggregates,,,,Aggregates,Aggregates
+IDA blend,XH,IDB,2022,,2026-07-13,60.6599998474121,76.3300018310547,7020.87499158066,Aggregates,,,,Aggregates,Aggregates
+IDA blend,XH,IDB,2021,,2026-07-13,60.2400016784668,76.0800018310547,6382.99566586346,Aggregates,,,,Aggregates,Aggregates
+IDA blend,XH,IDB,2018,,2026-07-13,59.060001373291,75.6900024414062,5828.40490784309,Aggregates,,,,Aggregates,Aggregates
+IDA only,XI,IDX,2022,,2026-07-13,64.4300003051758,76.2900009155273,4283.22697886502,Aggregates,,,,Aggregates,Aggregates
+IDA only,XI,IDX,2019,,2026-07-13,63.0099983215332,75.4199981689453,3606.52665630147,Aggregates,,,,Aggregates,Aggregates
+IDA only,XI,IDX,2021,,2026-07-13,63.9099998474121,75.9199981689453,3916.20866525795,Aggregates,,,,Aggregates,Aggregates
+IDA only,XI,IDX,2018,,2026-07-13,62.5800018310547,75.3300018310547,3416.8301392059702,Aggregates,,,,Aggregates,Aggregates
+IDA only,XI,IDX,2020,,2026-07-13,63.3300018310547,75.5199966430664,3654.22824941863,Aggregates,,,,Aggregates,Aggregates
+IDA total,XG,IDA,2018,,2026-07-13,60.9799995422363,75.1800003051758,4262.01562307117,Aggregates,,,,Aggregates,Aggregates
+IDA total,XG,IDA,2021,,2026-07-13,62.3300018310547,75.6999969482422,4773.92168551026,Aggregates,,,,Aggregates,Aggregates
+IDA total,XG,IDA,2019,,2026-07-13,61.3899993896484,75.1900024414062,4471.40790689188,Aggregates,,,,Aggregates,Aggregates
+IDA total,XG,IDA,2022,,2026-07-13,62.8400001525879,76.0299987792969,5233.90210267334,Aggregates,,,,Aggregates,Aggregates
+IDA total,XG,IDA,2020,,2026-07-13,61.7799987792969,75.3499984741211,4484.60914126436,Aggregates,,,,Aggregates,Aggregates
+India,IN,IND,2020,,2026-07-13,67.5732651200292,83.3278967147349,6766.06119055994,South Asia,New Delhi,77.225,28.6353,Lower middle income,IBRD
+India,IN,IND,2018,,2026-07-13,65.2235287519263,81.9915266673935,6521.97490856972,South Asia,New Delhi,77.225,28.6353,Lower middle income,IBRD
+India,IN,IND,2022,,2026-07-13,69.0999984741211,83.4499969482422,8941.09277447514,South Asia,New Delhi,77.225,28.6353,Lower middle income,IBRD
+India,IN,IND,2019,,2026-07-13,66.9856882300986,82.7755272824041,6945.40309824538,South Asia,New Delhi,77.225,28.6353,Lower middle income,IBRD
+India,IN,IND,2021,,2026-07-13,68.2001669604087,83.8821930381623,7818.65701757504,South Asia,New Delhi,77.225,28.6353,Lower middle income,IBRD
+Indonesia,ID,IDN,2020,,2026-07-13,94.5500030517578,97.4499969482422,11729.3674458448,East Asia & Pacific,Jakarta,106.83,-6.19752,Upper middle income,IBRD
+Indonesia,ID,IDN,2021,,2026-07-13,NA,NA,12757.0746440204,East Asia & Pacific,Jakarta,106.83,-6.19752,Upper middle income,IBRD
+Indonesia,ID,IDN,2019,,2026-07-13,NA,NA,11986.4701508376,East Asia & Pacific,Jakarta,106.83,-6.19752,Upper middle income,IBRD
+Indonesia,ID,IDN,2018,,2026-07-13,93.9899978637695,97.3300018310547,11372.0971987612,East Asia & Pacific,Jakarta,106.83,-6.19752,Upper middle income,IBRD
+Indonesia,ID,IDN,2022,,2026-07-13,NA,NA,14282.6654124401,East Asia & Pacific,Jakarta,106.83,-6.19752,Upper middle income,IBRD
+"Iran, Islamic Rep.",IR,IRN,2022,,2026-07-13,84.6975619987299,92.4980193320286,17542.844026084,Middle East & North Africa,Tehran,51.4447,35.6878,Upper middle income,IBRD
+"Iran, Islamic Rep.",IR,IRN,2021,,2026-07-13,84.5346472002519,92.3819325384009,15884.4276775963,Middle East & North Africa,Tehran,51.4447,35.6878,Upper middle income,IBRD
+"Iran, Islamic Rep.",IR,IRN,2018,,2026-07-13,82.585416401253,91.1753645415195,15324.0674634637,Middle East & North Africa,Tehran,51.4447,35.6878,Upper middle income,IBRD
+"Iran, Islamic Rep.",IR,IRN,2020,,2026-07-13,83.7934345385243,92.0169912325296,15119.3058859964,Middle East & North Africa,Tehran,51.4447,35.6878,Upper middle income,IBRD
+"Iran, Islamic Rep.",IR,IRN,2019,,2026-07-13,83.1382950102884,91.6167106626004,13927.5128074328,Middle East & North Africa,Tehran,51.4447,35.6878,Upper middle income,IBRD
+Iraq,IQ,IRQ,2020,,2026-07-13,NA,NA,10573.9304750715,Middle East & North Africa,Baghdad,44.394,33.3302,Upper middle income,IBRD
+Iraq,IQ,IRQ,2019,,2026-07-13,NA,NA,12248.5917385963,Middle East & North Africa,Baghdad,44.394,33.3302,Upper middle income,IBRD
+Iraq,IQ,IRQ,2022,,2026-07-13,NA,NA,14388.8485236797,Middle East & North Africa,Baghdad,44.394,33.3302,Upper middle income,IBRD
+Iraq,IQ,IRQ,2021,,2026-07-13,77.7522068566833,90.3085294974008,12731.7535755128,Middle East & North Africa,Baghdad,44.394,33.3302,Upper middle income,IBRD
+Iraq,IQ,IRQ,2018,,2026-07-13,76.2799987792969,NA,12034.4011214944,Middle East & North Africa,Baghdad,44.394,33.3302,Upper middle income,IBRD
+Ireland,IE,IRL,2019,,2026-07-13,NA,NA,92042.2566065385,Europe & Central Asia,Dublin,-6.26749,53.3441,High income,Not classified
+Ireland,IE,IRL,2022,,2026-07-13,NA,NA,138464.829172919,Europe & Central Asia,Dublin,-6.26749,53.3441,High income,Not classified
+Ireland,IE,IRL,2021,,2026-07-13,NA,NA,116702.85817485,Europe & Central Asia,Dublin,-6.26749,53.3441,High income,Not classified
+Ireland,IE,IRL,2020,,2026-07-13,NA,NA,97677.4943055886,Europe & Central Asia,Dublin,-6.26749,53.3441,High income,Not classified
+Ireland,IE,IRL,2018,,2026-07-13,NA,NA,86368.9782047908,Europe & Central Asia,Dublin,-6.26749,53.3441,High income,Not classified
+Isle of Man,IM,IMN,2020,,2026-07-13,NA,NA,NA,Europe & Central Asia,Douglas,-4.47928,54.1509,High income,Not classified
+Isle of Man,IM,IMN,2021,,2026-07-13,NA,NA,NA,Europe & Central Asia,Douglas,-4.47928,54.1509,High income,Not classified
+Isle of Man,IM,IMN,2022,,2026-07-13,NA,NA,NA,Europe & Central Asia,Douglas,-4.47928,54.1509,High income,Not classified
+Isle of Man,IM,IMN,2018,,2026-07-13,NA,NA,NA,Europe & Central Asia,Douglas,-4.47928,54.1509,High income,Not classified
+Isle of Man,IM,IMN,2019,,2026-07-13,NA,NA,NA,Europe & Central Asia,Douglas,-4.47928,54.1509,High income,Not classified
+Israel,IL,ISR,2022,,2026-07-13,NA,NA,53616.7140829107,Middle East & North Africa,,35.2035,31.7717,High income,Not classified
+Israel,IL,ISR,2020,,2026-07-13,NA,NA,40969.2987342816,Middle East & North Africa,,35.2035,31.7717,High income,Not classified
+Israel,IL,ISR,2021,,2026-07-13,NA,NA,46151.100820403,Middle East & North Africa,,35.2035,31.7717,High income,Not classified
+Israel,IL,ISR,2018,,2026-07-13,NA,NA,40101.487265134,Middle East & North Africa,,35.2035,31.7717,High income,Not classified
+Israel,IL,ISR,2019,,2026-07-13,NA,NA,41176.910821106,Middle East & North Africa,,35.2035,31.7717,High income,Not classified
+Italy,IT,ITA,2019,,2026-07-13,99.2200012207031,99.4800033569336,46661.9105159611,Europe & Central Asia,Rome,12.4823,41.8955,High income,Not classified
+Italy,IT,ITA,2022,,2026-07-13,NA,NA,57260.8945372493,Europe & Central Asia,Rome,12.4823,41.8955,High income,Not classified
+Italy,IT,ITA,2020,,2026-07-13,NA,NA,44435.6434393527,Europe & Central Asia,Rome,12.4823,41.8955,High income,Not classified
+Italy,IT,ITA,2018,,2026-07-13,NA,NA,43583.3823241172,Europe & Central Asia,Rome,12.4823,41.8955,High income,Not classified
+Italy,IT,ITA,2021,,2026-07-13,NA,NA,49825.3934111848,Europe & Central Asia,Rome,12.4823,41.8955,High income,Not classified
+Jamaica,JM,JAM,2019,,2026-07-13,NA,NA,10845.0113635875,Latin America & Caribbean,Kingston,-76.792,17.9927,Upper middle income,IBRD
+Jamaica,JM,JAM,2020,,2026-07-13,NA,NA,9764.3525879784,Latin America & Caribbean,Kingston,-76.792,17.9927,Upper middle income,IBRD
+Jamaica,JM,JAM,2021,,2026-07-13,NA,NA,10430.6909771759,Latin America & Caribbean,Kingston,-76.792,17.9927,Upper middle income,IBRD
+Jamaica,JM,JAM,2022,,2026-07-13,90.8099975585938,NA,11885.8863913319,Latin America & Caribbean,Kingston,-76.792,17.9927,Upper middle income,IBRD
+Jamaica,JM,JAM,2018,,2026-07-13,NA,NA,10752.7406650924,Latin America & Caribbean,Kingston,-76.792,17.9927,Upper middle income,IBRD
+Japan,JP,JPN,2020,,2026-07-13,NA,NA,43560.021428549,East Asia & Pacific,Tokyo,139.77,35.67,High income,Not classified
+Japan,JP,JPN,2021,,2026-07-13,NA,NA,45999.4617966896,East Asia & Pacific,Tokyo,139.77,35.67,High income,Not classified
+Japan,JP,JPN,2018,,2026-07-13,NA,NA,43090.0699981402,East Asia & Pacific,Tokyo,139.77,35.67,High income,Not classified
+Japan,JP,JPN,2019,,2026-07-13,NA,NA,43743.5313931194,East Asia & Pacific,Tokyo,139.77,35.67,High income,Not classified
+Japan,JP,JPN,2022,,2026-07-13,NA,NA,49245.964174373,East Asia & Pacific,Tokyo,139.77,35.67,High income,Not classified
+Jordan,JO,JOR,2022,,2026-07-13,NA,NA,10880.9956299022,Middle East & North Africa,Amman,35.9263,31.9497,Lower middle income,IBRD
+Jordan,JO,JOR,2018,,2026-07-13,94.1600036621094,96.75,9889.90818777299,Middle East & North Africa,Amman,35.9263,31.9497,Lower middle income,IBRD
+Jordan,JO,JOR,2020,,2026-07-13,NA,NA,10506.7284780872,Middle East & North Africa,Amman,35.9263,31.9497,Lower middle income,IBRD
+Jordan,JO,JOR,2021,,2026-07-13,NA,NA,10056.5611261239,Middle East & North Africa,Amman,35.9263,31.9497,Lower middle income,IBRD
+Jordan,JO,JOR,2019,,2026-07-13,NA,NA,10305.6561841508,Middle East & North Africa,Amman,35.9263,31.9497,Lower middle income,IBRD
+Kazakhstan,KZ,KAZ,2020,,2026-07-13,NA,NA,29039.8229624509,Europe & Central Asia,Astana,71.4382,51.1879,Upper middle income,IBRD
+Kazakhstan,KZ,KAZ,2018,,2026-07-13,NA,NA,25096.1285862615,Europe & Central Asia,Astana,71.4382,51.1879,Upper middle income,IBRD
+Kazakhstan,KZ,KAZ,2019,,2026-07-13,NA,NA,28689.2710838374,Europe & Central Asia,Astana,71.4382,51.1879,Upper middle income,IBRD
+Kazakhstan,KZ,KAZ,2022,,2026-07-13,NA,NA,35889.3953214448,Europe & Central Asia,Astana,71.4382,51.1879,Upper middle income,IBRD
+Kazakhstan,KZ,KAZ,2021,,2026-07-13,NA,NA,32945.8515725823,Europe & Central Asia,Astana,71.4382,51.1879,Upper middle income,IBRD
+Kenya,KE,KEN,2018,,2026-07-13,NA,NA,4411.56104120886,Sub-Saharan Africa,Nairobi,36.8126,-1.27975,Lower middle income,Blend
+Kenya,KE,KEN,2022,,2026-07-13,NA,NA,5882.29066433207,Sub-Saharan Africa,Nairobi,36.8126,-1.27975,Lower middle income,Blend
+Kenya,KE,KEN,2021,,2026-07-13,NA,NA,5338.85243382781,Sub-Saharan Africa,Nairobi,36.8126,-1.27975,Lower middle income,Blend
+Kenya,KE,KEN,2019,,2026-07-13,NA,NA,4687.37782325306,Sub-Saharan Africa,Nairobi,36.8126,-1.27975,Lower middle income,Blend
+Kenya,KE,KEN,2020,,2026-07-13,NA,NA,4792.57315847182,Sub-Saharan Africa,Nairobi,36.8126,-1.27975,Lower middle income,Blend
+Kiribati,KI,KIR,2020,,2026-07-13,98.8590122077714,98.5945571556376,2715.27546461551,East Asia & Pacific,Tarawa,172.979,1.32905,Lower middle income,IDA
+Kiribati,KI,KIR,2019,,2026-07-13,NA,NA,2761.74331450078,East Asia & Pacific,Tarawa,172.979,1.32905,Lower middle income,IDA
+Kiribati,KI,KIR,2022,,2026-07-13,NA,NA,3349.59804202737,East Asia & Pacific,Tarawa,172.979,1.32905,Lower middle income,IDA
+Kiribati,KI,KIR,2018,,2026-07-13,98.6100006103516,97.25,2669.39256773617,East Asia & Pacific,Tarawa,172.979,1.32905,Lower middle income,IDA
+Kiribati,KI,KIR,2021,,2026-07-13,NA,NA,3024.21029665634,East Asia & Pacific,Tarawa,172.979,1.32905,Lower middle income,IDA
+"Korea, Dem. People's Rep.",KP,PRK,2022,,2026-07-13,NA,NA,NA,East Asia & Pacific,Pyongyang,125.754,39.0319,Low income,Not classified
+"Korea, Dem. People's Rep.",KP,PRK,2020,,2026-07-13,NA,NA,NA,East Asia & Pacific,Pyongyang,125.754,39.0319,Low income,Not classified
+"Korea, Dem. People's Rep.",KP,PRK,2021,,2026-07-13,NA,NA,NA,East Asia & Pacific,Pyongyang,125.754,39.0319,Low income,Not classified
+"Korea, Dem. People's Rep.",KP,PRK,2019,,2026-07-13,NA,NA,NA,East Asia & Pacific,Pyongyang,125.754,39.0319,Low income,Not classified
+"Korea, Dem. People's Rep.",KP,PRK,2018,,2026-07-13,NA,NA,NA,East Asia & Pacific,Pyongyang,125.754,39.0319,Low income,Not classified
+"Korea, Rep.",KR,KOR,2019,,2026-07-13,NA,NA,46511.2196957018,East Asia & Pacific,Seoul,126.957,37.5323,High income,Not classified
+"Korea, Rep.",KR,KOR,2022,,2026-07-13,NA,NA,55509.3368761174,East Asia & Pacific,Seoul,126.957,37.5323,High income,Not classified
+"Korea, Rep.",KR,KOR,2018,,2026-07-13,NA,NA,45511.0803506331,East Asia & Pacific,Seoul,126.957,37.5323,High income,Not classified
+"Korea, Rep.",KR,KOR,2020,,2026-07-13,NA,NA,47881.4921344193,East Asia & Pacific,Seoul,126.957,37.5323,High income,Not classified
+"Korea, Rep.",KR,KOR,2021,,2026-07-13,NA,NA,51718.2518656631,East Asia & Pacific,Seoul,126.957,37.5323,High income,Not classified
+Kosovo,XK,XKX,2022,,2026-07-13,NA,NA,13948.6857891476,Europe & Central Asia,Pristina,20.926,42.565,Upper middle income,IDA
+Kosovo,XK,XKX,2020,,2026-07-13,NA,NA,10532.5054692849,Europe & Central Asia,Pristina,20.926,42.565,Upper middle income,IDA
+Kosovo,XK,XKX,2021,,2026-07-13,NA,NA,12362.4210181213,Europe & Central Asia,Pristina,20.926,42.565,Upper middle income,IDA
+Kosovo,XK,XKX,2019,,2026-07-13,NA,NA,10861.0531745974,Europe & Central Asia,Pristina,20.926,42.565,Upper middle income,IDA
+Kosovo,XK,XKX,2018,,2026-07-13,NA,NA,10018.7387080811,Europe & Central Asia,Pristina,20.926,42.565,Upper middle income,IDA
+Kuwait,KW,KWT,2019,,2026-07-13,NA,NA,50703.0001343301,Middle East & North Africa,Kuwait City,47.9824,29.3721,High income,Not classified
+Kuwait,KW,KWT,2020,,2026-07-13,95.3499984741211,97.0500030517578,41461.7235642777,Middle East & North Africa,Kuwait City,47.9824,29.3721,High income,Not classified
+Kuwait,KW,KWT,2018,,2026-07-13,94.9100036621094,96.6699981689453,51370.7320595252,Middle East & North Africa,Kuwait City,47.9824,29.3721,High income,Not classified
+Kuwait,KW,KWT,2022,,2026-07-13,NA,NA,55034.2790289403,Middle East & North Africa,Kuwait City,47.9824,29.3721,High income,Not classified
+Kuwait,KW,KWT,2021,,2026-07-13,NA,NA,50651.9575337091,Middle East & North Africa,Kuwait City,47.9824,29.3721,High income,Not classified
+Kyrgyz Republic,KG,KGZ,2018,,2026-07-13,NA,NA,4777.94175395575,Europe & Central Asia,Bishkek,74.6057,42.8851,Lower middle income,IDA
+Kyrgyz Republic,KG,KGZ,2019,,2026-07-13,NA,NA,5304.22758314405,Europe & Central Asia,Bishkek,74.6057,42.8851,Lower middle income,IDA
+Kyrgyz Republic,KG,KGZ,2022,,2026-07-13,NA,NA,6576.46977080639,Europe & Central Asia,Bishkek,74.6057,42.8851,Lower middle income,IDA
+Kyrgyz Republic,KG,KGZ,2020,,2026-07-13,NA,NA,5178.5619670404,Europe & Central Asia,Bishkek,74.6057,42.8851,Lower middle income,IDA
+Kyrgyz Republic,KG,KGZ,2021,,2026-07-13,NA,NA,5736.47883415154,Europe & Central Asia,Bishkek,74.6057,42.8851,Lower middle income,IDA
+Lao PDR,LA,LAO,2020,,2026-07-13,NA,NA,7913.38660650276,East Asia & Pacific,Vientiane,102.177,18.5826,Lower middle income,IDA
+Lao PDR,LA,LAO,2021,,2026-07-13,NA,NA,8080.43553249923,East Asia & Pacific,Vientiane,102.177,18.5826,Lower middle income,IDA
+Lao PDR,LA,LAO,2019,,2026-07-13,NA,NA,7743.21906534261,East Asia & Pacific,Vientiane,102.177,18.5826,Lower middle income,IDA
+Lao PDR,LA,LAO,2022,,2026-07-13,NA,89.869783101065,8765.05131747163,East Asia & Pacific,Vientiane,102.177,18.5826,Lower middle income,IDA
+Lao PDR,LA,LAO,2018,,2026-07-13,NA,NA,7486.86452700433,East Asia & Pacific,Vientiane,102.177,18.5826,Lower middle income,IDA
+Late-demographic dividend,V3,LTE,2019,,2026-07-13,94.9300003051758,97.5500030517578,19218.2518104829,Aggregates,,,,Aggregates,Aggregates
+Late-demographic dividend,V3,LTE,2022,,2026-07-13,95.4499969482422,97.7900009155273,24507.588755014,Aggregates,,,,Aggregates,Aggregates
+Late-demographic dividend,V3,LTE,2020,,2026-07-13,95.0999984741211,97.629997253418,19505.7754934772,Aggregates,,,,Aggregates,Aggregates
+Late-demographic dividend,V3,LTE,2021,,2026-07-13,95.2699966430664,97.7099990844727,22189.7622837471,Aggregates,,,,Aggregates,Aggregates
+Late-demographic dividend,V3,LTE,2018,,2026-07-13,94.75,97.4700012207031,17905.342700049,Aggregates,,,,Aggregates,Aggregates
+Latin America & Caribbean,ZJ,LCN,2022,,2026-07-13,94.3899993896484,95,20844.4102356927,NA,NA,NA,NA,NA,NA
+Latin America & Caribbean,ZJ,LCN,2018,,2026-07-13,93.7399978637695,94.4899978637695,16898.8640028537,NA,NA,NA,NA,NA,NA
+Latin America & Caribbean,ZJ,LCN,2019,,2026-07-13,93.9300003051758,94.6399993896484,17324.1729899166,NA,NA,NA,NA,NA,NA
+Latin America & Caribbean,ZJ,LCN,2020,,2026-07-13,93.9899978637695,94.6900024414062,16661.9080916866,NA,NA,NA,NA,NA,NA
+Latin America & Caribbean,ZJ,LCN,2021,,2026-07-13,94.1900024414062,94.8300018310547,18696.3210341683,NA,NA,NA,NA,NA,NA
+Latin America & Caribbean (excluding high income),XJ,LAC,2022,,2026-07-13,94.1100006103516,94.7799987792969,20076.1307172179,Aggregates,,,,Aggregates,Aggregates
+Latin America & Caribbean (excluding high income),XJ,LAC,2019,,2026-07-13,93.6100006103516,94.4000015258789,16684.388146346,Aggregates,,,,Aggregates,Aggregates
+Latin America & Caribbean (excluding high income),XJ,LAC,2021,,2026-07-13,93.9000015258789,94.6100006103516,17991.1283749974,Aggregates,,,,Aggregates,Aggregates
+Latin America & Caribbean (excluding high income),XJ,LAC,2020,,2026-07-13,93.6800003051758,94.4499969482422,16054.1366206643,Aggregates,,,,Aggregates,Aggregates
+Latin America & Caribbean (excluding high income),XJ,LAC,2018,,2026-07-13,93.4100036621094,94.2300033569336,16293.062992205,Aggregates,,,,Aggregates,Aggregates
+Latin America & the Caribbean (IDA & IBRD countries),T2,TLA,2019,,2026-07-13,93.8199996948242,94.5500030517578,17246.6439522841,Aggregates,,,,Aggregates,Aggregates
+Latin America & the Caribbean (IDA & IBRD countries),T2,TLA,2018,,2026-07-13,93.629997253418,94.4000015258789,16835.0994009151,Aggregates,,,,Aggregates,Aggregates
+Latin America & the Caribbean (IDA & IBRD countries),T2,TLA,2020,,2026-07-13,93.8899993896484,94.5999984741211,16583.0599942302,Aggregates,,,,Aggregates,Aggregates
+Latin America & the Caribbean (IDA & IBRD countries),T2,TLA,2022,,2026-07-13,94.3000030517578,94.9199981689453,20743.0336304211,Aggregates,,,,Aggregates,Aggregates
+Latin America & the Caribbean (IDA & IBRD countries),T2,TLA,2021,,2026-07-13,94.0999984741211,94.75,18609.1190317645,Aggregates,,,,Aggregates,Aggregates
+Latvia,LV,LVA,2018,,2026-07-13,NA,NA,29817.8047263182,Europe & Central Asia,Riga,24.1048,56.9465,High income,Not classified
+Latvia,LV,LVA,2021,,2026-07-13,NA,NA,36912.0130602161,Europe & Central Asia,Riga,24.1048,56.9465,High income,Not classified
+Latvia,LV,LVA,2022,,2026-07-13,NA,NA,40546.4638799692,Europe & Central Asia,Riga,24.1048,56.9465,High income,Not classified
+Latvia,LV,LVA,2019,,2026-07-13,NA,NA,32199.0960377091,Europe & Central Asia,Riga,24.1048,56.9465,High income,Not classified
+Latvia,LV,LVA,2020,,2026-07-13,NA,NA,32741.4207691987,Europe & Central Asia,Riga,24.1048,56.9465,High income,Not classified
+Least developed countries: UN classification,XL,LDC,2021,,2026-07-13,60.5200004577637,73.8199996948242,3723.8118415625,Aggregates,,,,Aggregates,Aggregates
+Least developed countries: UN classification,XL,LDC,2020,,2026-07-13,59.8199996948242,73.370002746582,3497.11693341957,Aggregates,,,,Aggregates,Aggregates
+Least developed countries: UN classification,XL,LDC,2019,,2026-07-13,59.4599990844727,73.2799987792969,3443.68736951097,Aggregates,,,,Aggregates,Aggregates
+Least developed countries: UN classification,XL,LDC,2022,,2026-07-13,61.1399993896484,74.2399978637695,4093.48384874803,Aggregates,,,,Aggregates,Aggregates
+Least developed countries: UN classification,XL,LDC,2018,,2026-07-13,59,73.2200012207031,3246.95099345522,Aggregates,,,,Aggregates,Aggregates
+Lebanon,LB,LBN,2018,,2026-07-13,90.25,95.2600021362305,21985.4884702241,Middle East & North Africa,Beirut,35.5134,33.8872,Lower middle income,IBRD
+Lebanon,LB,LBN,2020,,2026-07-13,NA,NA,16259.7051312281,Middle East & North Africa,Beirut,35.5134,33.8872,Lower middle income,IBRD
+Lebanon,LB,LBN,2021,,2026-07-13,NA,NA,11599.7755083765,Middle East & North Africa,Beirut,35.5134,33.8872,Lower middle income,IBRD
+Lebanon,LB,LBN,2022,,2026-07-13,NA,NA,12290.8925567636,Middle East & North Africa,Beirut,35.5134,33.8872,Lower middle income,IBRD
+Lebanon,LB,LBN,2019,,2026-07-13,89.517252692079,94.7720809393739,21710.4648750807,Middle East & North Africa,Beirut,35.5134,33.8872,Lower middle income,IBRD
+Lesotho,LS,LSO,2021,,2026-07-13,NA,NA,2544.78249551214,Sub-Saharan Africa,Maseru,27.7167,-29.5208,Lower middle income,IDA
+Lesotho,LS,LSO,2020,,2026-07-13,NA,NA,2559.09776077846,Sub-Saharan Africa,Maseru,27.7167,-29.5208,Lower middle income,IDA
+Lesotho,LS,LSO,2022,,2026-07-13,NA,NA,2760.87343646139,Sub-Saharan Africa,Maseru,27.7167,-29.5208,Lower middle income,IDA
+Lesotho,LS,LSO,2019,,2026-07-13,97.5478352060952,87.565625253503,2568.34114362719,Sub-Saharan Africa,Maseru,27.7167,-29.5208,Lower middle income,IDA
+Lesotho,LS,LSO,2018,,2026-07-13,91.7900009155273,80.2300033569336,2632.28775223004,Sub-Saharan Africa,Maseru,27.7167,-29.5208,Lower middle income,IDA
+Liberia,LR,LBR,2019,,2026-07-13,NA,NA,1899.52200972855,Sub-Saharan Africa,Monrovia,-10.7957,6.30039,Low income,IDA
+Liberia,LR,LBR,2022,,2026-07-13,NA,NA,1691.30467616419,Sub-Saharan Africa,Monrovia,-10.7957,6.30039,Low income,IDA
+Liberia,LR,LBR,2018,,2026-07-13,NA,NA,1799.72751397748,Sub-Saharan Africa,Monrovia,-10.7957,6.30039,Low income,IDA
+Liberia,LR,LBR,2020,,2026-07-13,NA,NA,1659.52109145991,Sub-Saharan Africa,Monrovia,-10.7957,6.30039,Low income,IDA
+Liberia,LR,LBR,2021,,2026-07-13,NA,NA,1539.20892304674,Sub-Saharan Africa,Monrovia,-10.7957,6.30039,Low income,IDA
+Libya,LY,LBY,2018,,2026-07-13,NA,NA,18879.3151301984,Middle East & North Africa,Tripoli,13.1072,32.8578,Upper middle income,IBRD
+Libya,LY,LBY,2020,,2026-07-13,NA,NA,10954.799045265,Middle East & North Africa,Tripoli,13.1072,32.8578,Upper middle income,IBRD
+Libya,LY,LBY,2021,,2026-07-13,NA,NA,12641.5097714075,Middle East & North Africa,Tripoli,13.1072,32.8578,Upper middle income,IBRD
+Libya,LY,LBY,2019,,2026-07-13,NA,NA,16194.1082061146,Middle East & North Africa,Tripoli,13.1072,32.8578,Upper middle income,IBRD
+Libya,LY,LBY,2022,,2026-07-13,NA,NA,12264.4456986569,Middle East & North Africa,Tripoli,13.1072,32.8578,Upper middle income,IBRD
+Liechtenstein,LI,LIE,2022,,2026-07-13,NA,NA,NA,Europe & Central Asia,Vaduz,9.52148,47.1411,High income,Not classified
+Liechtenstein,LI,LIE,2021,,2026-07-13,NA,NA,NA,Europe & Central Asia,Vaduz,9.52148,47.1411,High income,Not classified
+Liechtenstein,LI,LIE,2018,,2026-07-13,NA,NA,NA,Europe & Central Asia,Vaduz,9.52148,47.1411,High income,Not classified
+Liechtenstein,LI,LIE,2020,,2026-07-13,NA,NA,NA,Europe & Central Asia,Vaduz,9.52148,47.1411,High income,Not classified
+Liechtenstein,LI,LIE,2019,,2026-07-13,NA,NA,NA,Europe & Central Asia,Vaduz,9.52148,47.1411,High income,Not classified
+Lithuania,LT,LTU,2020,,2026-07-13,NA,NA,41262.7276941725,Europe & Central Asia,Vilnius,25.2799,54.6896,High income,Not classified
+Lithuania,LT,LTU,2019,,2026-07-13,NA,NA,40563.8304884555,Europe & Central Asia,Vilnius,25.2799,54.6896,High income,Not classified
+Lithuania,LT,LTU,2021,,2026-07-13,NA,NA,45897.3715026327,Europe & Central Asia,Vilnius,25.2799,54.6896,High income,Not classified
+Lithuania,LT,LTU,2018,,2026-07-13,NA,NA,36491.9385223689,Europe & Central Asia,Vilnius,25.2799,54.6896,High income,Not classified
+Lithuania,LT,LTU,2022,,2026-07-13,NA,NA,50653.3394443751,Europe & Central Asia,Vilnius,25.2799,54.6896,High income,Not classified
+Low & middle income,XO,LMY,2021,,2026-07-13,80.9499969482422,88.9199981689453,12281.3196390022,Aggregates,,,,Aggregates,Aggregates
+Low & middle income,XO,LMY,2020,,2026-07-13,80.6600036621094,88.7699966430664,11034.820011849,Aggregates,,,,Aggregates,Aggregates
+Low & middle income,XO,LMY,2019,,2026-07-13,80.3499984741211,88.6100006103516,11029.3134153796,Aggregates,,,,Aggregates,Aggregates
+Low & middle income,XO,LMY,2022,,2026-07-13,81.3199996948242,89.120002746582,13642.9925221372,Aggregates,,,,Aggregates,Aggregates
+Low & middle income,XO,LMY,2018,,2026-07-13,80.2200012207031,88.6600036621094,10467.1783406202,Aggregates,,,,Aggregates,Aggregates
+Low income,XM,,2020,,2026-07-13,54.0800018310547,69.9400024414062,2081.01922060934,NA,NA,NA,NA,NA,NA
+Low income,XM,,2021,,2026-07-13,54.7000007629395,70.2099990844727,2217.86921809681,NA,NA,NA,NA,NA,NA
+Low income,XM,,2019,,2026-07-13,53.8499984741211,69.8899993896484,2069.67273834445,NA,NA,NA,NA,NA,NA
+Low income,XM,,2022,,2026-07-13,55.2999992370605,70.4700012207031,2396.78981484032,NA,NA,NA,NA,NA,NA
+Low income,XM,,2018,,2026-07-13,53.5699996948242,70.1500015258789,2001.57331274951,NA,NA,NA,NA,NA,NA
+Lower middle income,XN,,2021,,2026-07-13,70.2300033569336,82.9400024414062,7838.34718454926,NA,NA,NA,NA,NA,NA
+Lower middle income,XN,,2022,,2026-07-13,71,83.4199981689453,8825.03085606193,NA,NA,NA,NA,NA,NA
+Lower middle income,XN,,2019,,2026-07-13,68.7099990844727,81.9899978637695,7106.74199743091,NA,NA,NA,NA,NA,NA
+Lower middle income,XN,,2018,,2026-07-13,68.5999984741211,82.1500015258789,6691.05669354036,NA,NA,NA,NA,NA,NA
+Lower middle income,XN,,2020,,2026-07-13,69.4800033569336,82.4800033569336,7078.0049062502,NA,NA,NA,NA,NA,NA
+Luxembourg,LU,LUX,2020,,2026-07-13,NA,NA,122066.739147202,Europe & Central Asia,Luxembourg,6.1296,49.61,High income,Not classified
+Luxembourg,LU,LUX,2021,,2026-07-13,NA,NA,136772.443753292,Europe & Central Asia,Luxembourg,6.1296,49.61,High income,Not classified
+Luxembourg,LU,LUX,2018,,2026-07-13,NA,NA,116638.414163882,Europe & Central Asia,Luxembourg,6.1296,49.61,High income,Not classified
+Luxembourg,LU,LUX,2022,,2026-07-13,NA,NA,146919.145398495,Europe & Central Asia,Luxembourg,6.1296,49.61,High income,Not classified
+Luxembourg,LU,LUX,2019,,2026-07-13,NA,NA,121371.73990307,Europe & Central Asia,Luxembourg,6.1296,49.61,High income,Not classified
+"Macao SAR, China",MO,MAC,2022,,2026-07-13,NA,NA,64183.3559914099,East Asia & Pacific,,113.55,22.1667,High income,Not classified
+"Macao SAR, China",MO,MAC,2019,,2026-07-13,NA,NA,126029.622371097,East Asia & Pacific,,113.55,22.1667,High income,Not classified
+"Macao SAR, China",MO,MAC,2021,,2026-07-13,NA,NA,73374.4486829589,East Asia & Pacific,,113.55,22.1667,High income,Not classified
+"Macao SAR, China",MO,MAC,2018,,2026-07-13,NA,NA,129457.998600118,East Asia & Pacific,,113.55,22.1667,High income,Not classified
+"Macao SAR, China",MO,MAC,2020,,2026-07-13,NA,NA,57077.5325705099,East Asia & Pacific,,113.55,22.1667,High income,Not classified
+Madagascar,MG,MDG,2020,,2026-07-13,NA,NA,1490.32312839072,Sub-Saharan Africa,Antananarivo,45.7167,-20.4667,Low income,IDA
+Madagascar,MG,MDG,2019,,2026-07-13,NA,NA,1612.29772715626,Sub-Saharan Africa,Antananarivo,45.7167,-20.4667,Low income,IDA
+Madagascar,MG,MDG,2018,,2026-07-13,75.0699996948242,78.379997253418,1546.59563549795,Sub-Saharan Africa,Antananarivo,45.7167,-20.4667,Low income,IDA
+Madagascar,MG,MDG,2021,,2026-07-13,71.75,77.9000015258789,1577.43246056529,Sub-Saharan Africa,Antananarivo,45.7167,-20.4667,Low income,IDA
+Madagascar,MG,MDG,2022,,2026-07-13,NA,NA,1716.40079421689,Sub-Saharan Africa,Antananarivo,45.7167,-20.4667,Low income,IDA
+Malawi,MW,MWI,2022,,2026-07-13,NA,NA,1778.02399491871,Sub-Saharan Africa,Lilongwe,33.7703,-13.9899,Low income,IDA
+Malawi,MW,MWI,2019,,2026-07-13,NA,NA,1450.01008064784,Sub-Saharan Africa,Lilongwe,33.7703,-13.9899,Low income,IDA
+Malawi,MW,MWI,2021,,2026-07-13,NA,NA,1687.59358179651,Sub-Saharan Africa,Lilongwe,33.7703,-13.9899,Low income,IDA
+Malawi,MW,MWI,2020,,2026-07-13,62.6800003051758,78.620002746582,1513.45990803344,Sub-Saharan Africa,Lilongwe,33.7703,-13.9899,Low income,IDA
+Malawi,MW,MWI,2018,,2026-07-13,71.0699996948242,82.879997253418,1363.79445595088,Sub-Saharan Africa,Lilongwe,33.7703,-13.9899,Low income,IDA
+Malaysia,MY,MYS,2019,,2026-07-13,93.6500015258789,96.2200012207031,28933.928297233,East Asia & Pacific,Kuala Lumpur,101.684,3.12433,Upper middle income,IBRD
+Malaysia,MY,MYS,2018,,2026-07-13,93.5,96.120002746582,27793.5674222948,East Asia & Pacific,Kuala Lumpur,101.684,3.12433,Upper middle income,IBRD
+Malaysia,MY,MYS,2020,,2026-07-13,NA,NA,27474.7361378236,East Asia & Pacific,Kuala Lumpur,101.684,3.12433,Upper middle income,IBRD
+Malaysia,MY,MYS,2021,,2026-07-13,NA,NA,29822.8491831618,East Asia & Pacific,Kuala Lumpur,101.684,3.12433,Upper middle income,IBRD
+Malaysia,MY,MYS,2022,,2026-07-13,94.6699981689453,96.8199996948242,34414.4136245222,East Asia & Pacific,Kuala Lumpur,101.684,3.12433,Upper middle income,IBRD
+Maldives,MV,MDV,2022,,2026-07-13,NA,NA,22876.8862033838,South Asia,Male,73.5109,4.1742,Upper middle income,IDA
+Maldives,MV,MDV,2021,,2026-07-13,NA,NA,19052.6224904311,South Asia,Male,73.5109,4.1742,Upper middle income,IDA
+Maldives,MV,MDV,2019,,2026-07-13,98.2600021362305,98.1600036621094,23077.2112236652,South Asia,Male,73.5109,4.1742,Upper middle income,IDA
+Maldives,MV,MDV,2018,,2026-07-13,NA,NA,21899.4292993843,South Asia,Male,73.5109,4.1742,Upper middle income,IDA
+Maldives,MV,MDV,2020,,2026-07-13,NA,NA,13425.3674459601,South Asia,Male,73.5109,4.1742,Upper middle income,IDA
+Mali,ML,MLI,2022,,2026-07-13,NA,NA,3013.94334673825,Sub-Saharan Africa,Bamako,-7.50034,13.5667,Low income,IDA
+Mali,ML,MLI,2021,,2026-07-13,NA,NA,2796.22793795431,Sub-Saharan Africa,Bamako,-7.50034,13.5667,Low income,IDA
+Mali,ML,MLI,2019,,2026-07-13,NA,NA,2819.86582297259,Sub-Saharan Africa,Bamako,-7.50034,13.5667,Low income,IDA
+Mali,ML,MLI,2020,,2026-07-13,NA,NA,2723.70094784441,Sub-Saharan Africa,Bamako,-7.50034,13.5667,Low income,IDA
+Mali,ML,MLI,2018,,2026-07-13,25.7399997711182,46.1800003051758,2684.41122026577,Sub-Saharan Africa,Bamako,-7.50034,13.5667,Low income,IDA
+Malta,MT,MLT,2020,,2026-07-13,NA,NA,49971.8904481582,Middle East & North Africa,Valletta,14.5189,35.9042,High income,Not classified
+Malta,MT,MLT,2019,,2026-07-13,NA,NA,51392.5014263659,Middle East & North Africa,Valletta,14.5189,35.9042,High income,Not classified
+Malta,MT,MLT,2022,,2026-07-13,NA,NA,60623.0076694404,Middle East & North Africa,Valletta,14.5189,35.9042,High income,Not classified
+Malta,MT,MLT,2018,,2026-07-13,NA,NA,48178.5049931669,Middle East & North Africa,Valletta,14.5189,35.9042,High income,Not classified
+Malta,MT,MLT,2021,,2026-07-13,NA,NA,56823.9958525022,Middle East & North Africa,Valletta,14.5189,35.9042,High income,Not classified
+Marshall Islands,MH,MHL,2021,,2026-07-13,96.2699423264175,95.6746147135795,6768.82579129624,East Asia & Pacific,Majuro,171.135,7.11046,Upper middle income,IDA
+Marshall Islands,MH,MHL,2018,,2026-07-13,NA,NA,5232.20524867928,East Asia & Pacific,Majuro,171.135,7.11046,Upper middle income,IDA
+Marshall Islands,MH,MHL,2019,,2026-07-13,97.620002746582,98.75,6045.06240783364,East Asia & Pacific,Majuro,171.135,7.11046,Upper middle income,IDA
+Marshall Islands,MH,MHL,2020,,2026-07-13,NA,NA,6137.93436122421,East Asia & Pacific,Majuro,171.135,7.11046,Upper middle income,IDA
+Marshall Islands,MH,MHL,2022,,2026-07-13,NA,NA,7431.2014968892,East Asia & Pacific,Majuro,171.135,7.11046,Upper middle income,IDA
+Mauritania,MR,MRT,2020,,2026-07-13,51.810001373291,70.0999984741211,5740.73959690131,Sub-Saharan Africa,Nouakchott,-15.9824,18.2367,Lower middle income,IDA
+Mauritania,MR,MRT,2022,,2026-07-13,NA,NA,6483.80020315347,Sub-Saharan Africa,Nouakchott,-15.9824,18.2367,Lower middle income,IDA
+Mauritania,MR,MRT,2019,,2026-07-13,NA,NA,5610.13236713892,Sub-Saharan Africa,Nouakchott,-15.9824,18.2367,Lower middle income,IDA
+Mauritania,MR,MRT,2021,,2026-07-13,NA,NA,5836.56580821897,Sub-Saharan Africa,Nouakchott,-15.9824,18.2367,Lower middle income,IDA
+Mauritania,MR,MRT,2018,,2026-07-13,NA,NA,5429.23223059784,Sub-Saharan Africa,Nouakchott,-15.9824,18.2367,Lower middle income,IDA
+Mauritius,MU,MUS,2018,,2026-07-13,NA,NA,23415.5237589118,Sub-Saharan Africa,Port Louis,57.4977,-20.1605,Upper middle income,IBRD
+Mauritius,MU,MUS,2022,,2026-07-13,NA,NA,26783.5527116445,Sub-Saharan Africa,Port Louis,57.4977,-20.1605,Upper middle income,IBRD
+Mauritius,MU,MUS,2019,,2026-07-13,NA,NA,24374.7818286567,Sub-Saharan Africa,Port Louis,57.4977,-20.1605,Upper middle income,IBRD
+Mauritius,MU,MUS,2020,,2026-07-13,NA,NA,21621.5971225157,Sub-Saharan Africa,Port Louis,57.4977,-20.1605,Upper middle income,IBRD
+Mauritius,MU,MUS,2021,,2026-07-13,91.6842672667001,94.8864844188624,23010.2013826906,Sub-Saharan Africa,Port Louis,57.4977,-20.1605,Upper middle income,IBRD
+Mexico,MX,MEX,2022,,2026-07-13,94.3899993896484,95.9499969482422,23135.4931593441,Latin America & Caribbean,Mexico City,-99.1276,19.427,Upper middle income,IBRD
+Mexico,MX,MEX,2020,,2026-07-13,94.5,96.0599975585938,19354.1248682138,Latin America & Caribbean,Mexico City,-99.1276,19.427,Upper middle income,IBRD
+Mexico,MX,MEX,2021,,2026-07-13,95.0344175107811,96.4166557393019,20782.5877440905,Latin America & Caribbean,Mexico City,-99.1276,19.427,Upper middle income,IBRD
+Mexico,MX,MEX,2018,,2026-07-13,94.6100006103516,96.2300033569336,20921.4775294879,Latin America & Caribbean,Mexico City,-99.1276,19.427,Upper middle income,IBRD
+Mexico,MX,MEX,2019,,2026-07-13,94.5797932033713,96.2854470094881,20964.2774863762,Latin America & Caribbean,Mexico City,-99.1276,19.427,Upper middle income,IBRD
+"Micronesia, Fed. Sts.",FM,FSM,2021,,2026-07-13,NA,NA,3955.73141317971,East Asia & Pacific,Palikir,158.185,6.91771,Lower middle income,IDA
+"Micronesia, Fed. Sts.",FM,FSM,2020,,2026-07-13,NA,NA,3692.79209583749,East Asia & Pacific,Palikir,158.185,6.91771,Lower middle income,IDA
+"Micronesia, Fed. Sts.",FM,FSM,2019,,2026-07-13,NA,NA,3741.7086219508,East Asia & Pacific,Palikir,158.185,6.91771,Lower middle income,IDA
+"Micronesia, Fed. Sts.",FM,FSM,2018,,2026-07-13,NA,NA,3563.60005687114,East Asia & Pacific,Palikir,158.185,6.91771,Lower middle income,IDA
+"Micronesia, Fed. Sts.",FM,FSM,2022,,2026-07-13,NA,NA,4087.19316400156,East Asia & Pacific,Palikir,158.185,6.91771,Lower middle income,IDA
+"Middle East, North Africa, Afghanistan & Pakistan",ZQ,MEA,2021,,2026-07-13,65.25,82.0100021362305,13587.0461822659,NA,NA,NA,NA,NA,NA
+"Middle East, North Africa, Afghanistan & Pakistan",ZQ,MEA,2022,,2026-07-13,66.0199966430664,82.4499969482422,15209.8028931552,NA,NA,NA,NA,NA,NA
+"Middle East, North Africa, Afghanistan & Pakistan",ZQ,MEA,2018,,2026-07-13,63.4000015258789,81.2300033569336,12979.5651648011,NA,NA,NA,NA,NA,NA
+"Middle East, North Africa, Afghanistan & Pakistan",ZQ,MEA,2019,,2026-07-13,63.939998626709,81.2300033569336,12993.5487745863,NA,NA,NA,NA,NA,NA
+"Middle East, North Africa, Afghanistan & Pakistan",ZQ,MEA,2020,,2026-07-13,64.629997253418,81.6600036621094,12317.4334238378,NA,NA,NA,NA,NA,NA
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",XQ,MNA,2018,,2026-07-13,NA,NA,8758.88619048046,NA,NA,NA,NA,NA,NA
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",XQ,MNA,2019,,2026-07-13,NA,NA,8778.03575397246,NA,NA,NA,NA,NA,NA
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",XQ,MNA,2020,,2026-07-13,NA,NA,8908.77995047244,NA,NA,NA,NA,NA,NA
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",XQ,MNA,2021,,2026-07-13,NA,NA,9431.95407996758,NA,NA,NA,NA,NA,NA
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",XQ,MNA,2022,,2026-07-13,NA,NA,10392.539527173,NA,NA,NA,NA,NA,NA
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",T3,TMN,2018,,2026-07-13,NA,NA,8777.18379304779,NA,NA,NA,NA,NA,NA
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",T3,TMN,2019,,2026-07-13,NA,NA,8794.54554024921,NA,NA,NA,NA,NA,NA
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",T3,TMN,2020,,2026-07-13,NA,NA,8930.22848745875,NA,NA,NA,NA,NA,NA
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",T3,TMN,2021,,2026-07-13,NA,NA,9459.39324551382,NA,NA,NA,NA,NA,NA
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",T3,TMN,2022,,2026-07-13,NA,NA,10423.5410952844,NA,NA,NA,NA,NA,NA
+Middle income,XP,MIC,2021,,2026-07-13,83.370002746582,90.5999984741211,13477.1480288886,Aggregates,,,,Aggregates,Aggregates
+Middle income,XP,MIC,2019,,2026-07-13,82.6900024414062,90.2099990844727,12055.2305751237,Aggregates,,,,Aggregates,Aggregates
+Middle income,XP,MIC,2022,,2026-07-13,83.7600021362305,90.8300018310547,15004.3015492181,Aggregates,,,,Aggregates,Aggregates
+Middle income,XP,MIC,2018,,2026-07-13,82.5199966430664,90.2099990844727,11419.0517766851,Aggregates,,,,Aggregates,Aggregates
+Middle income,XP,MIC,2020,,2026-07-13,83.0599975585938,90.4300003051758,12079.8107551627,Aggregates,,,,Aggregates,Aggregates
+Moldova,MD,MDA,2022,,2026-07-13,NA,NA,16442.1034354056,Europe & Central Asia,Chisinau,28.8497,47.0167,Upper middle income,IBRD
+Moldova,MD,MDA,2021,,2026-07-13,NA,NA,15682.0703284653,Europe & Central Asia,Chisinau,28.8497,47.0167,Upper middle income,IBRD
+Moldova,MD,MDA,2020,,2026-07-13,NA,NA,13527.4413130967,Europe & Central Asia,Chisinau,28.8497,47.0167,Upper middle income,IBRD
+Moldova,MD,MDA,2019,,2026-07-13,NA,NA,13413.2232935126,Europe & Central Asia,Chisinau,28.8497,47.0167,Upper middle income,IBRD
+Moldova,MD,MDA,2018,,2026-07-13,NA,NA,11868.1955463223,Europe & Central Asia,Chisinau,28.8497,47.0167,Upper middle income,IBRD
+Monaco,MC,MCO,2020,,2026-07-13,NA,NA,NA,Europe & Central Asia,Monaco,7.41891,43.7325,High income,Not classified
+Monaco,MC,MCO,2018,,2026-07-13,NA,NA,NA,Europe & Central Asia,Monaco,7.41891,43.7325,High income,Not classified
+Monaco,MC,MCO,2019,,2026-07-13,NA,NA,NA,Europe & Central Asia,Monaco,7.41891,43.7325,High income,Not classified
+Monaco,MC,MCO,2021,,2026-07-13,NA,NA,NA,Europe & Central Asia,Monaco,7.41891,43.7325,High income,Not classified
+Monaco,MC,MCO,2022,,2026-07-13,NA,NA,NA,Europe & Central Asia,Monaco,7.41891,43.7325,High income,Not classified
+Mongolia,MN,MNG,2018,,2026-07-13,98,95.6699981689453,12317.4824277695,East Asia & Pacific,Ulaanbaatar,106.937,47.9129,Upper middle income,IBRD
+Mongolia,MN,MNG,2019,,2026-07-13,98.7600021362305,98.129997253418,13604.978943194,East Asia & Pacific,Ulaanbaatar,106.937,47.9129,Upper middle income,IBRD
+Mongolia,MN,MNG,2021,,2026-07-13,99.6467966185804,99.0973440258083,14792.2509086422,East Asia & Pacific,Ulaanbaatar,106.937,47.9129,Upper middle income,IBRD
+Mongolia,MN,MNG,2022,,2026-07-13,98.9100036621094,98.5199966430664,16399.3900820069,East Asia & Pacific,Ulaanbaatar,106.937,47.9129,Upper middle income,IBRD
+Mongolia,MN,MNG,2020,,2026-07-13,99.2399978637695,99.120002746582,13693.179806943,East Asia & Pacific,Ulaanbaatar,106.937,47.9129,Upper middle income,IBRD
+Montenegro,ME,MNE,2021,,2026-07-13,NA,NA,23689.9791090651,Europe & Central Asia,Podgorica,19.2595,42.4602,Upper middle income,IBRD
+Montenegro,ME,MNE,2020,,2026-07-13,NA,NA,20624.7887553398,Europe & Central Asia,Podgorica,19.2595,42.4602,Upper middle income,IBRD
+Montenegro,ME,MNE,2018,,2026-07-13,97.9499969482422,99.1500015258789,21083.6815338423,Europe & Central Asia,Podgorica,19.2595,42.4602,Upper middle income,IBRD
+Montenegro,ME,MNE,2019,,2026-07-13,NA,NA,23705.3800229705,Europe & Central Asia,Podgorica,19.2595,42.4602,Upper middle income,IBRD
+Montenegro,ME,MNE,2022,,2026-07-13,NA,NA,28049.7293227735,Europe & Central Asia,Podgorica,19.2595,42.4602,Upper middle income,IBRD
+Morocco,MA,MAR,2020,,2026-07-13,NA,NA,7704.84912109375,Middle East & North Africa,Rabat,-6.8704,33.9905,Lower middle income,IBRD
+Morocco,MA,MAR,2021,,2026-07-13,NA,NA,8623.265625,Middle East & North Africa,Rabat,-6.8704,33.9905,Lower middle income,IBRD
+Morocco,MA,MAR,2019,,2026-07-13,NA,NA,8046.22900390625,Middle East & North Africa,Rabat,-6.8704,33.9905,Lower middle income,IBRD
+Morocco,MA,MAR,2022,,2026-07-13,NA,NA,9308.556640625,Middle East & North Africa,Rabat,-6.8704,33.9905,Lower middle income,IBRD
+Morocco,MA,MAR,2018,,2026-07-13,NA,NA,7801.0986328125,Middle East & North Africa,Rabat,-6.8704,33.9905,Lower middle income,IBRD
+Mozambique,MZ,MOZ,2018,,2026-07-13,NA,NA,1325.58695568953,Sub-Saharan Africa,Maputo,32.5713,-25.9664,Low income,IDA
+Mozambique,MZ,MOZ,2019,,2026-07-13,NA,NA,1388.79707034446,Sub-Saharan Africa,Maputo,32.5713,-25.9664,Low income,IDA
+Mozambique,MZ,MOZ,2022,,2026-07-13,50.8850477869802,74.0417550040199,1581.76710168717,Sub-Saharan Africa,Maputo,32.5713,-25.9664,Low income,IDA
+Mozambique,MZ,MOZ,2021,,2026-07-13,NA,NA,1457.23540930922,Sub-Saharan Africa,Maputo,32.5713,-25.9664,Low income,IDA
+Mozambique,MZ,MOZ,2020,,2026-07-13,48.5699996948242,72.4700012207031,1411.62040229911,Sub-Saharan Africa,Maputo,32.5713,-25.9664,Low income,IDA
+Myanmar,MM,MMR,2020,,2026-07-13,92.6330876069544,94.5957281484206,5740.99045843992,East Asia & Pacific,Naypyidaw,95.9562,21.914,Lower middle income,IDA
+Myanmar,MM,MMR,2019,,2026-07-13,86.2699966430664,92.3899993896484,6101.37245765709,East Asia & Pacific,Naypyidaw,95.9562,21.914,Lower middle income,IDA
+Myanmar,MM,MMR,2022,,2026-07-13,NA,NA,5731.02947916374,East Asia & Pacific,Naypyidaw,95.9562,21.914,Lower middle income,IDA
+Myanmar,MM,MMR,2018,,2026-07-13,NA,96.8048874136311,5581.2769545815,East Asia & Pacific,Naypyidaw,95.9562,21.914,Lower middle income,IDA
+Myanmar,MM,MMR,2021,,2026-07-13,NA,NA,5178.44718217164,East Asia & Pacific,Naypyidaw,95.9562,21.914,Lower middle income,IDA
+Namibia,NA,NAM,2020,,2026-07-13,NA,NA,9354.13136713077,Sub-Saharan Africa,Windhoek,17.0931,-22.5648,Upper middle income,IBRD
+Namibia,NA,NAM,2021,,2026-07-13,NA,NA,9709.09930646771,Sub-Saharan Africa,Windhoek,17.0931,-22.5648,Upper middle income,IBRD
+Namibia,NA,NAM,2022,,2026-07-13,NA,NA,10661.0118776397,Sub-Saharan Africa,Windhoek,17.0931,-22.5648,Upper middle income,IBRD
+Namibia,NA,NAM,2018,,2026-07-13,87.8342798606251,88.7796499209268,9853.73533646074,Sub-Saharan Africa,Windhoek,17.0931,-22.5648,Upper middle income,IBRD
+Namibia,NA,NAM,2019,,2026-07-13,NA,NA,9609.48555672874,Sub-Saharan Africa,Windhoek,17.0931,-22.5648,Upper middle income,IBRD
+Naoero,NR,NRU,2018,,2026-07-13,NA,NA,9657.26073559414,NA,NA,NA,NA,NA,NA
+Naoero,NR,NRU,2019,,2026-07-13,NA,NA,10554.5218533653,NA,NA,NA,NA,NA,NA
+Naoero,NR,NRU,2020,,2026-07-13,NA,NA,10812.6428193461,NA,NA,NA,NA,NA,NA
+Naoero,NR,NRU,2021,,2026-07-13,98.4692375625552,93.1724543849323,12113.787764494,NA,NA,NA,NA,NA,NA
+Naoero,NR,NRU,2022,,2026-07-13,NA,NA,12874.2258577781,NA,NA,NA,NA,NA,NA
+Nepal,NP,NPL,2020,,2026-07-13,NA,NA,4235.57462326905,South Asia,Kathmandu,85.3157,27.6939,Lower middle income,IDA
+Nepal,NP,NPL,2018,,2026-07-13,NA,NA,3956.12461094443,South Asia,Kathmandu,85.3157,27.6939,Lower middle income,IDA
+Nepal,NP,NPL,2021,,2026-07-13,NA,NA,4546.22970006289,South Asia,Kathmandu,85.3157,27.6939,Lower middle income,IDA
+Nepal,NP,NPL,2022,,2026-07-13,NA,NA,5102.18358728663,South Asia,Kathmandu,85.3157,27.6939,Lower middle income,IDA
+Nepal,NP,NPL,2019,,2026-07-13,59.4099998474121,79.75,4260.67373190851,South Asia,Kathmandu,85.3157,27.6939,Lower middle income,IDA
+Netherlands,NL,NLD,2022,,2026-07-13,NA,NA,78630.3599072098,Europe & Central Asia,Amsterdam,4.89095,52.3738,High income,Not classified
+Netherlands,NL,NLD,2020,,2026-07-13,NA,NA,62596.6302027524,Europe & Central Asia,Amsterdam,4.89095,52.3738,High income,Not classified
+Netherlands,NL,NLD,2021,,2026-07-13,NA,NA,68573.5648786447,Europe & Central Asia,Amsterdam,4.89095,52.3738,High income,Not classified
+Netherlands,NL,NLD,2019,,2026-07-13,NA,NA,62345.2538465433,Europe & Central Asia,Amsterdam,4.89095,52.3738,High income,Not classified
+Netherlands,NL,NLD,2018,,2026-07-13,NA,NA,58819.2609142584,Europe & Central Asia,Amsterdam,4.89095,52.3738,High income,Not classified
+New Caledonia,NC,NCL,2019,,2026-07-13,NA,NA,NA,East Asia & Pacific,Noum'ea,166.464,-22.2677,High income,Not classified
+New Caledonia,NC,NCL,2020,,2026-07-13,NA,NA,NA,East Asia & Pacific,Noum'ea,166.464,-22.2677,High income,Not classified
+New Caledonia,NC,NCL,2021,,2026-07-13,NA,NA,NA,East Asia & Pacific,Noum'ea,166.464,-22.2677,High income,Not classified
+New Caledonia,NC,NCL,2018,,2026-07-13,NA,NA,NA,East Asia & Pacific,Noum'ea,166.464,-22.2677,High income,Not classified
+New Caledonia,NC,NCL,2022,,2026-07-13,NA,NA,NA,East Asia & Pacific,Noum'ea,166.464,-22.2677,High income,Not classified
+New Zealand,NZ,NZL,2021,,2026-07-13,NA,NA,48202.0913368233,East Asia & Pacific,Wellington,174.776,-41.2865,High income,Not classified
+New Zealand,NZ,NZL,2020,,2026-07-13,NA,NA,45574.965884882,East Asia & Pacific,Wellington,174.776,-41.2865,High income,Not classified
+New Zealand,NZ,NZL,2022,,2026-07-13,NA,NA,54080.0485491723,East Asia & Pacific,Wellington,174.776,-41.2865,High income,Not classified
+New Zealand,NZ,NZL,2019,,2026-07-13,NA,NA,45295.8241222088,East Asia & Pacific,Wellington,174.776,-41.2865,High income,Not classified
+New Zealand,NZ,NZL,2018,,2026-07-13,NA,NA,42475.2252680795,East Asia & Pacific,Wellington,174.776,-41.2865,High income,Not classified
+Nicaragua,NI,NIC,2020,,2026-07-13,NA,NA,6274.09456741388,Latin America & Caribbean,Managua,-86.2734,12.1475,Lower middle income,IDA
+Nicaragua,NI,NIC,2022,,2026-07-13,NA,NA,7795.45560731699,Latin America & Caribbean,Managua,-86.2734,12.1475,Lower middle income,IDA
+Nicaragua,NI,NIC,2019,,2026-07-13,NA,NA,5981.10876431466,Latin America & Caribbean,Managua,-86.2734,12.1475,Lower middle income,IDA
+Nicaragua,NI,NIC,2018,,2026-07-13,NA,NA,5935.16693631386,Latin America & Caribbean,Managua,-86.2734,12.1475,Lower middle income,IDA
+Nicaragua,NI,NIC,2021,,2026-07-13,NA,NA,7119.16874782601,Latin America & Caribbean,Managua,-86.2734,12.1475,Lower middle income,IDA
+Niger,NE,NER,2019,,2026-07-13,NA,NA,1367.56106521216,Sub-Saharan Africa,Niamey,2.1073,13.514,Low income,IDA
+Niger,NE,NER,2020,,2026-07-13,NA,NA,1486.34386700631,Sub-Saharan Africa,Niamey,2.1073,13.514,Low income,IDA
+Niger,NE,NER,2021,,2026-07-13,NA,NA,1587.84784907329,Sub-Saharan Africa,Niamey,2.1073,13.514,Low income,IDA
+Niger,NE,NER,2018,,2026-07-13,22.8799991607666,45.189998626709,1272.37841849427,Sub-Saharan Africa,Niamey,2.1073,13.514,Low income,IDA
+Niger,NE,NER,2022,,2026-07-13,25.6900005340576,47.8899993896484,1847.58034360869,Sub-Saharan Africa,Niamey,2.1073,13.514,Low income,IDA
+Nigeria,NG,NGA,2018,,2026-07-13,NA,NA,7158.17107558117,Sub-Saharan Africa,Abuja,7.48906,9.05804,Lower middle income,Blend
+Nigeria,NG,NGA,2022,,2026-07-13,NA,NA,8303.64193191685,Sub-Saharan Africa,Abuja,7.48906,9.05804,Lower middle income,Blend
+Nigeria,NG,NGA,2021,,2026-07-13,53.25,73.7300033569336,7588.47885587002,Sub-Saharan Africa,Abuja,7.48906,9.05804,Lower middle income,Blend
+Nigeria,NG,NGA,2019,,2026-07-13,NA,81.5846860649535,7551.39380361669,Sub-Saharan Africa,Abuja,7.48906,9.05804,Lower middle income,Blend
+Nigeria,NG,NGA,2020,,2026-07-13,NA,NA,7414.77495538401,Sub-Saharan Africa,Abuja,7.48906,9.05804,Lower middle income,Blend
+North America,XU,NAC,2021,,2026-07-13,98.7600021362305,98.8300018310547,69953.4846892959,Aggregates,,,,Aggregates,Aggregates
+North America,XU,NAC,2022,,2026-07-13,98.7600021362305,98.8300018310547,76573.2242678601,Aggregates,,,,Aggregates,Aggregates
+North America,XU,NAC,2020,,2026-07-13,98.7399978637695,98.8199996948242,62835.859730555,Aggregates,,,,Aggregates,Aggregates
+North America,XU,NAC,2018,,2026-07-13,98.7300033569336,98.8099975585938,61572.5551251195,Aggregates,,,,Aggregates,Aggregates
+North America,XU,NAC,2019,,2026-07-13,98.7300033569336,98.8099975585938,63726.4244981566,Aggregates,,,,Aggregates,Aggregates
+North Macedonia,MK,MKD,2020,,2026-07-13,NA,NA,19962.153035286,Europe & Central Asia,Skopje,21.4361,42.0024,Upper middle income,IBRD
+North Macedonia,MK,MKD,2018,,2026-07-13,97.7799987792969,NA,18460.5440872584,Europe & Central Asia,Skopje,21.4361,42.0024,Upper middle income,IBRD
+North Macedonia,MK,MKD,2019,,2026-07-13,NA,NA,20222.4719203634,Europe & Central Asia,Skopje,21.4361,42.0024,Upper middle income,IBRD
+North Macedonia,MK,MKD,2022,,2026-07-13,NA,NA,24212.3733096953,Europe & Central Asia,Skopje,21.4361,42.0024,Upper middle income,IBRD
+North Macedonia,MK,MKD,2021,,2026-07-13,NA,NA,22144.1924252732,Europe & Central Asia,Skopje,21.4361,42.0024,Upper middle income,IBRD
+Northern Mariana Islands,MP,MNP,2022,,2026-07-13,NA,NA,NA,East Asia & Pacific,Saipan,145.765,15.1935,High income,Not classified
+Northern Mariana Islands,MP,MNP,2021,,2026-07-13,NA,NA,NA,East Asia & Pacific,Saipan,145.765,15.1935,High income,Not classified
+Northern Mariana Islands,MP,MNP,2020,,2026-07-13,NA,NA,NA,East Asia & Pacific,Saipan,145.765,15.1935,High income,Not classified
+Northern Mariana Islands,MP,MNP,2018,,2026-07-13,NA,NA,NA,East Asia & Pacific,Saipan,145.765,15.1935,High income,Not classified
+Northern Mariana Islands,MP,MNP,2019,,2026-07-13,NA,NA,NA,East Asia & Pacific,Saipan,145.765,15.1935,High income,Not classified
+Norway,NO,NOR,2020,,2026-07-13,NA,NA,69779.2862630574,Europe & Central Asia,Oslo,10.7387,59.9138,High income,Not classified
+Norway,NO,NOR,2022,,2026-07-13,NA,NA,129914.042717786,Europe & Central Asia,Oslo,10.7387,59.9138,High income,Not classified
+Norway,NO,NOR,2021,,2026-07-13,NA,NA,92205.7698636049,Europe & Central Asia,Oslo,10.7387,59.9138,High income,Not classified
+Norway,NO,NOR,2018,,2026-07-13,NA,NA,72618.1053391628,Europe & Central Asia,Oslo,10.7387,59.9138,High income,Not classified
+Norway,NO,NOR,2019,,2026-07-13,NA,NA,73630.0721860814,Europe & Central Asia,Oslo,10.7387,59.9138,High income,Not classified
+Not classified,XY,,2018,,2026-07-13,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Not classified,XY,,2022,,2026-07-13,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Not classified,XY,,2021,,2026-07-13,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Not classified,XY,,2019,,2026-07-13,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Not classified,XY,,2020,,2026-07-13,NA,NA,NA,NA,NA,NA,NA,NA,NA
+OECD members,OE,OED,2020,,2026-07-13,96.6600036621094,97.7799987792969,46740.8086032469,Aggregates,,,,Aggregates,Aggregates
+OECD members,OE,OED,2021,,2026-07-13,NA,NA,51208.8336430486,Aggregates,,,,Aggregates,Aggregates
+OECD members,OE,OED,2018,,2026-07-13,NA,NA,45552.1691703746,Aggregates,,,,Aggregates,Aggregates
+OECD members,OE,OED,2019,,2026-07-13,NA,NA,47570.5817937553,Aggregates,,,,Aggregates,Aggregates
+OECD members,OE,OED,2022,,2026-07-13,NA,NA,57187.962137387,Aggregates,,,,Aggregates,Aggregates
+Oman,OM,OMN,2021,,2026-07-13,NA,NA,38719.4587682049,Middle East & North Africa,Muscat,58.5874,23.6105,High income,Not classified
+Oman,OM,OMN,2020,,2026-07-13,94.4000015258789,98.2900009155273,35163.3281781415,Middle East & North Africa,Muscat,58.5874,23.6105,High income,Not classified
+Oman,OM,OMN,2022,,2026-07-13,94.8600006103516,98.620002746582,42609.5810436221,Middle East & North Africa,Muscat,58.5874,23.6105,High income,Not classified
+Oman,OM,OMN,2019,,2026-07-13,NA,NA,37250.6110788359,Middle East & North Africa,Muscat,58.5874,23.6105,High income,Not classified
+Oman,OM,OMN,2018,,2026-07-13,92.6900024414062,96.9899978637695,37780.3308327271,Middle East & North Africa,Muscat,58.5874,23.6105,High income,Not classified
+Other small states,S4,OSS,2021,,2026-07-13,83.6399993896484,89.4100036621094,23632.4052569572,Aggregates,,,,Aggregates,Aggregates
+Other small states,S4,OSS,2022,,2026-07-13,83.9100036621094,89.4400024414062,26366.0682220046,Aggregates,,,,Aggregates,Aggregates
+Other small states,S4,OSS,2020,,2026-07-13,83.2600021362305,89.379997253418,21325.8197228572,Aggregates,,,,Aggregates,Aggregates
+Other small states,S4,OSS,2019,,2026-07-13,83.3600006103516,89.5800018310547,22412.7863144945,Aggregates,,,,Aggregates,Aggregates
+Other small states,S4,OSS,2018,,2026-07-13,82.9300003051758,89.5400009155273,20741.7433269318,Aggregates,,,,Aggregates,Aggregates
+Pacific island small states,S2,PSS,2019,,2026-07-13,NA,NA,7165.90094273522,Aggregates,,,,Aggregates,Aggregates
+Pacific island small states,S2,PSS,2018,,2026-07-13,NA,NA,7139.03071502657,Aggregates,,,,Aggregates,Aggregates
+Pacific island small states,S2,PSS,2021,,2026-07-13,NA,NA,6133.27337662878,Aggregates,,,,Aggregates,Aggregates
+Pacific island small states,S2,PSS,2022,,2026-07-13,NA,NA,7180.81206636261,Aggregates,,,,Aggregates,Aggregates
+Pacific island small states,S2,PSS,2020,,2026-07-13,NA,NA,6252.22494912732,Aggregates,,,,Aggregates,Aggregates
+Pakistan,PK,PAK,2019,,2026-07-13,46.4900016784668,69.2900009155273,5037.53401559745,South Asia,Islamabad,72.8,30.5167,Lower middle income,Blend
+Pakistan,PK,PAK,2021,,2026-07-13,48.5200004577637,69.1399993896484,5367.27364714762,South Asia,Islamabad,72.8,30.5167,Lower middle income,Blend
+Pakistan,PK,PAK,2018,,2026-07-13,45.4000015258789,69.2799987792969,4979.3734961655,South Asia,Islamabad,72.8,30.5167,Lower middle income,Blend
+Pakistan,PK,PAK,2020,,2026-07-13,NA,NA,5048.0213062963,South Asia,Islamabad,72.8,30.5167,Lower middle income,Blend
+Pakistan,PK,PAK,2022,,2026-07-13,NA,NA,5919.33605935593,South Asia,Islamabad,72.8,30.5167,Lower middle income,Blend
+Palau,PW,PLW,2020,,2026-07-13,99.7067901234567,100,17701.5330429975,East Asia & Pacific,Koror,134.479,7.34194,High income,IBRD
+Palau,PW,PLW,2021,,2026-07-13,NA,NA,16312.190220013,East Asia & Pacific,Koror,134.479,7.34194,High income,IBRD
+Palau,PW,PLW,2019,,2026-07-13,NA,NA,18576.7451553901,East Asia & Pacific,Koror,134.479,7.34194,High income,IBRD
+Palau,PW,PLW,2018,,2026-07-13,NA,NA,18203.969912435,East Asia & Pacific,Koror,134.479,7.34194,High income,IBRD
+Palau,PW,PLW,2022,,2026-07-13,NA,NA,17415.0224611906,East Asia & Pacific,Koror,134.479,7.34194,High income,IBRD
+Panama,PA,PAN,2022,,2026-07-13,NA,NA,36327.3867449699,Latin America & Caribbean,Panama City,-79.5188,8.99427,High income,IBRD
+Panama,PA,PAN,2020,,2026-07-13,NA,NA,27017.0033688951,Latin America & Caribbean,Panama City,-79.5188,8.99427,High income,IBRD
+Panama,PA,PAN,2021,,2026-07-13,95.9054636310328,96.681941604927,30932.7627780514,Latin America & Caribbean,Panama City,-79.5188,8.99427,High income,IBRD
+Panama,PA,PAN,2019,,2026-07-13,95.3600006103516,96.1399993896484,33239.7332311641,Latin America & Caribbean,Panama City,-79.5188,8.99427,High income,IBRD
+Panama,PA,PAN,2018,,2026-07-13,94.879997253418,95.9700012207031,32463.540359127,Latin America & Caribbean,Panama City,-79.5188,8.99427,High income,IBRD
+Papua New Guinea,PG,PNG,2019,,2026-07-13,NA,NA,4059.82860203125,East Asia & Pacific,Port Moresby,147.194,-9.47357,Lower middle income,Blend
+Papua New Guinea,PG,PNG,2018,,2026-07-13,NA,NA,3909.91572972608,East Asia & Pacific,Port Moresby,147.194,-9.47357,Lower middle income,Blend
+Papua New Guinea,PG,PNG,2022,,2026-07-13,NA,90.2397968604946,4419.49434920144,East Asia & Pacific,Port Moresby,147.194,-9.47357,Lower middle income,Blend
+Papua New Guinea,PG,PNG,2021,,2026-07-13,NA,NA,3977.44297360749,East Asia & Pacific,Port Moresby,147.194,-9.47357,Lower middle income,Blend
+Papua New Guinea,PG,PNG,2020,,2026-07-13,NA,NA,3900.18920976888,East Asia & Pacific,Port Moresby,147.194,-9.47357,Lower middle income,Blend
+Paraguay,PY,PRY,2020,,2026-07-13,94.1800003051758,94.9199981689453,14308.8787738328,Latin America & Caribbean,Asuncion,-57.6362,-25.3005,Upper middle income,IBRD
+Paraguay,PY,PRY,2021,,2026-07-13,NA,NA,15400.9446332428,Latin America & Caribbean,Asuncion,-57.6362,-25.3005,Upper middle income,IBRD
+Paraguay,PY,PRY,2018,,2026-07-13,93.5299987792969,94.5100021362305,14139.0931267561,Latin America & Caribbean,Asuncion,-57.6362,-25.3005,Upper middle income,IBRD
+Paraguay,PY,PRY,2019,,2026-07-13,92.6600036621094,93.7900009155273,14149.5985227505,Latin America & Caribbean,Asuncion,-57.6362,-25.3005,Upper middle income,IBRD
+Paraguay,PY,PRY,2022,,2026-07-13,NA,NA,16305.6206649067,Latin America & Caribbean,Asuncion,-57.6362,-25.3005,Upper middle income,IBRD
+Peru,PE,PER,2021,,2026-07-13,NA,NA,15285.7706852395,Latin America & Caribbean,Lima,-77.0465,-12.0931,Upper middle income,IBRD
+Peru,PE,PER,2020,,2026-07-13,92.0199966430664,96.9899978637695,12563.3038060893,Latin America & Caribbean,Lima,-77.0465,-12.0931,Upper middle income,IBRD
+Peru,PE,PER,2019,,2026-07-13,NA,NA,13563.5372933551,Latin America & Caribbean,Lima,-77.0465,-12.0931,Upper middle income,IBRD
+Peru,PE,PER,2018,,2026-07-13,91.6999969482422,97.120002746582,13078.2323503405,Latin America & Caribbean,Lima,-77.0465,-12.0931,Upper middle income,IBRD
+Peru,PE,PER,2022,,2026-07-13,NA,NA,16673.6937563476,Latin America & Caribbean,Lima,-77.0465,-12.0931,Upper middle income,IBRD
+Philippines,PH,PHL,2021,,2026-07-13,NA,NA,8857.78995115514,East Asia & Pacific,Manila,121.035,14.5515,Lower middle income,IBRD
+Philippines,PH,PHL,2020,,2026-07-13,98.5400009155273,98.4100036621094,8238.36802037457,East Asia & Pacific,Manila,121.035,14.5515,Lower middle income,IBRD
+Philippines,PH,PHL,2022,,2026-07-13,97,NA,10129.7407504053,East Asia & Pacific,Manila,121.035,14.5515,Lower middle income,IBRD
+Philippines,PH,PHL,2019,,2026-07-13,96.8499984741211,95.7099990844727,8924.10116402887,East Asia & Pacific,Manila,121.035,14.5515,Lower middle income,IBRD
+Philippines,PH,PHL,2018,,2026-07-13,NA,NA,8357.74357934219,East Asia & Pacific,Manila,121.035,14.5515,Lower middle income,IBRD
+Poland,PL,POL,2019,,2026-07-13,NA,NA,35882.3655065553,Europe & Central Asia,Warsaw,21.02,52.26,High income,IBRD
+Poland,PL,POL,2018,,2026-07-13,NA,NA,32345.1066076225,Europe & Central Asia,Warsaw,21.02,52.26,High income,IBRD
+Poland,PL,POL,2022,,2026-07-13,NA,NA,46777.5524519162,Europe & Central Asia,Warsaw,21.02,52.26,High income,IBRD
+Poland,PL,POL,2021,,2026-07-13,NA,NA,41059.5847829682,Europe & Central Asia,Warsaw,21.02,52.26,High income,IBRD
+Poland,PL,POL,2020,,2026-07-13,NA,NA,37089.3004256812,Europe & Central Asia,Warsaw,21.02,52.26,High income,IBRD
+Portugal,PT,PRT,2019,,2026-07-13,NA,NA,37865.5603564295,Europe & Central Asia,Lisbon,-9.13552,38.7072,High income,Not classified
+Portugal,PT,PRT,2018,,2026-07-13,NA,NA,34896.7993382974,Europe & Central Asia,Lisbon,-9.13552,38.7072,High income,Not classified
+Portugal,PT,PRT,2021,,2026-07-13,NA,NA,38657.6677223429,Europe & Central Asia,Lisbon,-9.13552,38.7072,High income,Not classified
+Portugal,PT,PRT,2020,,2026-07-13,NA,NA,35966.712796561,Europe & Central Asia,Lisbon,-9.13552,38.7072,High income,Not classified
+Portugal,PT,PRT,2022,,2026-07-13,NA,NA,45250.0152469537,Europe & Central Asia,Lisbon,-9.13552,38.7072,High income,Not classified
+Post-demographic dividend,V4,PST,2019,,2026-07-13,NA,NA,52370.2542762053,Aggregates,,,,Aggregates,Aggregates
+Post-demographic dividend,V4,PST,2021,,2026-07-13,NA,NA,56629.4428654399,Aggregates,,,,Aggregates,Aggregates
+Post-demographic dividend,V4,PST,2018,,2026-07-13,NA,NA,49962.2979159075,Aggregates,,,,Aggregates,Aggregates
+Post-demographic dividend,V4,PST,2020,,2026-07-13,NA,NA,51537.373786735,Aggregates,,,,Aggregates,Aggregates
+Post-demographic dividend,V4,PST,2022,,2026-07-13,NA,NA,62753.8932833714,Aggregates,,,,Aggregates,Aggregates
+Pre-demographic dividend,V1,PRE,2021,,2026-07-13,59.0900001525879,74.1600036621094,4513.80668611347,Aggregates,,,,Aggregates,Aggregates
+Pre-demographic dividend,V1,PRE,2022,,2026-07-13,59.6800003051758,74.4300003051758,4928.85608108048,Aggregates,,,,Aggregates,Aggregates
+Pre-demographic dividend,V1,PRE,2019,,2026-07-13,58.2099990844727,73.8000030517578,4352.82966303927,Aggregates,,,,Aggregates,Aggregates
+Pre-demographic dividend,V1,PRE,2020,,2026-07-13,58.5499992370605,73.9199981689453,4218.05030973207,Aggregates,,,,Aggregates,Aggregates
+Pre-demographic dividend,V1,PRE,2018,,2026-07-13,57.8400001525879,73.8899993896484,4176.86774565947,Aggregates,,,,Aggregates,Aggregates
+Puerto Rico (US),PR,PRI,2018,,2026-07-13,NA,NA,33706.5915157959,NA,NA,NA,NA,NA,NA
+Puerto Rico (US),PR,PRI,2019,,2026-07-13,NA,NA,36217.7204390287,NA,NA,NA,NA,NA,NA
+Puerto Rico (US),PR,PRI,2020,,2026-07-13,NA,NA,36858.5972898583,NA,NA,NA,NA,NA,NA
+Puerto Rico (US),PR,PRI,2021,,2026-07-13,NA,NA,40559.226188957,NA,NA,NA,NA,NA,NA
+Puerto Rico (US),PR,PRI,2022,,2026-07-13,NA,NA,45320.1718585525,NA,NA,NA,NA,NA,NA
+Qatar,QA,QAT,2020,,2026-07-13,NA,NA,82149.3573751713,Middle East & North Africa,Doha,51.5082,25.2948,High income,Not classified
+Qatar,QA,QAT,2019,,2026-07-13,NA,NA,107502.469793988,Middle East & North Africa,Doha,51.5082,25.2948,High income,Not classified
+Qatar,QA,QAT,2021,,2026-07-13,NA,NA,116832.570294098,Middle East & North Africa,Doha,51.5082,25.2948,High income,Not classified
+Qatar,QA,QAT,2018,,2026-07-13,NA,NA,110032.713236323,Middle East & North Africa,Doha,51.5082,25.2948,High income,Not classified
+Qatar,QA,QAT,2022,,2026-07-13,NA,NA,122901.018274888,Middle East & North Africa,Doha,51.5082,25.2948,High income,Not classified
+Romania,RO,ROU,2020,,2026-07-13,NA,NA,34193.845654499,Europe & Central Asia,Bucharest,26.0979,44.4479,High income,IBRD
+Romania,RO,ROU,2021,,2026-07-13,99.2799987792969,99.0199966430664,37534.0002643549,Europe & Central Asia,Bucharest,26.0979,44.4479,High income,IBRD
+Romania,RO,ROU,2022,,2026-07-13,NA,NA,41979.4260140907,Europe & Central Asia,Bucharest,26.0979,44.4479,High income,IBRD
+Romania,RO,ROU,2019,,2026-07-13,NA,NA,33425.1219389628,Europe & Central Asia,Bucharest,26.0979,44.4479,High income,IBRD
+Romania,RO,ROU,2018,,2026-07-13,NA,NA,29382.8866943611,Europe & Central Asia,Bucharest,26.0979,44.4479,High income,IBRD
+Russian Federation,RU,RUS,2022,,2026-07-13,NA,NA,40932.71484375,Europe & Central Asia,Moscow,37.6176,55.7558,High income,IBRD
+Russian Federation,RU,RUS,2018,,2026-07-13,NA,NA,28628.5625,Europe & Central Asia,Moscow,37.6176,55.7558,High income,IBRD
+Russian Federation,RU,RUS,2020,,2026-07-13,NA,NA,31490.8046875,Europe & Central Asia,Moscow,37.6176,55.7558,High income,IBRD
+Russian Federation,RU,RUS,2021,,2026-07-13,99.9400024414062,99.9199981689453,38638.4296875,Europe & Central Asia,Moscow,37.6176,55.7558,High income,IBRD
+Russian Federation,RU,RUS,2019,,2026-07-13,NA,NA,30963.853515625,Europe & Central Asia,Moscow,37.6176,55.7558,High income,IBRD
+Rwanda,RW,RWA,2019,,2026-07-13,NA,NA,2374.40565682007,Sub-Saharan Africa,Kigali,30.0587,-1.95325,Low income,IDA
+Rwanda,RW,RWA,2021,,2026-07-13,NA,NA,2776.39276387923,Sub-Saharan Africa,Kigali,30.0587,-1.95325,Low income,IDA
+Rwanda,RW,RWA,2022,,2026-07-13,76.6999969482422,81.0299987792969,3195.28136566525,Sub-Saharan Africa,Kigali,30.0587,-1.95325,Low income,IDA
+Rwanda,RW,RWA,2018,,2026-07-13,69.3899993896484,77.5599975585938,2128.1982397276,Sub-Saharan Africa,Kigali,30.0587,-1.95325,Low income,IDA
+Rwanda,RW,RWA,2020,,2026-07-13,77.8099975585938,82.9100036621094,2355.13640819609,Sub-Saharan Africa,Kigali,30.0587,-1.95325,Low income,IDA
+Samoa,WS,WSM,2020,,2026-07-13,NA,NA,6451.76442222677,East Asia & Pacific,Apia,-171.752,-13.8314,Lower middle income,IDA
+Samoa,WS,WSM,2018,,2026-07-13,NA,NA,6318.2697728872,East Asia & Pacific,Apia,-171.752,-13.8314,Lower middle income,IDA
+Samoa,WS,WSM,2019,,2026-07-13,97.6600036621094,98.3199996948242,6638.1845475197,East Asia & Pacific,Apia,-171.752,-13.8314,Lower middle income,IDA
+Samoa,WS,WSM,2021,,2026-07-13,NA,NA,6350.92787033711,East Asia & Pacific,Apia,-171.752,-13.8314,Lower middle income,IDA
+Samoa,WS,WSM,2022,,2026-07-13,NA,NA,6908.96157777708,East Asia & Pacific,Apia,-171.752,-13.8314,Lower middle income,IDA
+San Marino,SM,SMR,2020,,2026-07-13,NA,NA,55206.5809417073,Europe & Central Asia,San Marino,12.4486,43.9322,High income,Not classified
+San Marino,SM,SMR,2021,,2026-07-13,NA,NA,64745.1322795901,Europe & Central Asia,San Marino,12.4486,43.9322,High income,Not classified
+San Marino,SM,SMR,2019,,2026-07-13,NA,NA,57444.1206392397,Europe & Central Asia,San Marino,12.4486,43.9322,High income,Not classified
+San Marino,SM,SMR,2022,,2026-07-13,99.9300003051758,99.9000015258789,75929.4591270254,Europe & Central Asia,San Marino,12.4486,43.9322,High income,Not classified
+San Marino,SM,SMR,2018,,2026-07-13,NA,NA,54460.9066545652,Europe & Central Asia,San Marino,12.4486,43.9322,High income,Not classified
+Sao Tome and Principe,ST,STP,2020,,2026-07-13,NA,NA,5144.53560286014,Sub-Saharan Africa,Sao Tome,6.6071,0.20618,Lower middle income,IDA
+Sao Tome and Principe,ST,STP,2022,,2026-07-13,NA,NA,6032.7249522726,Sub-Saharan Africa,Sao Tome,6.6071,0.20618,Lower middle income,IDA
+Sao Tome and Principe,ST,STP,2021,,2026-07-13,NA,NA,5732.69456061536,Sub-Saharan Africa,Sao Tome,6.6071,0.20618,Lower middle income,IDA
+Sao Tome and Principe,ST,STP,2019,,2026-07-13,82.75,92.5,4655.48496449805,Sub-Saharan Africa,Sao Tome,6.6071,0.20618,Lower middle income,IDA
+Sao Tome and Principe,ST,STP,2018,,2026-07-13,NA,NA,3941.03280858409,Sub-Saharan Africa,Sao Tome,6.6071,0.20618,Lower middle income,IDA
+Saudi Arabia,SA,SAU,2018,,2026-07-13,NA,NA,59377.8025368768,Middle East & North Africa,Riyadh,46.6977,24.6748,High income,Not classified
+Saudi Arabia,SA,SAU,2019,,2026-07-13,NA,NA,59560.2537904546,Middle East & North Africa,Riyadh,46.6977,24.6748,High income,Not classified
+Saudi Arabia,SA,SAU,2021,,2026-07-13,NA,NA,62690.4966645929,Middle East & North Africa,Riyadh,46.6977,24.6748,High income,Not classified
+Saudi Arabia,SA,SAU,2022,,2026-07-13,NA,NA,71956.6694296826,Middle East & North Africa,Riyadh,46.6977,24.6748,High income,Not classified
+Saudi Arabia,SA,SAU,2020,,2026-07-13,96.0500030517578,98.620002746582,47518.4877485153,Middle East & North Africa,Riyadh,46.6977,24.6748,High income,Not classified
+Senegal,SN,SEN,2021,,2026-07-13,NA,NA,4173.67741399617,Sub-Saharan Africa,Dakar,-17.4734,14.7247,Lower middle income,IDA
+Senegal,SN,SEN,2020,,2026-07-13,NA,NA,3752.91947490817,Sub-Saharan Africa,Dakar,-17.4734,14.7247,Lower middle income,IDA
+Senegal,SN,SEN,2022,,2026-07-13,NA,NA,4529.50264399113,Sub-Saharan Africa,Dakar,-17.4734,14.7247,Lower middle income,IDA
+Senegal,SN,SEN,2019,,2026-07-13,38.5200004577637,57.4700012207031,3647.95137357242,Sub-Saharan Africa,Dakar,-17.4734,14.7247,Lower middle income,IDA
+Senegal,SN,SEN,2018,,2026-07-13,40.5800018310547,54.4700012207031,3380.21596529445,Sub-Saharan Africa,Dakar,-17.4734,14.7247,Lower middle income,IDA
+Serbia,RS,SRB,2021,,2026-07-13,NA,NA,23406.3065657117,Europe & Central Asia,Belgrade,20.4656,44.8024,Upper middle income,IBRD
+Serbia,RS,SRB,2020,,2026-07-13,NA,NA,21013.0562995823,Europe & Central Asia,Belgrade,20.4656,44.8024,Upper middle income,IBRD
+Serbia,RS,SRB,2022,,2026-07-13,99.0999984741211,99.6100006103516,26142.9143111159,Europe & Central Asia,Belgrade,20.4656,44.8024,Upper middle income,IBRD
+Serbia,RS,SRB,2019,,2026-07-13,99.120002746582,99.879997253418,20587.2567440786,Europe & Central Asia,Belgrade,20.4656,44.8024,Upper middle income,IBRD
+Serbia,RS,SRB,2018,,2026-07-13,NA,NA,18469.1042989985,Europe & Central Asia,Belgrade,20.4656,44.8024,Upper middle income,IBRD
+Seychelles,SC,SYC,2018,,2026-07-13,NA,NA,32091.2988657346,Sub-Saharan Africa,Victoria,55.4466,-4.6309,High income,IBRD
+Seychelles,SC,SYC,2019,,2026-07-13,NA,NA,34219.061370118,Sub-Saharan Africa,Victoria,55.4466,-4.6309,High income,IBRD
+Seychelles,SC,SYC,2022,,2026-07-13,NA,NA,29215.6725189214,Sub-Saharan Africa,Victoria,55.4466,-4.6309,High income,IBRD
+Seychelles,SC,SYC,2020,,2026-07-13,NA,NA,31055.9442055039,Sub-Saharan Africa,Victoria,55.4466,-4.6309,High income,IBRD
+Seychelles,SC,SYC,2021,,2026-07-13,NA,NA,29979.8272686091,Sub-Saharan Africa,Victoria,55.4466,-4.6309,High income,IBRD
+Sierra Leone,SL,SLE,2019,,2026-07-13,33.939998626709,54.5999984741211,2704.05835704649,Sub-Saharan Africa,Freetown,-13.2134,8.4821,Low income,IDA
+Sierra Leone,SL,SLE,2018,,2026-07-13,40.5963246321925,58.2888309954443,2640.47566787646,Sub-Saharan Africa,Freetown,-13.2134,8.4821,Low income,IDA
+Sierra Leone,SL,SLE,2020,,2026-07-13,NA,NA,2719.0728691734,Sub-Saharan Africa,Freetown,-13.2134,8.4821,Low income,IDA
+Sierra Leone,SL,SLE,2022,,2026-07-13,NA,NA,3143.46625292281,Sub-Saharan Africa,Freetown,-13.2134,8.4821,Low income,IDA
+Sierra Leone,SL,SLE,2021,,2026-07-13,NA,NA,2849.38865839009,Sub-Saharan Africa,Freetown,-13.2134,8.4821,Low income,IDA
+Singapore,SG,SGP,2019,,2026-07-13,96.129997253418,98.9000015258789,105521.619340296,East Asia & Pacific,Singapore,103.85,1.28941,High income,Not classified
+Singapore,SG,SGP,2020,,2026-07-13,95.8300018310547,98.5400009155273,102117.449503559,East Asia & Pacific,Singapore,103.85,1.28941,High income,Not classified
+Singapore,SG,SGP,2021,,2026-07-13,96.4199981689453,98.9400024414062,133990.186782104,East Asia & Pacific,Singapore,103.85,1.28941,High income,Not classified
+Singapore,SG,SGP,2018,,2026-07-13,95.9199981689453,98.8499984741211,104198.419110899,East Asia & Pacific,Singapore,103.85,1.28941,High income,Not classified
+Singapore,SG,SGP,2022,,2026-07-13,NA,NA,144417.646950009,East Asia & Pacific,Singapore,103.85,1.28941,High income,Not classified
+Sint Maarten (Dutch part),SX,SXM,2021,,2026-07-13,NA,NA,40507.0672411717,Latin America & Caribbean,Philipsburg,,,High income,Not classified
+Sint Maarten (Dutch part),SX,SXM,2022,,2026-07-13,NA,NA,48752.9549877316,Latin America & Caribbean,Philipsburg,,,High income,Not classified
+Sint Maarten (Dutch part),SX,SXM,2020,,2026-07-13,NA,NA,38901.4867603712,Latin America & Caribbean,Philipsburg,,,High income,Not classified
+Sint Maarten (Dutch part),SX,SXM,2018,,2026-07-13,NA,NA,41653.2008964784,Latin America & Caribbean,Philipsburg,,,High income,Not classified
+Sint Maarten (Dutch part),SX,SXM,2019,,2026-07-13,NA,NA,45715.6970519376,Latin America & Caribbean,Philipsburg,,,High income,Not classified
+Slovak Republic,SK,SVK,2021,,2026-07-13,NA,NA,38330.302743447,Europe & Central Asia,Bratislava,17.1073,48.1484,High income,Not classified
+Slovak Republic,SK,SVK,2022,,2026-07-13,NA,NA,41529.408474315,Europe & Central Asia,Bratislava,17.1073,48.1484,High income,Not classified
+Slovak Republic,SK,SVK,2019,,2026-07-13,NA,NA,33985.6758419661,Europe & Central Asia,Bratislava,17.1073,48.1484,High income,Not classified
+Slovak Republic,SK,SVK,2020,,2026-07-13,NA,NA,35327.9439165588,Europe & Central Asia,Bratislava,17.1073,48.1484,High income,Not classified
+Slovak Republic,SK,SVK,2018,,2026-07-13,NA,NA,31509.8187291635,Europe & Central Asia,Bratislava,17.1073,48.1484,High income,Not classified
+Slovenia,SI,SVN,2018,,2026-07-13,NA,NA,38620.2045436305,Europe & Central Asia,Ljubljana,14.5044,46.0546,High income,Not classified
+Slovenia,SI,SVN,2019,,2026-07-13,NA,NA,42373.2506369279,Europe & Central Asia,Ljubljana,14.5044,46.0546,High income,Not classified
+Slovenia,SI,SVN,2021,,2026-07-13,NA,NA,45922.6632600134,Europe & Central Asia,Ljubljana,14.5044,46.0546,High income,Not classified
+Slovenia,SI,SVN,2022,,2026-07-13,NA,NA,52322.1405997493,Europe & Central Asia,Ljubljana,14.5044,46.0546,High income,Not classified
+Slovenia,SI,SVN,2020,,2026-07-13,NA,NA,41767.2579899957,Europe & Central Asia,Ljubljana,14.5044,46.0546,High income,Not classified
+Small states,S1,SST,2021,,2026-07-13,85.6900024414062,89.5400009155273,21262.5948218682,Aggregates,,,,Aggregates,Aggregates
+Small states,S1,SST,2020,,2026-07-13,85.4300003051758,89.5199966430664,19051.8795832025,Aggregates,,,,Aggregates,Aggregates
+Small states,S1,SST,2022,,2026-07-13,85.8899993896484,89.5800018310547,24383.6349520917,Aggregates,,,,Aggregates,Aggregates
+Small states,S1,SST,2019,,2026-07-13,85.5100021362305,89.6699981689453,20323.7922400186,Aggregates,,,,Aggregates,Aggregates
+Small states,S1,SST,2018,,2026-07-13,85.1900024414062,89.6100006103516,19049.4199396395,Aggregates,,,,Aggregates,Aggregates
+Solomon Islands,SB,SLB,2021,,2026-07-13,NA,NA,2450.18399709553,East Asia & Pacific,Honiara,159.949,-9.42676,Lower middle income,IDA
+Solomon Islands,SB,SLB,2020,,2026-07-13,NA,NA,2405.69259474986,East Asia & Pacific,Honiara,159.949,-9.42676,Lower middle income,IDA
+Solomon Islands,SB,SLB,2022,,2026-07-13,NA,NA,2496.15153066833,East Asia & Pacific,Honiara,159.949,-9.42676,Lower middle income,IDA
+Solomon Islands,SB,SLB,2019,,2026-07-13,NA,NA,2512.01387970749,East Asia & Pacific,Honiara,159.949,-9.42676,Lower middle income,IDA
+Solomon Islands,SB,SLB,2018,,2026-07-13,NA,NA,2493.97675735682,East Asia & Pacific,Honiara,159.949,-9.42676,Lower middle income,IDA
+"Somalia, Fed. Rep.",SO,SOM,2021,,2026-07-13,NA,NA,1392.31782053371,NA,NA,NA,NA,NA,NA
+"Somalia, Fed. Rep.",SO,SOM,2022,,2026-07-13,43.9000015258789,64.5,1486.23689665021,NA,NA,NA,NA,NA,NA
+"Somalia, Fed. Rep.",SO,SOM,2020,,2026-07-13,NA,NA,1454.26711848855,NA,NA,NA,NA,NA,NA
+"Somalia, Fed. Rep.",SO,SOM,2019,,2026-07-13,53.8577738304361,74.6247127401309,1548.27250940098,NA,NA,NA,NA,NA,NA
+"Somalia, Fed. Rep.",SO,SOM,2018,,2026-07-13,NA,NA,1551.52773977473,NA,NA,NA,NA,NA,NA
+South Africa,ZA,ZAF,2018,,2026-07-13,NA,NA,13347.3634826038,Sub-Saharan Africa,Pretoria,28.1871,-25.746,Upper middle income,IBRD
+South Africa,ZA,ZAF,2019,,2026-07-13,94.5299987792969,95.5500030517578,13361.4851289112,Sub-Saharan Africa,Pretoria,28.1871,-25.746,Upper middle income,IBRD
+South Africa,ZA,ZAF,2020,,2026-07-13,NA,NA,12671.0862436851,Sub-Saharan Africa,Pretoria,28.1871,-25.746,Upper middle income,IBRD
+South Africa,ZA,ZAF,2022,,2026-07-13,NA,NA,14746.7103701698,Sub-Saharan Africa,Pretoria,28.1871,-25.746,Upper middle income,IBRD
+South Africa,ZA,ZAF,2021,,2026-07-13,89.370002746582,90.6800003051758,13681.9548144813,Sub-Saharan Africa,Pretoria,28.1871,-25.746,Upper middle income,IBRD
+South Asia,8S,SAS,2019,,2026-07-13,66.9300003051758,81.8000030517578,6910.69627919166,Aggregates,,,,Aggregates,Aggregates
+South Asia,8S,SAS,2020,,2026-07-13,67.870002746582,82.3300018310547,6796.23874125937,Aggregates,,,,Aggregates,Aggregates
+South Asia,8S,SAS,2021,,2026-07-13,68.870002746582,82.9700012207031,7815.21278442871,Aggregates,,,,Aggregates,Aggregates
+South Asia,8S,SAS,2018,,2026-07-13,67.0500030517578,82.1399993896484,6482.04601810231,Aggregates,,,,Aggregates,Aggregates
+South Asia,8S,SAS,2022,,2026-07-13,69.9000015258789,83.629997253418,8899.31392332671,Aggregates,,,,Aggregates,Aggregates
+South Asia (IDA & IBRD),T5,TSA,2021,,2026-07-13,68.870002746582,82.9700012207031,7815.21278442871,Aggregates,,,,Aggregates,Aggregates
+South Asia (IDA & IBRD),T5,TSA,2018,,2026-07-13,67.0500030517578,82.1399993896484,6482.04601810231,Aggregates,,,,Aggregates,Aggregates
+South Asia (IDA & IBRD),T5,TSA,2020,,2026-07-13,67.870002746582,82.3300018310547,6796.23874125937,Aggregates,,,,Aggregates,Aggregates
+South Asia (IDA & IBRD),T5,TSA,2022,,2026-07-13,69.9000015258789,83.629997253418,8899.31392332671,Aggregates,,,,Aggregates,Aggregates
+South Asia (IDA & IBRD),T5,TSA,2019,,2026-07-13,66.9300003051758,81.8000030517578,6910.69627919166,Aggregates,,,,Aggregates,Aggregates
+South Sudan,SS,SSD,2022,,2026-07-13,NA,NA,NA,Sub-Saharan Africa,Juba,31.6,4.85,Low income,IDA
+South Sudan,SS,SSD,2019,,2026-07-13,NA,NA,NA,Sub-Saharan Africa,Juba,31.6,4.85,Low income,IDA
+South Sudan,SS,SSD,2020,,2026-07-13,NA,NA,NA,Sub-Saharan Africa,Juba,31.6,4.85,Low income,IDA
+South Sudan,SS,SSD,2021,,2026-07-13,NA,NA,NA,Sub-Saharan Africa,Juba,31.6,4.85,Low income,IDA
+South Sudan,SS,SSD,2018,,2026-07-13,NA,NA,NA,Sub-Saharan Africa,Juba,31.6,4.85,Low income,IDA
+Spain,ES,ESP,2019,,2026-07-13,NA,NA,44042.757577336,Europe & Central Asia,Madrid,-3.70327,40.4167,High income,Not classified
+Spain,ES,ESP,2020,,2026-07-13,98.1900024414062,99.0299987792969,39327.8479269599,Europe & Central Asia,Madrid,-3.70327,40.4167,High income,Not classified
+Spain,ES,ESP,2018,,2026-07-13,97.9700012207031,98.9300003051758,41015.1565755187,Europe & Central Asia,Madrid,-3.70327,40.4167,High income,Not classified
+Spain,ES,ESP,2022,,2026-07-13,NA,NA,51482.523634807,Europe & Central Asia,Madrid,-3.70327,40.4167,High income,Not classified
+Spain,ES,ESP,2021,,2026-07-13,99.5899963378906,99.8099975585938,44251.6658222621,Europe & Central Asia,Madrid,-3.70327,40.4167,High income,Not classified
+Sri Lanka,LK,LKA,2018,,2026-07-13,90.8000030517578,92.7699966430664,14178.0225361835,South Asia,Colombo,79.8528,6.92148,Lower middle income,IDA
+Sri Lanka,LK,LKA,2020,,2026-07-13,91.5999984741211,93.2799987792969,12940.9043296014,South Asia,Colombo,79.8528,6.92148,Lower middle income,IDA
+Sri Lanka,LK,LKA,2021,,2026-07-13,91.6399993896484,93.3399963378906,14316.1352225567,South Asia,Colombo,79.8528,6.92148,Lower middle income,IDA
+Sri Lanka,LK,LKA,2022,,2026-07-13,91.7600021362305,93.3399963378906,14191.4051912109,South Asia,Colombo,79.8528,6.92148,Lower middle income,IDA
+Sri Lanka,LK,LKA,2019,,2026-07-13,91.5800018310547,93.0299987792969,14112.9525042604,South Asia,Colombo,79.8528,6.92148,Lower middle income,IDA
+St. Kitts and Nevis,KN,KNA,2019,,2026-07-13,NA,NA,32482.094417215,Latin America & Caribbean,Basseterre,-62.7309,17.3,High income,IBRD
+St. Kitts and Nevis,KN,KNA,2021,,2026-07-13,NA,NA,26896.6177065978,Latin America & Caribbean,Basseterre,-62.7309,17.3,High income,IBRD
+St. Kitts and Nevis,KN,KNA,2022,,2026-07-13,NA,NA,31865.8304697944,Latin America & Caribbean,Basseterre,-62.7309,17.3,High income,IBRD
+St. Kitts and Nevis,KN,KNA,2018,,2026-07-13,NA,NA,30794.8986482634,Latin America & Caribbean,Basseterre,-62.7309,17.3,High income,IBRD
+St. Kitts and Nevis,KN,KNA,2020,,2026-07-13,NA,NA,27326.036057423,Latin America & Caribbean,Basseterre,-62.7309,17.3,High income,IBRD
+St. Lucia,LC,LCA,2018,,2026-07-13,NA,NA,17433.3010328737,Latin America & Caribbean,Castries,-60.9832,14,Upper middle income,Blend
+St. Lucia,LC,LCA,2020,,2026-07-13,NA,NA,15135.6187398708,Latin America & Caribbean,Castries,-60.9832,14,Upper middle income,Blend
+St. Lucia,LC,LCA,2021,,2026-07-13,NA,NA,19141.3272253168,Latin America & Caribbean,Castries,-60.9832,14,Upper middle income,Blend
+St. Lucia,LC,LCA,2019,,2026-07-13,NA,NA,18662.8504698815,Latin America & Caribbean,Castries,-60.9832,14,Upper middle income,Blend
+St. Lucia,LC,LCA,2022,,2026-07-13,NA,NA,24433.7034481087,Latin America & Caribbean,Castries,-60.9832,14,Upper middle income,Blend
+St. Martin (French part),MF,MAF,2018,,2026-07-13,NA,NA,NA,Latin America & Caribbean,Marigot,,,High income,Not classified
+St. Martin (French part),MF,MAF,2019,,2026-07-13,NA,NA,NA,Latin America & Caribbean,Marigot,,,High income,Not classified
+St. Martin (French part),MF,MAF,2020,,2026-07-13,NA,NA,NA,Latin America & Caribbean,Marigot,,,High income,Not classified
+St. Martin (French part),MF,MAF,2022,,2026-07-13,NA,NA,NA,Latin America & Caribbean,Marigot,,,High income,Not classified
+St. Martin (French part),MF,MAF,2021,,2026-07-13,NA,NA,NA,Latin America & Caribbean,Marigot,,,High income,Not classified
+St. Vincent and the Grenadines,VC,VCT,2019,,2026-07-13,NA,NA,15339.5560281064,Latin America & Caribbean,Kingstown,-61.2653,13.2035,Upper middle income,Blend
+St. Vincent and the Grenadines,VC,VCT,2020,,2026-07-13,NA,NA,15336.5987771764,Latin America & Caribbean,Kingstown,-61.2653,13.2035,Upper middle income,Blend
+St. Vincent and the Grenadines,VC,VCT,2021,,2026-07-13,NA,NA,16200.8994597845,Latin America & Caribbean,Kingstown,-61.2653,13.2035,Upper middle income,Blend
+St. Vincent and the Grenadines,VC,VCT,2018,,2026-07-13,NA,NA,14689.8500710886,Latin America & Caribbean,Kingstown,-61.2653,13.2035,Upper middle income,Blend
+St. Vincent and the Grenadines,VC,VCT,2022,,2026-07-13,NA,NA,18032.4150562634,Latin America & Caribbean,Kingstown,-61.2653,13.2035,Upper middle income,Blend
+Sub-Saharan Africa,ZG,SSF,2018,,2026-07-13,60.3199996948242,74.129997253418,4322.1640935143,NA,NA,NA,NA,NA,NA
+Sub-Saharan Africa,ZG,SSF,2019,,2026-07-13,61.1500015258789,74.5,4490.30405465511,NA,NA,NA,NA,NA,NA
+Sub-Saharan Africa,ZG,SSF,2020,,2026-07-13,61.4000015258789,74.5599975585938,4403.53684898304,NA,NA,NA,NA,NA,NA
+Sub-Saharan Africa,ZG,SSF,2021,,2026-07-13,61.4500007629395,74.4000015258789,4702.40563604418,NA,NA,NA,NA,NA,NA
+Sub-Saharan Africa,ZG,SSF,2022,,2026-07-13,61.9000015258789,74.5800018310547,5116.63828770479,NA,NA,NA,NA,NA,NA
+Sub-Saharan Africa (excluding high income),ZF,SSA,2022,,2026-07-13,61.8899993896484,74.5800018310547,5114.2870977928,Aggregates,,,,Aggregates,Aggregates
+Sub-Saharan Africa (excluding high income),ZF,SSA,2021,,2026-07-13,61.4500007629395,74.4000015258789,4700.31298645118,Aggregates,,,,Aggregates,Aggregates
+Sub-Saharan Africa (excluding high income),ZF,SSA,2018,,2026-07-13,60.3199996948242,74.129997253418,4319.74082132637,Aggregates,,,,Aggregates,Aggregates
+Sub-Saharan Africa (excluding high income),ZF,SSA,2019,,2026-07-13,61.1399993896484,74.4899978637695,4487.75384887465,Aggregates,,,,Aggregates,Aggregates
+Sub-Saharan Africa (excluding high income),ZF,SSA,2020,,2026-07-13,61.4000015258789,74.5500030517578,4401.29051079121,Aggregates,,,,Aggregates,Aggregates
+Sub-Saharan Africa (IDA & IBRD countries),T6,TSS,2019,,2026-07-13,61.1500015258789,74.5,4490.30405465511,Aggregates,,,,Aggregates,Aggregates
+Sub-Saharan Africa (IDA & IBRD countries),T6,TSS,2020,,2026-07-13,61.4000015258789,74.5599975585938,4403.53684898304,Aggregates,,,,Aggregates,Aggregates
+Sub-Saharan Africa (IDA & IBRD countries),T6,TSS,2021,,2026-07-13,61.4500007629395,74.4000015258789,4702.40563604418,Aggregates,,,,Aggregates,Aggregates
+Sub-Saharan Africa (IDA & IBRD countries),T6,TSS,2022,,2026-07-13,61.9000015258789,74.5800018310547,5116.63828770479,Aggregates,,,,Aggregates,Aggregates
+Sub-Saharan Africa (IDA & IBRD countries),T6,TSS,2018,,2026-07-13,60.3199996948242,74.129997253418,4322.1640935143,Aggregates,,,,Aggregates,Aggregates
+Sudan,SD,SDN,2019,,2026-07-13,NA,NA,3914.2255859375,Sub-Saharan Africa,Khartoum,32.5363,15.5932,Low income,IDA
+Sudan,SD,SDN,2020,,2026-07-13,NA,NA,3348.57836914063,Sub-Saharan Africa,Khartoum,32.5363,15.5932,Low income,IDA
+Sudan,SD,SDN,2021,,2026-07-13,NA,NA,3248.9755859375,Sub-Saharan Africa,Khartoum,32.5363,15.5932,Low income,IDA
+Sudan,SD,SDN,2018,,2026-07-13,NA,NA,4199.25048828125,Sub-Saharan Africa,Khartoum,32.5363,15.5932,Low income,IDA
+Sudan,SD,SDN,2022,,2026-07-13,NA,NA,3354.84643554688,Sub-Saharan Africa,Khartoum,32.5363,15.5932,Low income,IDA
+Suriname,SR,SUR,2018,,2026-07-13,NA,NA,17855.4787141437,Latin America & Caribbean,Paramaribo,-55.1679,5.8232,Upper middle income,Blend
+Suriname,SR,SUR,2019,,2026-07-13,NA,NA,19771.5473885151,Latin America & Caribbean,Paramaribo,-55.1679,5.8232,Upper middle income,Blend
+Suriname,SR,SUR,2020,,2026-07-13,NA,NA,16946.8942361914,Latin America & Caribbean,Paramaribo,-55.1679,5.8232,Upper middle income,Blend
+Suriname,SR,SUR,2022,,2026-07-13,NA,NA,20075.6544534114,Latin America & Caribbean,Paramaribo,-55.1679,5.8232,Upper middle income,Blend
+Suriname,SR,SUR,2021,,2026-07-13,NA,NA,18458.234999681,Latin America & Caribbean,Paramaribo,-55.1679,5.8232,Upper middle income,Blend
+Sweden,SE,SWE,2018,,2026-07-13,NA,NA,52962.1832555021,Europe & Central Asia,Stockholm,18.0645,59.3327,High income,Not classified
+Sweden,SE,SWE,2019,,2026-07-13,NA,NA,56909.753155728,Europe & Central Asia,Stockholm,18.0645,59.3327,High income,Not classified
+Sweden,SE,SWE,2020,,2026-07-13,NA,NA,57396.2588780383,Europe & Central Asia,Stockholm,18.0645,59.3327,High income,Not classified
+Sweden,SE,SWE,2022,,2026-07-13,NA,NA,66517.6358713011,Europe & Central Asia,Stockholm,18.0645,59.3327,High income,Not classified
+Sweden,SE,SWE,2021,,2026-07-13,NA,NA,62190.8526983825,Europe & Central Asia,Stockholm,18.0645,59.3327,High income,Not classified
+Switzerland,CH,CHE,2018,,2026-07-13,NA,NA,72169.4717767024,Europe & Central Asia,Bern,7.44821,46.948,High income,Not classified
+Switzerland,CH,CHE,2019,,2026-07-13,NA,NA,75267.0079269626,Europe & Central Asia,Bern,7.44821,46.948,High income,Not classified
+Switzerland,CH,CHE,2020,,2026-07-13,NA,NA,74384.6631232325,Europe & Central Asia,Bern,7.44821,46.948,High income,Not classified
+Switzerland,CH,CHE,2021,,2026-07-13,NA,NA,83524.9832880195,Europe & Central Asia,Bern,7.44821,46.948,High income,Not classified
+Switzerland,CH,CHE,2022,,2026-07-13,NA,NA,94629.7224204886,Europe & Central Asia,Bern,7.44821,46.948,High income,Not classified
+Syrian Arab Republic,SY,SYR,2018,,2026-07-13,NA,NA,3455.89168825346,Middle East & North Africa,Damascus,36.3119,33.5146,Low income,IDA
+Syrian Arab Republic,SY,SYR,2020,,2026-07-13,NA,NA,3878.42802993832,Middle East & North Africa,Damascus,36.3119,33.5146,Low income,IDA
+Syrian Arab Republic,SY,SYR,2021,,2026-07-13,91.8199996948242,97.1699981689453,4765.52911357702,Middle East & North Africa,Damascus,36.3119,33.5146,Low income,IDA
+Syrian Arab Republic,SY,SYR,2022,,2026-07-13,NA,NA,4905.15252202552,Middle East & North Africa,Damascus,36.3119,33.5146,Low income,IDA
+Syrian Arab Republic,SY,SYR,2019,,2026-07-13,NA,NA,3502.17536117799,Middle East & North Africa,Damascus,36.3119,33.5146,Low income,IDA
+Tajikistan,TJ,TJK,2018,,2026-07-13,NA,NA,3069.10385079592,Europe & Central Asia,Dushanbe,68.7864,38.5878,Lower middle income,IDA
+Tajikistan,TJ,TJK,2020,,2026-07-13,NA,NA,3653.95976759112,Europe & Central Asia,Dushanbe,68.7864,38.5878,Lower middle income,IDA
+Tajikistan,TJ,TJK,2021,,2026-07-13,NA,NA,3985.91247611219,Europe & Central Asia,Dushanbe,68.7864,38.5878,Lower middle income,IDA
+Tajikistan,TJ,TJK,2022,,2026-07-13,NA,NA,4513.4597158968,Europe & Central Asia,Dushanbe,68.7864,38.5878,Lower middle income,IDA
+Tajikistan,TJ,TJK,2019,,2026-07-13,NA,NA,3459.97365083434,Europe & Central Asia,Dushanbe,68.7864,38.5878,Lower middle income,IDA
+Tanzania,TZ,TZA,2022,,2026-07-13,73.129997253418,84.25,3799.26000976563,Sub-Saharan Africa,Dodoma,35.7382,-6.17486,Lower middle income,IDA
+Tanzania,TZ,TZA,2018,,2026-07-13,NA,NA,2727.88012695313,Sub-Saharan Africa,Dodoma,35.7382,-6.17486,Lower middle income,IDA
+Tanzania,TZ,TZA,2019,,2026-07-13,NA,NA,2981.87451171875,Sub-Saharan Africa,Dodoma,35.7382,-6.17486,Lower middle income,IDA
+Tanzania,TZ,TZA,2020,,2026-07-13,78.4582997743448,86.370788669931,3290.60986328125,Sub-Saharan Africa,Dodoma,35.7382,-6.17486,Lower middle income,IDA
+Tanzania,TZ,TZA,2021,,2026-07-13,NA,NA,3493.0830078125,Sub-Saharan Africa,Dodoma,35.7382,-6.17486,Lower middle income,IDA
+Thailand,TH,THA,2019,,2026-07-13,90.1800003051758,92.4700012207031,19963.3918407099,East Asia & Pacific,Bangkok,100.521,13.7308,Upper middle income,IBRD
+Thailand,TH,THA,2020,,2026-07-13,NA,NA,19156.5820127644,East Asia & Pacific,Bangkok,100.521,13.7308,Upper middle income,IBRD
+Thailand,TH,THA,2021,,2026-07-13,NA,NA,20236.9760408784,East Asia & Pacific,Bangkok,100.521,13.7308,Upper middle income,IBRD
+Thailand,TH,THA,2022,,2026-07-13,91.4899978637695,90.6699981689453,22245.6387597542,East Asia & Pacific,Bangkok,100.521,13.7308,Upper middle income,IBRD
+Thailand,TH,THA,2018,,2026-07-13,92.4300003051758,95.1999969482422,18876.2208766741,East Asia & Pacific,Bangkok,100.521,13.7308,Upper middle income,IBRD
+Timor-Leste,TL,TLS,2019,,2026-07-13,NA,NA,4556.61428089164,East Asia & Pacific,Dili,125.567,-8.56667,Lower middle income,Blend
+Timor-Leste,TL,TLS,2020,,2026-07-13,NA,NA,6132.08288218058,East Asia & Pacific,Dili,125.567,-8.56667,Lower middle income,Blend
+Timor-Leste,TL,TLS,2021,,2026-07-13,NA,NA,6825.0458085995,East Asia & Pacific,Dili,125.567,-8.56667,Lower middle income,Blend
+Timor-Leste,TL,TLS,2018,,2026-07-13,NA,NA,3561.28770455766,East Asia & Pacific,Dili,125.567,-8.56667,Lower middle income,Blend
+Timor-Leste,TL,TLS,2022,,2026-07-13,65.7200012207031,73.0800018310547,5728.90346523347,East Asia & Pacific,Dili,125.567,-8.56667,Lower middle income,Blend
+Togo,TG,TGO,2018,,2026-07-13,NA,NA,2288.9476039266,Sub-Saharan Africa,Lome,1.2255,6.1228,Low income,IDA
+Togo,TG,TGO,2019,,2026-07-13,55.0499992370605,79.9899978637695,2459.85658494292,Sub-Saharan Africa,Lome,1.2255,6.1228,Low income,IDA
+Togo,TG,TGO,2020,,2026-07-13,NA,NA,2653.96061995284,Sub-Saharan Africa,Lome,1.2255,6.1228,Low income,IDA
+Togo,TG,TGO,2022,,2026-07-13,63.6599998474121,82.8499984741211,3305.92970304109,Sub-Saharan Africa,Lome,1.2255,6.1228,Low income,IDA
+Togo,TG,TGO,2021,,2026-07-13,NA,NA,2952.09730066985,Sub-Saharan Africa,Lome,1.2255,6.1228,Low income,IDA
+Tonga,TO,TON,2018,,2026-07-13,100,NA,6392.60068547144,East Asia & Pacific,Nuku'alofa,-175.216,-21.136,Upper middle income,IDA
+Tonga,TO,TON,2019,,2026-07-13,97.5800018310547,83.8199996948242,6473.32046564939,East Asia & Pacific,Nuku'alofa,-175.216,-21.136,Upper middle income,IDA
+Tonga,TO,TON,2020,,2026-07-13,NA,NA,6676.65061142853,East Asia & Pacific,Nuku'alofa,-175.216,-21.136,Upper middle income,IDA
+Tonga,TO,TON,2022,,2026-07-13,NA,NA,7295.94922827877,East Asia & Pacific,Nuku'alofa,-175.216,-21.136,Upper middle income,IDA
+Tonga,TO,TON,2021,,2026-07-13,NA,NA,6930.06482518663,East Asia & Pacific,Nuku'alofa,-175.216,-21.136,Upper middle income,IDA
+Trinidad and Tobago,TT,TTO,2018,,2026-07-13,NA,NA,28673.2413951653,Latin America & Caribbean,Port-of-Spain,-61.4789,10.6596,High income,IBRD
+Trinidad and Tobago,TT,TTO,2019,,2026-07-13,NA,NA,29315.8054064667,Latin America & Caribbean,Port-of-Spain,-61.4789,10.6596,High income,IBRD
+Trinidad and Tobago,TT,TTO,2020,,2026-07-13,NA,NA,26731.3556410029,Latin America & Caribbean,Port-of-Spain,-61.4789,10.6596,High income,IBRD
+Trinidad and Tobago,TT,TTO,2021,,2026-07-13,NA,NA,30482.1201798631,Latin America & Caribbean,Port-of-Spain,-61.4789,10.6596,High income,IBRD
+Trinidad and Tobago,TT,TTO,2022,,2026-07-13,93.8300018310547,NA,32973.632075038,Latin America & Caribbean,Port-of-Spain,-61.4789,10.6596,High income,IBRD
+Tunisia,TN,TUN,2018,,2026-07-13,71.5500030517578,87.75,11841.4061980603,Middle East & North Africa,Tunis,10.21,36.7899,Lower middle income,IBRD
+Tunisia,TN,TUN,2020,,2026-07-13,NA,NA,11918.066205483,Middle East & North Africa,Tunis,10.21,36.7899,Lower middle income,IBRD
+Tunisia,TN,TUN,2021,,2026-07-13,76.8000030517578,91.0400009155273,12444.326402688701,Middle East & North Africa,Tunis,10.21,36.7899,Lower middle income,IBRD
+Tunisia,TN,TUN,2022,,2026-07-13,NA,NA,13616.380720945,Middle East & North Africa,Tunis,10.21,36.7899,Lower middle income,IBRD
+Tunisia,TN,TUN,2019,,2026-07-13,73.6800003051758,87.7600021362305,12494.7905733455,Middle East & North Africa,Tunis,10.21,36.7899,Lower middle income,IBRD
+Turkiye,TR,TUR,2018,,2026-07-13,NA,NA,28640.3401839802,Europe & Central Asia,Ankara,32.3606,39.7153,Upper middle income,IBRD
+Turkiye,TR,TUR,2020,,2026-07-13,NA,NA,29209.3308866883,Europe & Central Asia,Ankara,32.3606,39.7153,Upper middle income,IBRD
+Turkiye,TR,TUR,2021,,2026-07-13,95.2699966430664,99.2600021362305,32105.5474400506,Europe & Central Asia,Ankara,32.3606,39.7153,Upper middle income,IBRD
+Turkiye,TR,TUR,2022,,2026-07-13,NA,NA,39919.1608756567,Europe & Central Asia,Ankara,32.3606,39.7153,Upper middle income,IBRD
+Turkiye,TR,TUR,2019,,2026-07-13,94.4199981689453,99.0800018310547,29016.4555653445,Europe & Central Asia,Ankara,32.3606,39.7153,Upper middle income,IBRD
+Turkmenistan,TM,TKM,2022,,2026-07-13,99.9000015258789,99.9000015258789,18148.7189785918,Europe & Central Asia,Ashgabat,58.3794,37.9509,Upper middle income,IBRD
+Turkmenistan,TM,TKM,2018,,2026-07-13,NA,NA,14368.4621432532,Europe & Central Asia,Ashgabat,58.3794,37.9509,Upper middle income,IBRD
+Turkmenistan,TM,TKM,2019,,2026-07-13,99.6500015258789,NA,15389.2461090476,Europe & Central Asia,Ashgabat,58.3794,37.9509,Upper middle income,IBRD
+Turkmenistan,TM,TKM,2020,,2026-07-13,NA,NA,14971.3322055898,Europe & Central Asia,Ashgabat,58.3794,37.9509,Upper middle income,IBRD
+Turkmenistan,TM,TKM,2021,,2026-07-13,NA,NA,16259.8700051884,Europe & Central Asia,Ashgabat,58.3794,37.9509,Upper middle income,IBRD
+Turks and Caicos Islands,TC,TCA,2019,,2026-07-13,NA,NA,31173.3797811743,Latin America & Caribbean,Grand Turk,-71.141389,21.4602778,High income,Not classified
+Turks and Caicos Islands,TC,TCA,2020,,2026-07-13,NA,NA,19530.0254075613,Latin America & Caribbean,Grand Turk,-71.141389,21.4602778,High income,Not classified
+Turks and Caicos Islands,TC,TCA,2021,,2026-07-13,NA,NA,25056.4880515569,Latin America & Caribbean,Grand Turk,-71.141389,21.4602778,High income,Not classified
+Turks and Caicos Islands,TC,TCA,2022,,2026-07-13,NA,NA,30216.0346068372,Latin America & Caribbean,Grand Turk,-71.141389,21.4602778,High income,Not classified
+Turks and Caicos Islands,TC,TCA,2018,,2026-07-13,NA,NA,31151.4748574464,Latin America & Caribbean,Grand Turk,-71.141389,21.4602778,High income,Not classified
+Tuvalu,TV,TUV,2019,,2026-07-13,NA,NA,5205.1977197179,East Asia & Pacific,Funafuti,179.089567,-8.6314877,Upper middle income,IDA
+Tuvalu,TV,TUV,2020,,2026-07-13,NA,NA,5204.86656424048,East Asia & Pacific,Funafuti,179.089567,-8.6314877,Upper middle income,IDA
+Tuvalu,TV,TUV,2021,,2026-07-13,NA,NA,5551.80841999248,East Asia & Pacific,Funafuti,179.089567,-8.6314877,Upper middle income,IDA
+Tuvalu,TV,TUV,2018,,2026-07-13,NA,NA,4442.36859909198,East Asia & Pacific,Funafuti,179.089567,-8.6314877,Upper middle income,IDA
+Tuvalu,TV,TUV,2022,,2026-07-13,100,100,5403.33289042089,East Asia & Pacific,Funafuti,179.089567,-8.6314877,Upper middle income,IDA
+Uganda,UG,UGA,2018,,2026-07-13,NA,NA,2312.05752813495,Sub-Saharan Africa,Kampala,32.5729,0.314269,Low income,IDA
+Uganda,UG,UGA,2019,,2026-07-13,NA,NA,2441.37445233821,Sub-Saharan Africa,Kampala,32.5729,0.314269,Low income,IDA
+Uganda,UG,UGA,2020,,2026-07-13,NA,NA,2532.21950102069,Sub-Saharan Africa,Kampala,32.5729,0.314269,Low income,IDA
+Uganda,UG,UGA,2022,,2026-07-13,NA,NA,2918.71512173871,Sub-Saharan Africa,Kampala,32.5729,0.314269,Low income,IDA
+Uganda,UG,UGA,2021,,2026-07-13,73.9306654038013,84.5676129696708,2684.92035939744,Sub-Saharan Africa,Kampala,32.5729,0.314269,Low income,IDA
+Ukraine,UA,UKR,2018,,2026-07-13,NA,NA,12554.8486328125,Europe & Central Asia,Kiev,30.5038,50.4536,Upper middle income,IBRD
+Ukraine,UA,UKR,2019,,2026-07-13,NA,NA,14217.486328125,Europe & Central Asia,Kiev,30.5038,50.4536,Upper middle income,IBRD
+Ukraine,UA,UKR,2020,,2026-07-13,NA,NA,15541.02734375,Europe & Central Asia,Kiev,30.5038,50.4536,Upper middle income,IBRD
+Ukraine,UA,UKR,2022,,2026-07-13,NA,NA,14767.73046875,Europe & Central Asia,Kiev,30.5038,50.4536,Upper middle income,IBRD
+Ukraine,UA,UKR,2021,,2026-07-13,NA,NA,17846.408203125,Europe & Central Asia,Kiev,30.5038,50.4536,Upper middle income,IBRD
+United Arab Emirates,AE,ARE,2018,,2026-07-13,NA,NA,77446.2084020359,Middle East & North Africa,Abu Dhabi,54.3705,24.4764,High income,Not classified
+United Arab Emirates,AE,ARE,2019,,2026-07-13,97.129997253418,98.2200012207031,79816.3029999451,Middle East & North Africa,Abu Dhabi,54.3705,24.4764,High income,Not classified
+United Arab Emirates,AE,ARE,2020,,2026-07-13,NA,NA,66790.6630877602,Middle East & North Africa,Abu Dhabi,54.3705,24.4764,High income,Not classified
+United Arab Emirates,AE,ARE,2021,,2026-07-13,97.1699981689453,98.8099975585938,68580.1312912676,Middle East & North Africa,Abu Dhabi,54.3705,24.4764,High income,Not classified
+United Arab Emirates,AE,ARE,2022,,2026-07-13,97.5800018310547,98.8199996948242,75059.7702106115,Middle East & North Africa,Abu Dhabi,54.3705,24.4764,High income,Not classified
+United Kingdom,GB,GBR,2018,,2026-07-13,NA,NA,47636.0128366551,Europe & Central Asia,London,-0.126236,51.5002,High income,Not classified
+United Kingdom,GB,GBR,2020,,2026-07-13,NA,NA,48719.8339897935,Europe & Central Asia,London,-0.126236,51.5002,High income,Not classified
+United Kingdom,GB,GBR,2021,,2026-07-13,NA,NA,51840.4424245515,Europe & Central Asia,London,-0.126236,51.5002,High income,Not classified
+United Kingdom,GB,GBR,2022,,2026-07-13,NA,NA,60266.7467325014,Europe & Central Asia,London,-0.126236,51.5002,High income,Not classified
+United Kingdom,GB,GBR,2019,,2026-07-13,NA,NA,50493.9441896153,Europe & Central Asia,London,-0.126236,51.5002,High income,Not classified
+United States,US,USA,2018,,2026-07-13,NA,NA,62875.6661382728,North America,Washington D.C.,-77.032,38.8895,High income,Not classified
+United States,US,USA,2020,,2026-07-13,NA,NA,64465.2971415748,North America,Washington D.C.,-77.032,38.8895,High income,Not classified
+United States,US,USA,2021,,2026-07-13,NA,NA,71441.231980595,North America,Washington D.C.,-77.032,38.8895,High income,Not classified
+United States,US,USA,2022,,2026-07-13,NA,NA,78008.6895811877,North America,Washington D.C.,-77.032,38.8895,High income,Not classified
+United States,US,USA,2019,,2026-07-13,NA,NA,65227.9565911038,North America,Washington D.C.,-77.032,38.8895,High income,Not classified
+Upper middle income,XT,,2019,,2026-07-13,94.0599975585938,97.1800003051758,16654.0194892017,NA,NA,NA,NA,NA,NA
+Upper middle income,XT,,2020,,2026-07-13,94.2200012207031,97.2399978637695,16761.8731146221,NA,NA,NA,NA,NA,NA
+Upper middle income,XT,,2018,,2026-07-13,93.6900024414062,96.9599990844727,15780.4555891274,NA,NA,NA,NA,NA,NA
+Upper middle income,XT,,2021,,2026-07-13,94.3000030517578,97.2200012207031,18796.441497948,NA,NA,NA,NA,NA,NA
+Upper middle income,XT,,2022,,2026-07-13,94.5,97.3099975585938,20898.6897141198,NA,NA,NA,NA,NA,NA
+Uruguay,UY,URY,2018,,2026-07-13,99.0100021362305,98.370002746582,24386.4948473952,Latin America & Caribbean,Montevideo,-56.0675,-34.8941,High income,IBRD
+Uruguay,UY,URY,2019,,2026-07-13,99.0400009155273,98.4800033569336,25782.6937211734,Latin America & Caribbean,Montevideo,-56.0675,-34.8941,High income,IBRD
+Uruguay,UY,URY,2020,,2026-07-13,99.2863640720646,98.7196782639159,25725.2559304608,Latin America & Caribbean,Montevideo,-56.0675,-34.8941,High income,IBRD
+Uruguay,UY,URY,2021,,2026-07-13,NA,NA,29431.8738833361,Latin America & Caribbean,Montevideo,-56.0675,-34.8941,High income,IBRD
+Uruguay,UY,URY,2022,,2026-07-13,99.0899963378906,98.5899963378906,33033.5719368346,Latin America & Caribbean,Montevideo,-56.0675,-34.8941,High income,IBRD
+Uzbekistan,UZ,UZB,2018,,2026-07-13,99.9899978637695,100,8491.93421125471,Europe & Central Asia,Tashkent,69.269,41.3052,Lower middle income,Blend
+Uzbekistan,UZ,UZB,2019,,2026-07-13,100,100,8909.36758868309,Europe & Central Asia,Tashkent,69.269,41.3052,Lower middle income,Blend
+Uzbekistan,UZ,UZB,2020,,2026-07-13,NA,NA,8920.32011703083,Europe & Central Asia,Tashkent,69.269,41.3052,Lower middle income,Blend
+Uzbekistan,UZ,UZB,2021,,2026-07-13,100,100,9705.60054565692,Europe & Central Asia,Tashkent,69.269,41.3052,Lower middle income,Blend
+Uzbekistan,UZ,UZB,2022,,2026-07-13,100,100,10809.1380396181,Europe & Central Asia,Tashkent,69.269,41.3052,Lower middle income,Blend
+Vanuatu,VU,VUT,2018,,2026-07-13,NA,NA,3668.080208179,East Asia & Pacific,Port-Vila,168.321,-17.7404,Lower middle income,IDA
+Vanuatu,VU,VUT,2019,,2026-07-13,91.999609153909,93.9697120540132,3762.09421920705,East Asia & Pacific,Port-Vila,168.321,-17.7404,Lower middle income,IDA
+Vanuatu,VU,VUT,2020,,2026-07-13,89.2814144541839,90.3101006167328,3511.73441840856,East Asia & Pacific,Port-Vila,168.321,-17.7404,Lower middle income,IDA
+Vanuatu,VU,VUT,2021,,2026-07-13,NA,NA,3546.08021896872,East Asia & Pacific,Port-Vila,168.321,-17.7404,Lower middle income,IDA
+Vanuatu,VU,VUT,2022,,2026-07-13,NA,NA,3918.73096260725,East Asia & Pacific,Port-Vila,168.321,-17.7404,Lower middle income,IDA
+"Venezuela, RB",VE,VEN,2018,,2026-07-13,NA,NA,NA,Latin America & Caribbean,Caracas,-69.8371,9.08165,Not classified,IBRD
+"Venezuela, RB",VE,VEN,2019,,2026-07-13,NA,NA,NA,Latin America & Caribbean,Caracas,-69.8371,9.08165,Not classified,IBRD
+"Venezuela, RB",VE,VEN,2020,,2026-07-13,NA,NA,NA,Latin America & Caribbean,Caracas,-69.8371,9.08165,Not classified,IBRD
+"Venezuela, RB",VE,VEN,2021,,2026-07-13,NA,NA,NA,Latin America & Caribbean,Caracas,-69.8371,9.08165,Not classified,IBRD
+"Venezuela, RB",VE,VEN,2022,,2026-07-13,NA,NA,NA,Latin America & Caribbean,Caracas,-69.8371,9.08165,Not classified,IBRD
+Viet Nam,VN,VNM,2018,,2026-07-13,NA,NA,10009.9714756006,East Asia & Pacific,Hanoi,105.825,21.0069,Lower middle income,IBRD
+Viet Nam,VN,VNM,2019,,2026-07-13,94.5699996948242,96.9899978637695,11029.2732083963,East Asia & Pacific,Hanoi,105.825,21.0069,Lower middle income,IBRD
+Viet Nam,VN,VNM,2020,,2026-07-13,NA,NA,11609.3177276423,East Asia & Pacific,Hanoi,105.825,21.0069,Lower middle income,IBRD
+Viet Nam,VN,VNM,2021,,2026-07-13,NA,NA,12048.9019935536,East Asia & Pacific,Hanoi,105.825,21.0069,Lower middle income,IBRD
+Viet Nam,VN,VNM,2022,,2026-07-13,95.0800018310547,97.2399978637695,13902.9499867089,East Asia & Pacific,Hanoi,105.825,21.0069,Lower middle income,IBRD
+Virgin Islands (U.S.),VI,VIR,2018,,2026-07-13,NA,NA,36746.4868901838,Latin America & Caribbean,Charlotte Amalie,-64.8963,18.3358,High income,Not classified
+Virgin Islands (U.S.),VI,VIR,2019,,2026-07-13,NA,NA,40021.7775798024,Latin America & Caribbean,Charlotte Amalie,-64.8963,18.3358,High income,Not classified
+Virgin Islands (U.S.),VI,VIR,2020,,2026-07-13,NA,NA,41749.0800364553,Latin America & Caribbean,Charlotte Amalie,-64.8963,18.3358,High income,Not classified
+Virgin Islands (U.S.),VI,VIR,2021,,2026-07-13,NA,NA,46893.5496988741,Latin America & Caribbean,Charlotte Amalie,-64.8963,18.3358,High income,Not classified
+Virgin Islands (U.S.),VI,VIR,2022,,2026-07-13,NA,NA,49785.1412220186,Latin America & Caribbean,Charlotte Amalie,-64.8963,18.3358,High income,Not classified
+West Bank and Gaza,PS,PSE,2018,,2026-07-13,95.7399978637695,98.6600036621094,6215.81647317396,Middle East & North Africa,,,,Lower middle income,Not classified
+West Bank and Gaza,PS,PSE,2019,,2026-07-13,95.9100036621094,98.8000030517578,6508.44835080318,Middle East & North Africa,,,,Lower middle income,Not classified
+West Bank and Gaza,PS,PSE,2020,,2026-07-13,96.1999969482422,98.7900009155273,5956.28620064819,Middle East & North Africa,,,,Lower middle income,Not classified
+West Bank and Gaza,PS,PSE,2021,,2026-07-13,96.564254159375,98.9341732433376,5663.12160743584,Middle East & North Africa,,,,Lower middle income,Not classified
+West Bank and Gaza,PS,PSE,2022,,2026-07-13,96.7200012207031,98.9400024414062,6162.27222447827,Middle East & North Africa,,,,Lower middle income,Not classified
+World,1W,WLD,2018,,2026-07-13,83.2399978637695,90.3000030517578,17293.9495577393,Aggregates,,,,Aggregates,Aggregates
+World,1W,WLD,2019,,2026-07-13,83.3399963378906,90.25,18132.2535880815,Aggregates,,,,Aggregates,Aggregates
+World,1W,WLD,2020,,2026-07-13,83.5899963378906,90.3899993896484,17910.1867404411,Aggregates,,,,Aggregates,Aggregates
+World,1W,WLD,2021,,2026-07-13,83.8399963378906,90.5100021362305,19865.9266203614,Aggregates,,,,Aggregates,Aggregates
+World,1W,WLD,2022,,2026-07-13,84.120002746582,90.6800003051758,22005.9139557162,Aggregates,,,,Aggregates,Aggregates
+"Yemen, Rep.",YE,YEM,2018,,2026-07-13,NA,NA,NA,Middle East & North Africa,Sana'a,44.2075,15.352,Low income,IDA
+"Yemen, Rep.",YE,YEM,2019,,2026-07-13,NA,NA,NA,Middle East & North Africa,Sana'a,44.2075,15.352,Low income,IDA
+"Yemen, Rep.",YE,YEM,2020,,2026-07-13,NA,NA,NA,Middle East & North Africa,Sana'a,44.2075,15.352,Low income,IDA
+"Yemen, Rep.",YE,YEM,2021,,2026-07-13,NA,NA,NA,Middle East & North Africa,Sana'a,44.2075,15.352,Low income,IDA
+"Yemen, Rep.",YE,YEM,2022,,2026-07-13,NA,NA,NA,Middle East & North Africa,Sana'a,44.2075,15.352,Low income,IDA
+Zambia,ZM,ZMB,2018,,2026-07-13,62.1800003051758,81.7200012207031,3442.27307196302,Sub-Saharan Africa,Lusaka,28.2937,-15.3982,Lower middle income,IDA
+Zambia,ZM,ZMB,2019,,2026-07-13,NA,86.3510072757397,3361.39750299612,Sub-Saharan Africa,Lusaka,28.2937,-15.3982,Lower middle income,IDA
+Zambia,ZM,ZMB,2020,,2026-07-13,NA,87.2956153782041,3157.30009311643,Sub-Saharan Africa,Lusaka,28.2937,-15.3982,Lower middle income,IDA
+Zambia,ZM,ZMB,2021,,2026-07-13,74.4631701906389,85.7768713011789,3503.03491418372,Sub-Saharan Africa,Lusaka,28.2937,-15.3982,Lower middle income,IDA
+Zambia,ZM,ZMB,2022,,2026-07-13,74.2369830427259,86.0268754154812,3840.115825721,Sub-Saharan Africa,Lusaka,28.2937,-15.3982,Lower middle income,IDA
+Zimbabwe,ZW,ZWE,2018,,2026-07-13,NA,NA,3992.890718675,Sub-Saharan Africa,Harare,31.0672,-17.8312,Lower middle income,Blend
+Zimbabwe,ZW,ZWE,2019,,2026-07-13,93.3600006103516,93.0699996948242,4165.92242720214,Sub-Saharan Africa,Harare,31.0672,-17.8312,Lower middle income,Blend
+Zimbabwe,ZW,ZWE,2020,,2026-07-13,NA,NA,4178.509676231,Sub-Saharan Africa,Harare,31.0672,-17.8312,Lower middle income,Blend
+Zimbabwe,ZW,ZWE,2021,,2026-07-13,NA,NA,4827.10960165994,Sub-Saharan Africa,Harare,31.0672,-17.8312,Lower middle income,Blend
+Zimbabwe,ZW,ZWE,2022,,2026-07-13,NA,NA,5395.02452868174,Sub-Saharan Africa,Harare,31.0672,-17.8312,Lower middle income,Blend

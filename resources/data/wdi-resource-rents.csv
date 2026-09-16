@@ -1,0 +1,266 @@
+country,iso2c,iso3c,year,status,lastupdated,GDPpc,Rents,region,capital,longitude,latitude,income,lending
+Afghanistan,AF,AFG,2021,,2026-07-13,2144.16657002819,0.428525449642917,South Asia,Kabul,69.1761,34.5228,Low income,IDA
+Africa Eastern and Southern,ZH,AFE,2021,,2026-07-13,4022.27765875061,10.3300167787945,Aggregates,,,,Aggregates,Aggregates
+Africa Western and Central,ZI,AFW,2021,,2026-07-13,5702.13488630478,9.73438039740326,Aggregates,,,,Aggregates,Aggregates
+Albania,AL,ALB,2021,,2026-07-13,18212.794718288,1.44260146706838,Europe & Central Asia,Tirane,19.8172,41.3317,Upper middle income,IBRD
+Algeria,DZ,DZA,2021,,2026-07-13,14496.8654697299,22.5902703479201,Middle East & North Africa,Algiers,3.05097,36.7397,Upper middle income,IBRD
+American Samoa,AS,ASM,2021,,2026-07-13,NA,0,East Asia & Pacific,Pago Pago,-170.691,-14.2846,High income,Not classified
+Andorra,AD,AND,2021,,2026-07-13,59332.2029100127,0,Europe & Central Asia,Andorra la Vella,1.5218,42.5075,High income,Not classified
+Angola,AO,AGO,2021,,2026-07-13,8720.18768742123,29.9674348417559,Sub-Saharan Africa,Luanda,13.242,-8.81155,Lower middle income,IBRD
+Antigua and Barbuda,AG,ATG,2021,,2026-07-13,25745.4958067746,0,Latin America & Caribbean,Saint John's,-61.8456,17.1175,High income,IBRD
+Arab World,1A,ARB,2021,,2026-07-13,16056.1999979133,20.3694351969748,Aggregates,,,,Aggregates,Aggregates
+Argentina,AR,ARG,2021,,2026-07-13,26300.274261175,2.65308888983975,Latin America & Caribbean,Buenos Aires,-58.4173,-34.6118,Upper middle income,IBRD
+Armenia,AM,ARM,2021,,2026-07-13,15921.705281964,7.05429982361028,Europe & Central Asia,Yerevan,44.509,40.1596,Upper middle income,IBRD
+Aruba,AW,ABW,2021,,2026-07-13,35207.1709088639,0.0020661282461218,Latin America & Caribbean,Oranjestad,-70.0167,12.5167,High income,Not classified
+Australia,AU,AUS,2021,,2026-07-13,58327.4146842325,13.3578752832739,East Asia & Pacific,Canberra,149.129,-35.282,High income,Not classified
+Austria,AT,AUT,2021,,2026-07-13,62968.8538770186,0.117855774382781,Europe & Central Asia,Vienna,16.3798,48.2201,High income,Not classified
+Azerbaijan,AZ,AZE,2021,,2026-07-13,20111.3756952109,29.9383945565987,Europe & Central Asia,Baku,49.8932,40.3834,Upper middle income,IBRD
+"Bahamas, The",BS,BHS,2021,,2026-07-13,31064.6822166194,0.0147540061086709,Latin America & Caribbean,Nassau,-77.339,25.0661,High income,Not classified
+Bahrain,BH,BHR,2021,,2026-07-13,54954.6757895532,16.6400337175308,Middle East & North Africa,Manama,50.5354,26.1921,High income,Not classified
+Bangladesh,BD,BGD,2021,,2026-07-13,7441.06913961254,0.610069177584654,South Asia,Dhaka,90.4113,23.7055,Lower middle income,IDA
+Barbados,BB,BRB,2021,,2026-07-13,17686.7469386289,0.328405869203115,Latin America & Caribbean,Bridgetown,-59.6105,13.0935,High income,IBRD
+Belarus,BY,BLR,2021,,2026-07-13,27611.1801135157,1.86330240223309,Europe & Central Asia,Minsk,27.5766,53.9678,Upper middle income,IBRD
+Belgium,BE,BEL,2021,,2026-07-13,60669.2137746534,0.0448914290094104,Europe & Central Asia,Brussels,4.36761,50.8371,High income,Not classified
+Belize,BZ,BLZ,2021,,2026-07-13,11716.3267818656,0.523036536890701,Latin America & Caribbean,Belmopan,-88.7713,17.2534,Upper middle income,Blend
+Benin,BJ,BEN,2021,,2026-07-13,3464.2886286745,2.30442028320417,Sub-Saharan Africa,Porto-Novo,2.6323,6.4779,Lower middle income,IDA
+Bermuda,BM,BMU,2021,,2026-07-13,92319.6714861222,0,North America,Hamilton,-64.706,32.3293,High income,Not classified
+Bhutan,BT,BTN,2021,,2026-07-13,13458.812666743,2.73325446048629,South Asia,Thimphu,89.6177,27.5768,Lower middle income,IDA
+Bolivia,BO,BOL,2021,,2026-07-13,11202.4409836707,9.46769419569564,Latin America & Caribbean,La Paz,-66.1936,-13.9908,Lower middle income,IBRD
+Bosnia and Herzegovina,BA,BIH,2021,,2026-07-13,18286.6614977175,0.813398711441269,Europe & Central Asia,Sarajevo,18.4214,43.8607,Upper middle income,IBRD
+Botswana,BW,BWA,2021,,2026-07-13,17960.6254447437,1.03853443914101,Sub-Saharan Africa,Gaborone,25.9201,-24.6544,Upper middle income,IBRD
+Brazil,BR,BRA,2021,,2026-07-13,18075.7060049068,7.94111199933246,Latin America & Caribbean,Brasilia,-47.9292,-15.7801,Upper middle income,IBRD
+British Virgin Islands,VG,VGB,2021,,2026-07-13,NA,NA,Latin America & Caribbean,Road Town,-64.623056,18.431389,High income,Not classified
+Brunei Darussalam,BN,BRN,2021,,2026-07-13,78248.797127611,24.2800139399884,East Asia & Pacific,Bandar Seri Begawan,114.946,4.94199,High income,Not classified
+Bulgaria,BG,BGR,2021,,2026-07-13,30958.9830238332,0.917744335906696,Europe & Central Asia,Sofia,23.3238,42.7105,High income,IBRD
+Burkina Faso,BF,BFA,2021,,2026-07-13,2486.43093147762,20.1354014379911,Sub-Saharan Africa,Ouagadougou,-1.53395,12.3605,Low income,IDA
+Burundi,BI,BDI,2021,,2026-07-13,1032.38274081999,13.9570339894077,Sub-Saharan Africa,Bujumbura,29.3639,-3.3784,Low income,IDA
+Cabo Verde,CV,CPV,2021,,2026-07-13,7685.41921393669,17.6577234520724,Sub-Saharan Africa,Praia,-23.5087,14.9218,Lower middle income,Blend
+Cambodia,KH,KHM,2021,,2026-07-13,6225.53265474741,0.835283715830679,East Asia & Pacific,Phnom Penh,104.874,11.5556,Lower middle income,IDA
+Cameroon,CM,CMR,2021,,2026-07-13,4793.55628200196,5.52598268395679,Sub-Saharan Africa,Yaounde,11.5174,3.8721,Lower middle income,Blend
+Canada,CA,CAN,2021,,2026-07-13,56995.0952020711,4.94905581435186,North America,Ottawa,-75.6919,45.4215,High income,Not classified
+Caribbean small states,S3,CSS,2021,,2026-07-13,23495.159073502098,7.88791358939435,Aggregates,,,,Aggregates,Aggregates
+Cayman Islands,KY,CYM,2021,,2026-07-13,74160.4914000191,0,Latin America & Caribbean,George Town,-81.3857,19.3022,High income,Not classified
+Central African Republic,CF,CAF,2021,,2026-07-13,1128.55237996459,10.2601957578803,Sub-Saharan Africa,Bangui,21.6407,5.63056,Low income,IDA
+Central Europe and the Baltics,B8,CEB,2021,,2026-07-13,40122.3609600588,0.786955582401545,Aggregates,,,,Aggregates,Aggregates
+Chad,TD,TCD,2021,,2026-07-13,2435.07274651099,21.3429312625159,Sub-Saharan Africa,N'Djamena,15.0445,12.1048,Low income,IDA
+Channel Islands,JG,CHI,2021,,2026-07-13,NA,NA,Europe & Central Asia,,,,High income,Not classified
+Chile,CL,CHL,2021,,2026-07-13,29106.6356522053,16.9044168802743,Latin America & Caribbean,Santiago,-70.6475,-33.475,High income,IBRD
+China,CN,CHN,2021,,2026-07-13,20843.2978347377,1.70756488252672,East Asia & Pacific,Beijing,116.286,40.0495,Upper middle income,IBRD
+Colombia,CO,COL,2021,,2026-07-13,17383.0901728295,5.32396445388134,Latin America & Caribbean,Bogota,-74.082,4.60987,Upper middle income,IBRD
+Comoros,KM,COM,2021,,2026-07-13,3449.0435745318,1.62843413378353,Sub-Saharan Africa,Moroni,43.2418,-11.6986,Lower middle income,IDA
+"Congo, Dem. Rep.",CD,COD,2021,,2026-07-13,1402.38560295221,38.8272665239082,Sub-Saharan Africa,Kinshasa,15.3222,-4.325,Low income,IDA
+"Congo, Rep.",CG,COG,2021,,2026-07-13,6263.21161292636,37.7125480946685,Sub-Saharan Africa,Brazzaville,15.2662,-4.2767,Lower middle income,Blend
+Costa Rica,CR,CRI,2021,,2026-07-13,24083.5988182437,0.763407374189705,Latin America & Caribbean,San Jose,-84.0089,9.63701,Upper middle income,IBRD
+Cote d'Ivoire,CI,CIV,2021,,2026-07-13,6045.20480490881,4.73502206212113,Sub-Saharan Africa,Yamoussoukro,-4.0305,5.332,Lower middle income,IDA
+Croatia,HR,HRV,2021,,2026-07-13,36930.076102199,0.681198197003712,Europe & Central Asia,Zagreb,15.9614,45.8069,High income,IBRD
+Cuba,CU,CUB,2021,,2026-07-13,NA,NA,Latin America & Caribbean,Havana,-82.3667,23.1333,Upper middle income,Not classified
+Curacao,CW,CUW,2021,,2026-07-13,24905.7684266978,0,Latin America & Caribbean,Willemstad,,,High income,Not classified
+Cyprus,CY,CYP,2021,,2026-07-13,47632.5703125,0.0127645649104764,Europe & Central Asia,Nicosia,33.3736,35.1676,High income,Not classified
+Czechia,CZ,CZE,2021,,2026-07-13,47796.0337408466,0.394999591152656,Europe & Central Asia,Prague,14.4205,50.0878,High income,Not classified
+Denmark,DK,DNK,2021,,2026-07-13,69327.998216527,0.33866438619955,Europe & Central Asia,Copenhagen,12.5681,55.6763,High income,Not classified
+Djibouti,DJ,DJI,2021,,2026-07-13,5960.10807396825,0.277110490356489,Middle East & North Africa,Djibouti,43.1425,11.5806,Lower middle income,IDA
+Dominica,DM,DMA,2021,,2026-07-13,15808.9743503945,0.0330678676450178,Latin America & Caribbean,Roseau,-61.39,15.2976,Upper middle income,Blend
+Dominican Republic,DO,DOM,2021,,2026-07-13,22053.4589869955,2.07711318519727,Latin America & Caribbean,Santo Domingo,-69.8908,18.479,Upper middle income,IBRD
+Early-demographic dividend,V2,EAR,2021,,2026-07-13,10723.3712238292,6.76810749384769,Aggregates,,,,Aggregates,Aggregates
+East Asia & Pacific,Z4,EAS,2021,,2026-07-13,21598.5847592384,2.14386252768639,Aggregates,,,,Aggregates,Aggregates
+East Asia & Pacific (excluding high income),4E,EAP,2021,,2026-07-13,17966.100209993,2.09969813644638,Aggregates,,,,Aggregates,Aggregates
+East Asia & Pacific (IDA & IBRD countries),T4,TEA,2021,,2026-07-13,18167.4009161466,2.09967893068391,Aggregates,,,,Aggregates,Aggregates
+Ecuador,EC,ECU,2021,,2026-07-13,13507.4445638375,6.69943720189179,Latin America & Caribbean,Quito,-78.5243,-0.229498,Upper middle income,IBRD
+"Egypt, Arab Rep.",EG,EGY,2021,,2026-07-13,15579.0160861551,5.1391200748227,Middle East & North Africa,Cairo,31.2461,30.0982,Lower middle income,IBRD
+El Salvador,SV,SLV,2021,,2026-07-13,10809.713399518,0.535264947589614,Latin America & Caribbean,San Salvador,-89.2073,13.7034,Upper middle income,IBRD
+Equatorial Guinea,GQ,GNQ,2021,,2026-07-13,16821.4486470413,23.500064053404,Sub-Saharan Africa,Malabo,8.7741,3.7523,Upper middle income,IBRD
+Eritrea,ER,ERI,2021,,2026-07-13,NA,NA,Sub-Saharan Africa,Asmara,38.9183,15.3315,Low income,IDA
+Estonia,EE,EST,2021,,2026-07-13,44247.4198971873,1.72122598420606,Europe & Central Asia,Tallinn,24.7586,59.4392,High income,Not classified
+Eswatini,SZ,SWZ,2021,,2026-07-13,9990.43491951205,2.99915237990705,Sub-Saharan Africa,Mbabane,31.4659,-26.5225,Lower middle income,Blend
+Ethiopia,ET,ETH,2021,,2026-07-13,2588.41310213778,5.86707347361267,Sub-Saharan Africa,Addis Ababa,38.7468,9.02274,Low income,IDA
+Euro area,XC,EMU,2021,,2026-07-13,53780.959568799,0.123810772357737,Aggregates,,,,Aggregates,Aggregates
+Europe & Central Asia,Z7,ECS,2021,,2026-07-13,42434.0454804633,2.20775071937352,Aggregates,,,,Aggregates,Aggregates
+Europe & Central Asia (excluding high income),7E,ECA,2021,,2026-07-13,22179.1768626,6.93870414472702,Aggregates,,,,Aggregates,Aggregates
+Europe & Central Asia (IDA & IBRD countries),T7,TEC,2021,,2026-07-13,29918.4650718143,10.0911044271425,Aggregates,,,,Aggregates,Aggregates
+European Union,EU,EUU,2021,,2026-07-13,51968.4388292725,0.227718366090662,Aggregates,,,,Aggregates,Aggregates
+Faroe Islands,FO,FRO,2021,,2026-07-13,68433.2144298182,0,Europe & Central Asia,Torshavn,-6.91181,61.8926,High income,Not classified
+Fiji,FJ,FJI,2021,,2026-07-13,10322.4279638854,2.25290361305504,East Asia & Pacific,Suva,178.399,-18.1149,Upper middle income,Blend
+Finland,FI,FIN,2021,,2026-07-13,56790.3766177692,0.448312840515242,Europe & Central Asia,Helsinki,24.9525,60.1608,High income,Not classified
+France,FR,FRA,2021,,2026-07-13,52517.3354905855,0.0325366370984223,Europe & Central Asia,Paris,2.35097,48.8566,High income,Not classified
+French Polynesia,PF,PYF,2021,,2026-07-13,NA,0.00357012625688161,East Asia & Pacific,Papeete,-149.57,-17.535,High income,Not classified
+Gabon,GA,GAB,2021,,2026-07-13,18523.5798032135,18.4933440925176,Sub-Saharan Africa,Libreville,9.45162,0.38832,Upper middle income,IBRD
+"Gambia, The",GM,GMB,2021,,2026-07-13,2777.79620978324,2.85673041093642,Sub-Saharan Africa,Banjul,-16.5885,13.4495,Low income,IDA
+Georgia,GE,GEO,2021,,2026-07-13,18915.6534005263,1.38946631019879,Europe & Central Asia,Tbilisi,44.793,41.71,Upper middle income,IBRD
+Germany,DE,DEU,2021,,2026-07-13,62630.7748127737,0.0770848993139744,Europe & Central Asia,Berlin,13.4115,52.5235,High income,Not classified
+Ghana,GH,GHA,2021,,2026-07-13,6607.50297378321,13.3474845007777,Sub-Saharan Africa,Accra,-0.20795,5.57045,Lower middle income,IDA
+Gibraltar,GI,GIB,2021,,2026-07-13,NA,NA,Europe & Central Asia,,,,High income,Not classified
+Greece,GR,GRC,2021,,2026-07-13,33528.2271202515,0.0875219452812631,Europe & Central Asia,Athens,23.7166,37.9792,High income,Not classified
+Greenland,GL,GRL,2021,,2026-07-13,69302.0088788237,NA,Europe & Central Asia,Nuuk,-51.7214,64.1836,High income,Not classified
+Grenada,GD,GRD,2021,,2026-07-13,15290.250903138,0,Latin America & Caribbean,Saint George's,-61.7449,12.0653,Upper middle income,Blend
+Guam,GU,GUM,2021,,2026-07-13,NA,0,East Asia & Pacific,Agana,144.794,13.4443,High income,Not classified
+Guatemala,GT,GTM,2021,,2026-07-13,11825.141273764,1.92928512463796,Latin America & Caribbean,Guatemala City,-90.5328,14.6248,Upper middle income,IBRD
+Guinea,GN,GIN,2021,,2026-07-13,3738.8051255133,4.51955879028644,Sub-Saharan Africa,Conakry,-13.7,9.51667,Lower middle income,IDA
+Guinea-Bissau,GW,GNB,2021,,2026-07-13,2522.12869240841,10.4285037712862,Sub-Saharan Africa,Bissau,-15.1804,11.8037,Low income,IDA
+Guyana,GY,GUY,2021,,2026-07-13,22865.9270968882,33.6832711741997,Latin America & Caribbean,Georgetown,-58.1548,6.80461,High income,IDA
+Haiti,HT,HTI,2021,,2026-07-13,3116.56505397604,0.327641965983974,Latin America & Caribbean,Port-au-Prince,-72.3288,18.5392,Lower middle income,IDA
+Heavily indebted poor countries (HIPC),XE,HPC,2021,,2026-07-13,3038.71814072197,11.3095092772319,Aggregates,,,,Aggregates,Aggregates
+High income,XD,,2021,,2026-07-13,55735.7734268154,2.47643858083253,NA,NA,NA,NA,NA,NA
+Honduras,HN,HND,2021,,2026-07-13,6202.98078812037,1.22455313744521,Latin America & Caribbean,Tegucigalpa,-87.4667,15.1333,Lower middle income,IDA
+"Hong Kong SAR, China",HK,HKG,2021,,2026-07-13,65884.9376260603,9.92608591579756e-4,East Asia & Pacific,,114.109,22.3964,High income,Not classified
+Hungary,HU,HUN,2021,,2026-07-13,38887.1909527154,0.402362635857113,Europe & Central Asia,Budapest,19.0408,47.4984,High income,Not classified
+IBRD only,XF,IBD,2021,,2026-07-13,16390.9943192501,4.62034860628825,Aggregates,,,,Aggregates,Aggregates
+Iceland,IS,ISL,2021,,2026-07-13,62720.7916832797,1.06967737793307e-4,Europe & Central Asia,Reykjavik,-21.8952,64.1353,High income,Not classified
+IDA & IBRD total,ZT,IBT,2021,,2026-07-13,13235.8358387854,4.79827029400089,Aggregates,,,,Aggregates,Aggregates
+IDA blend,XH,IDB,2021,,2026-07-13,6382.99566586346,7.17679514028044,Aggregates,,,,Aggregates,Aggregates
+IDA only,XI,IDX,2021,,2026-07-13,3916.20866525795,6.92655107637537,Aggregates,,,,Aggregates,Aggregates
+IDA total,XG,IDA,2021,,2026-07-13,4773.92168551026,7.05014196795415,Aggregates,,,,Aggregates,Aggregates
+India,IN,IND,2021,,2026-07-13,7818.65701757504,3.15934537555664,South Asia,New Delhi,77.225,28.6353,Lower middle income,IBRD
+Indonesia,ID,IDN,2021,,2026-07-13,12757.0746440204,5.15704008451705,East Asia & Pacific,Jakarta,106.83,-6.19752,Upper middle income,IBRD
+"Iran, Islamic Rep.",IR,IRN,2021,,2026-07-13,15884.4276775963,30.4480600937139,Middle East & North Africa,Tehran,51.4447,35.6878,Upper middle income,IBRD
+Iraq,IQ,IRQ,2021,,2026-07-13,12731.7535755128,43.4458576871878,Middle East & North Africa,Baghdad,44.394,33.3302,Upper middle income,IBRD
+Ireland,IE,IRL,2021,,2026-07-13,116702.85817485,0.10098823103923,Europe & Central Asia,Dublin,-6.26749,53.3441,High income,Not classified
+Isle of Man,IM,IMN,2021,,2026-07-13,NA,NA,Europe & Central Asia,Douglas,-4.47928,54.1509,High income,Not classified
+Israel,IL,ISR,2021,,2026-07-13,46151.100820403,0.441424749575518,Middle East & North Africa,,35.2035,31.7717,High income,Not classified
+Italy,IT,ITA,2021,,2026-07-13,49825.3934111848,0.112009125283042,Europe & Central Asia,Rome,12.4823,41.8955,High income,Not classified
+Jamaica,JM,JAM,2021,,2026-07-13,10430.6909771759,0.457652062306756,Latin America & Caribbean,Kingston,-76.792,17.9927,Upper middle income,IBRD
+Japan,JP,JPN,2021,,2026-07-13,45999.4617966896,0.0473044627668744,East Asia & Pacific,Tokyo,139.77,35.67,High income,Not classified
+Jordan,JO,JOR,2021,,2026-07-13,10056.5611261239,0.0776640966166585,Middle East & North Africa,Amman,35.9263,31.9497,Lower middle income,IBRD
+Kazakhstan,KZ,KAZ,2021,,2026-07-13,32945.8515725823,26.8423173327291,Europe & Central Asia,Astana,71.4382,51.1879,Upper middle income,IBRD
+Kenya,KE,KEN,2021,,2026-07-13,5338.85243382781,1.22792857770901,Sub-Saharan Africa,Nairobi,36.8126,-1.27975,Lower middle income,Blend
+Kiribati,KI,KIR,2021,,2026-07-13,3024.21029665634,0.043500143330191,East Asia & Pacific,Tarawa,172.979,1.32905,Lower middle income,IDA
+"Korea, Dem. People's Rep.",KP,PRK,2021,,2026-07-13,NA,NA,East Asia & Pacific,Pyongyang,125.754,39.0319,Low income,Not classified
+"Korea, Rep.",KR,KOR,2021,,2026-07-13,51718.2518656631,0.049812574781783,East Asia & Pacific,Seoul,126.957,37.5323,High income,Not classified
+Kosovo,XK,XKX,2021,,2026-07-13,12362.4210181213,0.928898942515976,Europe & Central Asia,Pristina,20.926,42.565,Upper middle income,IDA
+Kuwait,KW,KWT,2021,,2026-07-13,50651.9575337091,NA,Middle East & North Africa,Kuwait City,47.9824,29.3721,High income,Not classified
+Kyrgyz Republic,KG,KGZ,2021,,2026-07-13,5736.47883415154,11.5065410174076,Europe & Central Asia,Bishkek,74.6057,42.8851,Lower middle income,IDA
+Lao PDR,LA,LAO,2021,,2026-07-13,8080.43553249923,5.38276112647354,East Asia & Pacific,Vientiane,102.177,18.5826,Lower middle income,IDA
+Late-demographic dividend,V3,LTE,2021,,2026-07-13,22189.7622837471,4.2404274305029,Aggregates,,,,Aggregates,Aggregates
+Latin America & Caribbean,ZJ,LCN,2021,,2026-07-13,18696.3210341683,6.1385827293041,NA,NA,NA,NA,NA,NA
+Latin America & Caribbean (excluding high income),XJ,LAC,2021,,2026-07-13,17991.1283749974,5.68778569715328,Aggregates,,,,Aggregates,Aggregates
+Latin America & the Caribbean (IDA & IBRD countries),T2,TLA,2021,,2026-07-13,18609.1190317645,6.29672477224178,Aggregates,,,,Aggregates,Aggregates
+Latvia,LV,LVA,2021,,2026-07-13,36912.0130602161,1.16511975350878,Europe & Central Asia,Riga,24.1048,56.9465,High income,Not classified
+Least developed countries: UN classification,XL,LDC,2021,,2026-07-13,3723.8118415625,8.53888324506851,Aggregates,,,,Aggregates,Aggregates
+Lebanon,LB,LBN,2021,,2026-07-13,11599.7755083765,0.00276403839242888,Middle East & North Africa,Beirut,35.5134,33.8872,Lower middle income,IBRD
+Lesotho,LS,LSO,2021,,2026-07-13,2544.78249551214,4.31788190525398,Sub-Saharan Africa,Maseru,27.7167,-29.5208,Lower middle income,IDA
+Liberia,LR,LBR,2021,,2026-07-13,1539.20892304674,21.9156000871056,Sub-Saharan Africa,Monrovia,-10.7957,6.30039,Low income,IDA
+Libya,LY,LBY,2021,,2026-07-13,12641.5097714075,61.0347089411103,Middle East & North Africa,Tripoli,13.1072,32.8578,Upper middle income,IBRD
+Liechtenstein,LI,LIE,2021,,2026-07-13,NA,NA,Europe & Central Asia,Vaduz,9.52148,47.1411,High income,Not classified
+Lithuania,LT,LTU,2021,,2026-07-13,45897.3715026327,0.28612663033099,Europe & Central Asia,Vilnius,25.2799,54.6896,High income,Not classified
+Low & middle income,XO,LMY,2021,,2026-07-13,12281.3196390022,4.10132757644947,Aggregates,,,,Aggregates,Aggregates
+Low income,XM,,2021,,2026-07-13,2217.86921809681,13.7586200605032,NA,NA,NA,NA,NA,NA
+Lower middle income,XN,,2021,,2026-07-13,7838.34718454926,4.65430635595978,NA,NA,NA,NA,NA,NA
+Luxembourg,LU,LUX,2021,,2026-07-13,136772.443753292,0.00475136757511518,Europe & Central Asia,Luxembourg,6.1296,49.61,High income,Not classified
+"Macao SAR, China",MO,MAC,2021,,2026-07-13,73374.4486829589,7.24556273813068e-4,East Asia & Pacific,,113.55,22.1667,High income,Not classified
+Madagascar,MG,MDG,2021,,2026-07-13,1577.43246056529,5.5311886434036,Sub-Saharan Africa,Antananarivo,45.7167,-20.4667,Low income,IDA
+Malawi,MW,MWI,2021,,2026-07-13,1687.59358179651,4.22250421289741,Sub-Saharan Africa,Lilongwe,33.7703,-13.9899,Low income,IDA
+Malaysia,MY,MYS,2021,,2026-07-13,29822.8491831618,6.92196634868479,East Asia & Pacific,Kuala Lumpur,101.684,3.12433,Upper middle income,IBRD
+Maldives,MV,MDV,2021,,2026-07-13,19052.6224904311,0.00370182242347212,South Asia,Male,73.5109,4.1742,Upper middle income,IDA
+Mali,ML,MLI,2021,,2026-07-13,2796.22793795431,18.4178821970492,Sub-Saharan Africa,Bamako,-7.50034,13.5667,Low income,IDA
+Malta,MT,MLT,2021,,2026-07-13,56823.9958525022,0,Middle East & North Africa,Valletta,14.5189,35.9042,High income,Not classified
+Marshall Islands,MH,MHL,2021,,2026-07-13,6768.82579129624,0,East Asia & Pacific,Majuro,171.135,7.11046,Upper middle income,IDA
+Mauritania,MR,MRT,2021,,2026-07-13,5836.56580821897,11.4487520863931,Sub-Saharan Africa,Nouakchott,-15.9824,18.2367,Lower middle income,IDA
+Mauritius,MU,MUS,2021,,2026-07-13,23010.2013826906,0.00271526913227865,Sub-Saharan Africa,Port Louis,57.4977,-20.1605,Upper middle income,IBRD
+Mexico,MX,MEX,2021,,2026-07-13,20782.5877440905,3.64307338835023,Latin America & Caribbean,Mexico City,-99.1276,19.427,Upper middle income,IBRD
+"Micronesia, Fed. Sts.",FM,FSM,2021,,2026-07-13,3955.73141317971,0.0178477556025635,East Asia & Pacific,Palikir,158.185,6.91771,Lower middle income,IDA
+"Middle East, North Africa, Afghanistan & Pakistan",ZQ,MEA,2021,,2026-07-13,13587.0461822659,17.3492014076328,NA,NA,NA,NA,NA,NA
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",XQ,MNA,2021,,2026-07-13,9431.95407996758,16.1160371395331,NA,NA,NA,NA,NA,NA
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",T3,TMN,2021,,2026-07-13,9459.39324551382,16.2372522312841,NA,NA,NA,NA,NA,NA
+Middle income,XP,MIC,2021,,2026-07-13,13477.1480288886,3.98553729025669,Aggregates,,,,Aggregates,Aggregates
+Moldova,MD,MDA,2021,,2026-07-13,15682.0703284653,0.235942049452034,Europe & Central Asia,Chisinau,28.8497,47.0167,Upper middle income,IBRD
+Monaco,MC,MCO,2021,,2026-07-13,NA,0,Europe & Central Asia,Monaco,7.41891,43.7325,High income,Not classified
+Mongolia,MN,MNG,2021,,2026-07-13,14792.2509086422,33.1372162654312,East Asia & Pacific,Ulaanbaatar,106.937,47.9129,Upper middle income,IBRD
+Montenegro,ME,MNE,2021,,2026-07-13,23689.9791090651,0.637197671980386,Europe & Central Asia,Podgorica,19.2595,42.4602,Upper middle income,IBRD
+Morocco,MA,MAR,2021,,2026-07-13,8623.265625,0.391702933228196,Middle East & North Africa,Rabat,-6.8704,33.9905,Lower middle income,IBRD
+Mozambique,MZ,MOZ,2021,,2026-07-13,1457.23540930922,14.9074768559672,Sub-Saharan Africa,Maputo,32.5713,-25.9664,Low income,IDA
+Myanmar,MM,MMR,2021,,2026-07-13,5178.44718217164,8.6785038087485,East Asia & Pacific,Naypyidaw,95.9562,21.914,Lower middle income,IDA
+Namibia,NA,NAM,2021,,2026-07-13,9709.09930646771,4.03058059383138,Sub-Saharan Africa,Windhoek,17.0931,-22.5648,Upper middle income,IBRD
+Naoero,NR,NRU,2021,,2026-07-13,12113.787764494,0,NA,NA,NA,NA,NA,NA
+Nepal,NP,NPL,2021,,2026-07-13,4546.22970006289,0.498936909947826,South Asia,Kathmandu,85.3157,27.6939,Lower middle income,IDA
+Netherlands,NL,NLD,2021,,2026-07-13,68573.5648786447,0.340536679351668,Europe & Central Asia,Amsterdam,4.89095,52.3738,High income,Not classified
+New Caledonia,NC,NCL,2021,,2026-07-13,NA,16.7918673249355,East Asia & Pacific,Noum'ea,166.464,-22.2677,High income,Not classified
+New Zealand,NZ,NZL,2021,,2026-07-13,48202.0913368233,1.49411356490814,East Asia & Pacific,Wellington,174.776,-41.2865,High income,Not classified
+Nicaragua,NI,NIC,2021,,2026-07-13,7119.16874782601,3.84080893833151,Latin America & Caribbean,Managua,-86.2734,12.1475,Lower middle income,IDA
+Niger,NE,NER,2021,,2026-07-13,1587.84784907329,6.40907047167716,Sub-Saharan Africa,Niamey,2.1073,13.514,Low income,IDA
+Nigeria,NG,NGA,2021,,2026-07-13,7588.47885587002,8.55295423830806,Sub-Saharan Africa,Abuja,7.48906,9.05804,Lower middle income,Blend
+North America,XU,NAC,2021,,2026-07-13,69953.4846892959,1.56769066645961,Aggregates,,,,Aggregates,Aggregates
+North Macedonia,MK,MKD,2021,,2026-07-13,22144.1924252732,0.136921063560563,Europe & Central Asia,Skopje,21.4361,42.0024,Upper middle income,IBRD
+Northern Mariana Islands,MP,MNP,2021,,2026-07-13,NA,NA,East Asia & Pacific,Saipan,145.765,15.1935,High income,Not classified
+Norway,NO,NOR,2021,,2026-07-13,92205.7698636049,10.0482763904291,Europe & Central Asia,Oslo,10.7387,59.9138,High income,Not classified
+Not classified,XY,,2021,,2026-07-13,NA,NA,NA,NA,NA,NA,NA,NA
+OECD members,OE,OED,2021,,2026-07-13,51208.8336430486,1.43119967972982,Aggregates,,,,Aggregates,Aggregates
+Oman,OM,OMN,2021,,2026-07-13,38719.4587682049,29.2115792686173,Middle East & North Africa,Muscat,58.5874,23.6105,High income,Not classified
+Other small states,S4,OSS,2021,,2026-07-13,23632.4052569572,3.50529206713095,Aggregates,,,,Aggregates,Aggregates
+Pacific island small states,S2,PSS,2021,,2026-07-13,6133.27337662878,4.0665361751726,Aggregates,,,,Aggregates,Aggregates
+Pakistan,PK,PAK,2021,,2026-07-13,5367.27364714762,1.43561633294011,South Asia,Islamabad,72.8,30.5167,Lower middle income,Blend
+Palau,PW,PLW,2021,,2026-07-13,16312.190220013,0,East Asia & Pacific,Koror,134.479,7.34194,High income,IBRD
+Panama,PA,PAN,2021,,2026-07-13,30932.7627780514,3.6647948599442,Latin America & Caribbean,Panama City,-79.5188,8.99427,High income,IBRD
+Papua New Guinea,PG,PNG,2021,,2026-07-13,3977.44297360749,27.3866812481734,East Asia & Pacific,Port Moresby,147.194,-9.47357,Lower middle income,Blend
+Paraguay,PY,PRY,2021,,2026-07-13,15400.9446332428,1.34701587848651,Latin America & Caribbean,Asuncion,-57.6362,-25.3005,Upper middle income,IBRD
+Peru,PE,PER,2021,,2026-07-13,15285.7706852395,12.7247082349187,Latin America & Caribbean,Lima,-77.0465,-12.0931,Upper middle income,IBRD
+Philippines,PH,PHL,2021,,2026-07-13,8857.78995115514,1.97263339590791,East Asia & Pacific,Manila,121.035,14.5515,Lower middle income,IBRD
+Poland,PL,POL,2021,,2026-07-13,41059.5847829682,1.03024380772929,Europe & Central Asia,Warsaw,21.02,52.26,High income,IBRD
+Portugal,PT,PRT,2021,,2026-07-13,38657.6677223429,0.291415692065373,Europe & Central Asia,Lisbon,-9.13552,38.7072,High income,Not classified
+Post-demographic dividend,V4,PST,2021,,2026-07-13,56629.4428654399,1.30772431307563,Aggregates,,,,Aggregates,Aggregates
+Pre-demographic dividend,V1,PRE,2021,,2026-07-13,4513.80668611347,15.4305434503705,Aggregates,,,,Aggregates,Aggregates
+Puerto Rico (US),PR,PRI,2021,,2026-07-13,40559.226188957,0,NA,NA,NA,NA,NA,NA
+Qatar,QA,QAT,2021,,2026-07-13,116832.570294098,27.2897873992471,Middle East & North Africa,Doha,51.5082,25.2948,High income,Not classified
+Romania,RO,ROU,2021,,2026-07-13,37534.0002643549,1.144376067244,Europe & Central Asia,Bucharest,26.0979,44.4479,High income,IBRD
+Russian Federation,RU,RUS,2021,,2026-07-13,38638.4296875,18.5109394363314,Europe & Central Asia,Moscow,37.6176,55.7558,High income,IBRD
+Rwanda,RW,RWA,2021,,2026-07-13,2776.39276387923,4.01723634071877,Sub-Saharan Africa,Kigali,30.0587,-1.95325,Low income,IDA
+Samoa,WS,WSM,2021,,2026-07-13,6350.92787033711,0.28027544920548503,East Asia & Pacific,Apia,-171.752,-13.8314,Lower middle income,IDA
+San Marino,SM,SMR,2021,,2026-07-13,64745.1322795901,NA,Europe & Central Asia,San Marino,12.4486,43.9322,High income,Not classified
+Sao Tome and Principe,ST,STP,2021,,2026-07-13,5732.69456061536,1.88439596006627,Sub-Saharan Africa,Sao Tome,6.6071,0.20618,Lower middle income,IDA
+Saudi Arabia,SA,SAU,2021,,2026-07-13,62690.4966645929,25.5652418188141,Middle East & North Africa,Riyadh,46.6977,24.6748,High income,Not classified
+Senegal,SN,SEN,2021,,2026-07-13,4173.67741399617,4.40159712005452,Sub-Saharan Africa,Dakar,-17.4734,14.7247,Lower middle income,IDA
+Serbia,RS,SRB,2021,,2026-07-13,23406.3065657117,1.74631766481948,Europe & Central Asia,Belgrade,20.4656,44.8024,Upper middle income,IBRD
+Seychelles,SC,SYC,2021,,2026-07-13,29979.8272686091,0.120645132507182,Sub-Saharan Africa,Victoria,55.4466,-4.6309,High income,IBRD
+Sierra Leone,SL,SLE,2021,,2026-07-13,2849.38865839009,9.03701414128967,Sub-Saharan Africa,Freetown,-13.2134,8.4821,Low income,IDA
+Singapore,SG,SGP,2021,,2026-07-13,133990.186782104,1.80989109199595e-4,East Asia & Pacific,Singapore,103.85,1.28941,High income,Not classified
+Sint Maarten (Dutch part),SX,SXM,2021,,2026-07-13,40507.0672411717,NA,Latin America & Caribbean,Philipsburg,,,High income,Not classified
+Slovak Republic,SK,SVK,2021,,2026-07-13,38330.302743447,0.226150293544136,Europe & Central Asia,Bratislava,17.1073,48.1484,High income,Not classified
+Slovenia,SI,SVN,2021,,2026-07-13,45922.6632600134,0.189323915465621,Europe & Central Asia,Ljubljana,14.5044,46.0546,High income,Not classified
+Small states,S1,SST,2021,,2026-07-13,21262.5948218682,4.67255582842515,Aggregates,,,,Aggregates,Aggregates
+Solomon Islands,SB,SLB,2021,,2026-07-13,2450.18399709553,18.395048524098,East Asia & Pacific,Honiara,159.949,-9.42676,Lower middle income,IDA
+"Somalia, Fed. Rep.",SO,SOM,2021,,2026-07-13,1392.31782053371,11.2356934915275,NA,NA,NA,NA,NA,NA
+South Africa,ZA,ZAF,2021,,2026-07-13,13681.9548144813,7.32857859192335,Sub-Saharan Africa,Pretoria,28.1871,-25.746,Upper middle income,IBRD
+South Asia,8S,SAS,2021,,2026-07-13,7815.21278442871,2.76936071804782,Aggregates,,,,Aggregates,Aggregates
+South Asia (IDA & IBRD),T5,TSA,2021,,2026-07-13,7815.21278442871,2.76936071804782,Aggregates,,,,Aggregates,Aggregates
+South Sudan,SS,SSD,2021,,2026-07-13,NA,NA,Sub-Saharan Africa,Juba,31.6,4.85,Low income,IDA
+Spain,ES,ESP,2021,,2026-07-13,44251.6658222621,0.115181021827658,Europe & Central Asia,Madrid,-3.70327,40.4167,High income,Not classified
+Sri Lanka,LK,LKA,2021,,2026-07-13,14316.1352225567,0.0832444969793704,South Asia,Colombo,79.8528,6.92148,Lower middle income,IDA
+St. Kitts and Nevis,KN,KNA,2021,,2026-07-13,26896.6177065978,0,Latin America & Caribbean,Basseterre,-62.7309,17.3,High income,IBRD
+St. Lucia,LC,LCA,2021,,2026-07-13,19141.3272253168,0.0134294898917373,Latin America & Caribbean,Castries,-60.9832,14,Upper middle income,Blend
+St. Martin (French part),MF,MAF,2021,,2026-07-13,NA,NA,Latin America & Caribbean,Marigot,,,High income,Not classified
+St. Vincent and the Grenadines,VC,VCT,2021,,2026-07-13,16200.8994597845,0.0193291690653381,Latin America & Caribbean,Kingstown,-61.2653,13.2035,Upper middle income,Blend
+Sub-Saharan Africa,ZG,SSF,2021,,2026-07-13,4702.40563604418,10.041932653574,NA,NA,NA,NA,NA,NA
+Sub-Saharan Africa (excluding high income),ZF,SSA,2021,,2026-07-13,4700.31298645118,10.048859393724,Aggregates,,,,Aggregates,Aggregates
+Sub-Saharan Africa (IDA & IBRD countries),T6,TSS,2021,,2026-07-13,4702.40563604418,10.041932653574,Aggregates,,,,Aggregates,Aggregates
+Sudan,SD,SDN,2021,,2026-07-13,3248.9755859375,12.7502116848016,Sub-Saharan Africa,Khartoum,32.5363,15.5932,Low income,IDA
+Suriname,SR,SUR,2021,,2026-07-13,18458.234999681,9.59272209392741,Latin America & Caribbean,Paramaribo,-55.1679,5.8232,Upper middle income,Blend
+Sweden,SE,SWE,2021,,2026-07-13,62190.8526983825,1.20827979934218,Europe & Central Asia,Stockholm,18.0645,59.3327,High income,Not classified
+Switzerland,CH,CHE,2021,,2026-07-13,83524.9832880195,0.00910740311945595,Europe & Central Asia,Bern,7.44821,46.948,High income,Not classified
+Syrian Arab Republic,SY,SYR,2021,,2026-07-13,4765.52911357702,NA,Middle East & North Africa,Damascus,36.3119,33.5146,Low income,IDA
+Tajikistan,TJ,TJK,2021,,2026-07-13,3985.91247611219,9.04634759702914,Europe & Central Asia,Dushanbe,68.7864,38.5878,Lower middle income,IDA
+Tanzania,TZ,TZA,2021,,2026-07-13,3493.0830078125,6.69370906979479,Sub-Saharan Africa,Dodoma,35.7382,-6.17486,Lower middle income,IDA
+Thailand,TH,THA,2021,,2026-07-13,20236.9760408784,1.8170265297611,East Asia & Pacific,Bangkok,100.521,13.7308,Upper middle income,IBRD
+Timor-Leste,TL,TLS,2021,,2026-07-13,6825.0458085995,34.7297460391742,East Asia & Pacific,Dili,125.567,-8.56667,Lower middle income,Blend
+Togo,TG,TGO,2021,,2026-07-13,2952.09730066985,7.86417419787513,Sub-Saharan Africa,Lome,1.2255,6.1228,Low income,IDA
+Tonga,TO,TON,2021,,2026-07-13,6930.06482518663,0.0407524657583253,East Asia & Pacific,Nuku'alofa,-175.216,-21.136,Upper middle income,IDA
+Trinidad and Tobago,TT,TTO,2021,,2026-07-13,30482.1201798631,7.85936855870429,Latin America & Caribbean,Port-of-Spain,-61.4789,10.6596,High income,IBRD
+Tunisia,TN,TUN,2021,,2026-07-13,12444.326402688701,2.24923087429424,Middle East & North Africa,Tunis,10.21,36.7899,Lower middle income,IBRD
+Turkiye,TR,TUR,2021,,2026-07-13,32105.5474400506,0.827048726504594,Europe & Central Asia,Ankara,32.3606,39.7153,Upper middle income,IBRD
+Turkmenistan,TM,TKM,2021,,2026-07-13,16259.8700051884,NA,Europe & Central Asia,Ashgabat,58.3794,37.9509,Upper middle income,IBRD
+Turks and Caicos Islands,TC,TCA,2021,,2026-07-13,25056.4880515569,0.00326750077470616,Latin America & Caribbean,Grand Turk,-71.141389,21.4602778,High income,Not classified
+Tuvalu,TV,TUV,2021,,2026-07-13,5551.80841999248,0,East Asia & Pacific,Funafuti,179.089567,-8.6314877,Upper middle income,IDA
+Uganda,UG,UGA,2021,,2026-07-13,2684.92035939744,7.47552032336567,Sub-Saharan Africa,Kampala,32.5729,0.314269,Low income,IDA
+Ukraine,UA,UKR,2021,,2026-07-13,17846.408203125,7.5129023639251,Europe & Central Asia,Kiev,30.5038,50.4536,Upper middle income,IBRD
+United Arab Emirates,AE,ARE,2021,,2026-07-13,68580.1312912676,17.634095847399,Middle East & North Africa,Abu Dhabi,54.3705,24.4764,High income,Not classified
+United Kingdom,GB,GBR,2021,,2026-07-13,51840.4424245515,0.588544260440276,Europe & Central Asia,London,-0.126236,51.5002,High income,Not classified
+United States,US,USA,2021,,2026-07-13,71441.231980595,1.27994423022721,North America,Washington D.C.,-77.032,38.8895,High income,Not classified
+Upper middle income,XT,,2021,,2026-07-13,18796.441497948,3.83910394444758,NA,NA,NA,NA,NA,NA
+Uruguay,UY,URY,2021,,2026-07-13,29431.8738833361,1.92773520463627,Latin America & Caribbean,Montevideo,-56.0675,-34.8941,High income,IBRD
+Uzbekistan,UZ,UZB,2021,,2026-07-13,9705.60054565692,20.46516083278,Europe & Central Asia,Tashkent,69.269,41.3052,Lower middle income,Blend
+Vanuatu,VU,VUT,2021,,2026-07-13,3546.08021896872,0.568069760913224,East Asia & Pacific,Port-Vila,168.321,-17.7404,Lower middle income,IDA
+"Venezuela, RB",VE,VEN,2021,,2026-07-13,NA,NA,Latin America & Caribbean,Caracas,-69.8371,9.08165,Not classified,IBRD
+Viet Nam,VN,VNM,2021,,2026-07-13,12048.9019935536,2.54701708790768,East Asia & Pacific,Hanoi,105.825,21.0069,Lower middle income,IBRD
+Virgin Islands (U.S.),VI,VIR,2021,,2026-07-13,46893.5496988741,NA,Latin America & Caribbean,Charlotte Amalie,-64.8963,18.3358,High income,Not classified
+West Bank and Gaza,PS,PSE,2021,,2026-07-13,5663.12160743584,0,Middle East & North Africa,,,,Lower middle income,Not classified
+World,1W,WLD,2021,,2026-07-13,19865.9266203614,3.06144858257677,Aggregates,,,,Aggregates,Aggregates
+"Yemen, Rep.",YE,YEM,2021,,2026-07-13,NA,NA,Middle East & North Africa,Sana'a,44.2075,15.352,Low income,IDA
+Zambia,ZM,ZMB,2021,,2026-07-13,3503.03491418372,35.2641479964325,Sub-Saharan Africa,Lusaka,28.2937,-15.3982,Lower middle income,IDA
+Zimbabwe,ZW,ZWE,2021,,2026-07-13,4827.10960165994,6.39845161112644,Sub-Saharan Africa,Harare,31.0672,-17.8312,Lower middle income,Blend
