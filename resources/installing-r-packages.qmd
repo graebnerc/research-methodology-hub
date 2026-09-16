@@ -21,7 +21,8 @@ level:
 content-type: tutorial
 
 citation:
-  type: entry
+  id: graebner2026-installing-r-packages
+  type: entry-encyclopedia
   container-title: "Method and Inquiry"
   title: "Installing R Packages"
   editor:

@@ -22,7 +22,8 @@ level:
 content-type: tutorial
 
 citation:
-  type: entry
+  id: graebner2026-first-steps-in-r
+  type: entry-encyclopedia
   container-title: "Method and Inquiry"
   title: "First Steps in R"
   editor:

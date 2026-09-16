@@ -24,7 +24,8 @@ level:
 content-type: exercise
 
 citation:
-  type: entry
+  id: graebner2026-exercise-gender-wage-gap-dags
+  type: entry-encyclopedia
   container-title: "Method and Inquiry"
   title: "Exercise: Causal Reasoning and the Gender Wage Gap"
   editor:

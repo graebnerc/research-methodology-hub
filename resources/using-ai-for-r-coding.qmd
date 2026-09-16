@@ -25,7 +25,8 @@ level:
 content-type: tutorial
 
 citation:
-  type: entry
+  id: graebner2026-using-ai-for-r-coding
+  type: entry-encyclopedia
   container-title: "Method and Inquiry"
   title: "Using AI Tools for R Coding"
   editor:

@@ -1,6 +1,11 @@
 ---
 title: "Learning Track: A Recap of Undergraduate Statistics"
 description: "A curated sequence of pages covering the statistical fundamentals every empirical researcher needs: from conceptual foundations and data types through descriptive statistics, probability theory, and sampling."
+author: "Claudius Gräbner-Radkowitsch"
+date: 2026-06-15
+date-modified: 2026-06-15
+image: ../assets/images/placeholder.png
+
 listing:
   - id: related-statistics-resources
     contents: "../resources/*.qmd"
@@ -9,6 +14,15 @@ listing:
     type: table
     sort: "date asc"
     fields: [title, description]
+
+citation:
+  id: graebner2026-statistics-recap
+  type: entry-encyclopedia
+  container-title: "Method and Inquiry"
+  title: "Learning Track: A Recap of Undergraduate Statistics"
+  editor:
+    - name: "Claudius Gräbner-Radkowitsch"
+  url: https://euf-methodology-hub.netlify.app/tracks/statistics-recap
 ---
 
 ## Who this track is for

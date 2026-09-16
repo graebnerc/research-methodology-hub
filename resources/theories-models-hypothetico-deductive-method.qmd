@@ -28,7 +28,8 @@ level:
 content-type: concept
 
 citation:
-  type: entry
+  id: graebner2026-theories-models-hypothetico-deductive-method
+  type: entry-encyclopedia
   container-title: "Method and Inquiry"
   title: "Theories, Models and the Hypothetico-Deductive Method"
   author:

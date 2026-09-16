@@ -22,7 +22,8 @@ level:
 content-type: tutorial
 
 citation:
-  type: entry
+  id: graebner2026-r-object-types-iii-factors-dataframes
+  type: entry-encyclopedia
   container-title: "Method and Inquiry"
   title: "Object Types in R III: Factors and Data Frames"
   editor:

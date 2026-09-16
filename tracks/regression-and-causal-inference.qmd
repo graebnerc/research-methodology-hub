@@ -17,7 +17,8 @@ level:
   - MA
 
 citation:
-  type: entry
+  id: graebner2026-regression-and-causal-inference
+  type: entry-encyclopedia
   container-title: "Method and Inquiry"
   title: "Learning Track: Regression and Causal Inference"
   editor:

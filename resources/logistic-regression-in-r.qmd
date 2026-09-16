@@ -24,7 +24,8 @@ level:
 content-type: tutorial
 
 citation:
-  type: entry
+  id: graebner2026-logistic-regression-in-r
+  type: entry-encyclopedia
   container-title: "Method and Inquiry"
   title: "Logistic Regression for Binary Outcomes in R"
   editor:

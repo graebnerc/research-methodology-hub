@@ -23,7 +23,8 @@ level:
 content-type: tutorial
 
 citation:
-  type: entry
+  id: graebner2026-publication-ready-figures-ggplot2
+  type: entry-encyclopedia
   container-title: "Method and Inquiry"
   title: "Publication-Ready Figures with ggplot2"
   editor:

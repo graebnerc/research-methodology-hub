@@ -28,7 +28,8 @@ level:
 content-type: concept
 
 citation:
-  type: entry
+  id: graebner2026-constructing-and-reconstructing-arguments
+  type: entry-encyclopedia
   container-title: "Method and Inquiry"
   title: "Constructing and Reconstructing Arguments"
   author:

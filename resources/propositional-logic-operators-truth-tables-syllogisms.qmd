@@ -28,7 +28,8 @@ level:
 content-type: concept
 
 citation:
-  type: entry
+  id: graebner2026-propositional-logic-operators-truth-tables-syllogisms
+  type: entry-encyclopedia
   container-title: "Method and Inquiry"
   title: "Propositional Logic: Operators, Truth Tables and Syllogisms"
   author:

@@ -23,7 +23,8 @@ level:
 content-type: tutorial
 
 citation:
-  type: entry
+  id: graebner2026-importing-exporting-data
+  type: entry-encyclopedia
   container-title: "Method and Inquiry"
   title: "Importing and Exporting Data in R"
   editor:

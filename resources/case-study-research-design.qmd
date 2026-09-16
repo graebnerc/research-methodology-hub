@@ -29,7 +29,8 @@ level:
 content-type: concept
 
 citation:
-  type: entry
+  id: graebner2026-case-study-research-design
+  type: entry-encyclopedia
   container-title: "Method and Inquiry"
   title: "Case Study Research Design"
   author:

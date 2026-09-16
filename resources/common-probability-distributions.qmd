@@ -24,7 +24,8 @@ level:
 content-type: reading
 
 citation:
-  type: entry
+  id: graebner2026-common-probability-distributions
+  type: entry-encyclopedia
   container-title: "Method and Inquiry"
   title: "Common Probability Distributions: A Reference Overview"
   editor:

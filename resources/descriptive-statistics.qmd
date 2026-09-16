@@ -25,7 +25,8 @@ level:
 content-type: reading
 
 citation:
-  type: entry
+  id: graebner2026-descriptive-statistics
+  type: entry-encyclopedia
   container-title: "Method and Inquiry"
   title: "Descriptive Statistics in R"
   editor:

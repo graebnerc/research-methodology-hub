@@ -28,7 +28,8 @@ listing:
     fields: [title, description]
 
 citation:
-  type: entry
+  id: graebner2026-data-workflow-in-r
+  type: entry-encyclopedia
   container-title: "Method and Inquiry"
   title: "Learning Track: Data Workflow in R"
   editor:

@@ -23,7 +23,8 @@ listing:
     fields: [title, description]
 
 citation:
-  type: entry
+  id: graebner2026-getting-started-with-r
+  type: entry-encyclopedia
   container-title: "Method and Inquiry"
   title: "Learning Track: Getting Started with R"
   editor:

@@ -22,7 +22,8 @@ level:
 content-type: tutorial
 
 citation:
-  type: entry
+  id: graebner2026-r-object-types-i-functions
+  type: entry-encyclopedia
   container-title: "Method and Inquiry"
   title: "Object Types in R I: Functions"
   editor:

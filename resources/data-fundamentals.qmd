@@ -23,7 +23,8 @@ level:
 content-type: concept
 
 citation:
-  type: entry
+  id: graebner2026-data-fundamentals
+  type: entry-encyclopedia
   container-title: "Method and Inquiry"
   title: "Data Fundamentals: Types, Scales, and Notation"
   editor:

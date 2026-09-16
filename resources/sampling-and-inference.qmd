@@ -27,7 +27,8 @@ level:
 content-type: reading
 
 citation:
-  type: entry
+  id: graebner2026-sampling-and-inference
+  type: entry-encyclopedia
   container-title: "Method and Inquiry"
   title: "Sampling and Statistical Inference"
   editor:
