@@ -10,7 +10,10 @@ project:
     - "tracks/**/*.qmd"
     - "blog/**/*.qmd"
 
+bibliography: references/references.bib
+
 citation:
+  id: graebner2026-method-and-inquiry
   title: "Method and Inquiry"
   type: webpage
 

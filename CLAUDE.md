@@ -49,13 +49,30 @@ level:
 content-type:   # exactly one of: tutorial | video | slides | reading | exercise | concept
 
 citation:
-  type: entry
+  id: graebner2026-[slug]
+  type: entry-encyclopedia
   container-title: "Method and Inquiry"
   editor:
     - name: "Claudius Gräbner-Radkowitsch"
   url: https://euf-methodology-hub.netlify.app/resources/[slug]
 ---
 ```
+
+**Why `entry-encyclopedia` and not `entry`.** Quarto maps the CSL type to a
+BibTeX entry type, and only some of them have a container field. `entry`
+becomes `@misc`, which has nowhere to put `container-title` — so
+"Method and Inquiry" appears in the human-readable "cite as" line but is
+silently dropped from the BibTeX. `entry-encyclopedia` becomes
+`@inreference`, which renders `booktitle = {Method and Inquiry}` while
+leaving the "cite as" line identical. Never use `entry`, `webpage`, or
+`article` here; they all lose the container.
+
+**Why every page needs an explicit `id`.** Without it, Quarto derives the
+BibTeX key from author and year, so *every* page on the hub generates the
+identical key `gräbner-radkowitsch2026` — a student citing two hub pages
+gets a collision, and the non-ASCII `ä` breaks classic BibTeX workflows.
+The convention is `graebner2026-[slug]`: ASCII-only, and unique because
+slugs are unique. Use the page's own year if it is not 2026.
 
 `learning-objectives` must be concrete and action-oriented — what a student can *do or explain* after finishing the page, not a description of what the page covers. "Understand the difference between wide and long format" is acceptable. "This page covers data reshaping" is not. Aim for 2–4 objectives; more than 4 is a sign the page scope is too broad.
 
@@ -101,7 +118,7 @@ Default to Pattern 1. Switch to Pattern 2 only when you find yourself writing a 
 ### Tags
 Use existing tags from the taxonomy before inventing new ones. Current tags:
 
-**Thematic** (go in `categories:`): `data-cleaning`, `R`, `visualization`, `experiments`, `statistics`, `regression`, `causal-inference`, `literature-review`, `research-design`, `qualitative-methods`, `reproducibility`, `quarto`, `survey-methods`, `epistemology`, `artificial-intelligence`, `philosophy`, `logic`, `argumentation`, `mixed-methods`, `interviews`, `case-study`
+**Thematic** (go in `categories:`): `data-cleaning`, `R`, `visualization`, `experiments`, `statistics`, `regression`, `causal-inference`, `literature-review`, `research-design`, `qualitative-methods`, `reproducibility`, `quarto`, `survey-methods`, `epistemology`, `artificial-intelligence`, `philosophy`, `logic`, `argumentation`, `mixed-methods`, `interviews`, `case-study`, `measurement`, `indicators`
 
 **Content type** (go in `content-type:` field, NOT in `categories:`): `tutorial`, `video`, `slides`, `reading`, `exercise`, `concept`
 
@@ -147,7 +164,8 @@ author:
 # …
 
 citation:
-  type: entry
+  id: graebner2026-[slug]
+  type: entry-encyclopedia
   container-title: "Method and Inquiry"
   author:
     - name: "Claudius Gräbner-Radkowitsch"

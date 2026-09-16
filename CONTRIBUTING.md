@@ -51,13 +51,25 @@ level:
 content-type:   # exactly one of: tutorial | video | slides | reading | exercise | concept
 
 citation:
-  type: entry
+  id: graebner2026-[slug]
+  type: entry-encyclopedia
   container-title: "Method and Inquiry"
   editor:
     - name: "Claudius Gräbner-Radkowitsch"
-  url: https://euf-methodology-hub.netlify.app/resources/[category]/[slug]
+  url: https://euf-methodology-hub.netlify.app/resources/[slug]
 ---
 ```
+
+**`citation` rules:**
+- `type` must be `entry-encyclopedia`. It is the only CSL type that carries
+  `container-title` through to the generated BibTeX (as `booktitle`). With
+  `entry`, `webpage`, or `article`, "Method and Inquiry" appears in the
+  human-readable citation but is silently dropped from the BibTeX
+- `id` sets the BibTeX key and is mandatory. Without it every page on the hub
+  produces the same key, so anyone citing two pages gets a collision. Use
+  `graebner2026-[slug]` (or your own surname and the page's year)
+- `url` uses the flat form `/resources/[slug]` — there are no category
+  subfolders
 
 **`learning-objectives` rules:**
 - 2–4 objectives; more than 4 signals the page scope is too broad
