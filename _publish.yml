@@ -1,0 +1,4 @@
+- source: project
+  netlify:
+    - id: 7530f9d8-a378-49b8-a34b-39d6c42d4c87
+      url: https://euf-methodology-hub.netlify.app

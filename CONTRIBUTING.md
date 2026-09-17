@@ -190,11 +190,22 @@ quarto render resources/[category]/[page].qmd
 quarto render resources/index.qmd
 ```
 
-**Commit and push** — always include `_site/` and `_freeze/`:
+**Publish to the live site** — double-click `Update.command` in the repo root.
+It works out which sources changed since the last deployment, renders, and
+uploads the result to Netlify. From a terminal the equivalent is:
 ```bash
-git add .
+quarto render && quarto publish netlify --no-render
+```
+
+**Commit and push** — a separate step. `_site/` is git-ignored (it is uploaded
+to Netlify, not committed); `_freeze/` *is* committed, so that a fresh clone
+does not have to re-execute every R chunk:
+```bash
+git add -A
 git commit -m "add: [short description]"
 git push
 ```
 
-Netlify serves `_site/` directly and runs no build. Never configure Netlify to run `quarto render`.
+Netlify is not connected to this repository and never runs a build — it only
+receives the `_site/` folder that `quarto publish` uploads. Pushing to GitHub
+does not deploy, and publishing does not commit. Do both.

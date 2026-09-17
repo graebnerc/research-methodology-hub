@@ -1,1 +1,0 @@
-Sitemap: https://euf-methodology-hub.netlify.app/sitemap.xml

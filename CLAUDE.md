@@ -241,13 +241,28 @@ methods-hub/
 
 ## Deployment
 
-**The site is built locally and `_site/` is pushed to Git. Netlify serves `_site/` directly — it never runs a build.**
+**Deployment is CLI-driven, not GitHub-driven.** Netlify is *not* connected to
+this repository and never builds anything: it only receives a finished `_site/`
+uploaded by `quarto publish netlify`. Pushing to GitHub therefore does **not**
+deploy, and deploying does **not** commit. Both steps are needed, and they are
+independent.
 
-Netlify configuration:
-- Build command: *(empty — leave blank)*
-- Publish directory: `_site/`
+The double-clickable **`Update.command`** in the repo root is the normal way to
+publish. It compares every source file against the `.last-publish` timestamp,
+lists what changed, then runs `quarto render` followed by
+`quarto publish netlify --no-render`. Delete `.last-publish` to force a full
+redeployment.
 
-`_site/` is committed to the repo. `_freeze/` is also committed — it caches executed R output so unchanged pages are not re-executed on the next render.
+The Netlify site id lives in `_publish.yml`, which is committed — with it
+present, publishing runs without prompting.
+
+- `_site/` is **git-ignored**. Never commit it, and never hand-edit it.
+- `_freeze/` **is** committed, on purpose: it caches executed R output, so a
+  fresh clone renders without re-running every chunk.
+
+(Until September 2026 the site was deployed the other way round — `_site/` was
+committed and Netlify served it straight from the repo. If you find
+documentation or scripts that assume that, they are stale.)
 
 ### Daily workflow
 
@@ -267,9 +282,15 @@ quarto render resources/index.qmd
 quarto render
 ```
 
-**Deploy** — commit everything including `_site/` and `_freeze/`, then push:
+**Deploy** — double-click `Update.command`, or from a terminal:
 ```bash
-git add .
+quarto render && quarto publish netlify --no-render
+```
+
+**Commit** — a separate step, and not optional. `_site/` is ignored; everything
+else, `_freeze/` included, should be committed:
+```bash
+git add -A
 git commit -m "add: [description]"
 git push
 ```

@@ -12,3 +12,14 @@ __pycache__/
 
 # Large external datasets — download locally, do not commit
 **/data/morg-2014-emp.csv
+
+# Build output — never committed. The site is deployed with Update.command
+# (`quarto publish netlify`), which uploads _site/ directly. Netlify is not
+# connected to this repository and never builds anything itself.
+/_site/
+
+# Timestamp of the last successful deployment, written by Update.command
+.last-publish
+
+# _freeze/ is deliberately NOT ignored: it caches executed R output, so a fresh
+# clone can render without re-running every chunk.
