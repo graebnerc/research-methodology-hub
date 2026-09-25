@@ -34,6 +34,7 @@ Learning tracks are written as general learning paths, not course companions. Th
 
 - [Data Workflow in R](data-workflow-in-r.qmd) — importing data, cleaning with the tidyverse, visualising with ggplot2, and documenting in Quarto
 - [Introduction to Regression in R](introduction-to-regression-in-r.qmd) — logarithms, linear regression with `lm()`, diagnostics, categorical predictors, and interaction terms
+- [Measuring Development](measuring-development.qmd) — why observation is theory-laden, gathering cross-country data in R, and what the major families of development indicators do and do not capture
 
 ### Advanced methods (MA)
 

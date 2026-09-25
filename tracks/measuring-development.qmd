@@ -1,14 +1,15 @@
 ---
 title: "Learning Track: Measuring Development"
-description: "A learning path through the measurement of contested concepts: why observation is theory-laden, how to gather cross-country data in R, and what the major families of development indicators do and do not capture."
+description: "A learning path through the measurement of contested concepts: why observation is theory-laden, how to gather cross-country data in R, and what the major families of development indicators — income, inequality, human development, and institutional quality — do and do not capture."
 author: "Claudius Gräbner-Radkowitsch"
 date: 2026-09-16
-date-modified: 2026-09-16
+date-modified: 2026-09-25
 image: ../assets/images/placeholder.png
 
 categories:
   - measurement
   - indicators
+  - institutions
   - epistemology
   - R
   - research-design
@@ -23,7 +24,7 @@ listing:
   - id: related-measurement-resources
     contents: "../resources/*.qmd"
     include:
-      categories: [measurement, indicators]
+      categories: [measurement, indicators, institutions]
     type: table
     sort: "date asc"
     fields: [title, description]
@@ -65,6 +66,8 @@ By the end of this track you will be able to:
   constructed, and what each systematically omits
 - Choose and justify an indicator with reference to your research question, and
   test whether your conclusions survive a different reasonable choice
+- Read a composite governance indicator critically: identify the conception it
+  encodes, and judge what a correlation with development outcomes can establish
 
 ---
 
@@ -122,17 +125,30 @@ substitutability between health, education, and income; how the GDI and GII
 differ from each other and from the HDI; and why a directly measured indicator
 is usually sharper than a composite for an actual research question.
 
+## 6. Measuring Institutions with the Worldwide Governance Indicators
+
+[Measuring Institutions with the Worldwide Governance Indicators](../resources/measuring-institutions-wgi.qmd)
+
+The track's method applied end to end to a single, unusually contested
+indicator: institutional quality.
+This blog is about what the _Unobserved Components Model_ behind the WGI assumes, which
+conception of "good governance" the six dimensions encode, and why four of the six dimensions turn
+out to be nearly interchangeable across countries but not within them. The entry closes
+with the four readings — causation, reverse causation, common cause, and
+circular measurement — that are possible, but hard to distinguish explanations
+for the governance–income correlation.
+
 ---
 
 # How to Use This Track
 
 **If you are writing an empirical paper**, read page 1 before choosing your
-variables, then page 2, then whichever of pages 3–5 covers your indicators.
+variables, then page 2, then whichever of pages 3–6 covers your indicators.
 Page 1 is what lets you write a methods section that argues for its measurement
 choices rather than merely reporting them.
 
 **If you are preparing for an exam** in development or ecological economics,
-pages 3–5 are the substantive content, and page 1 supplies the critical framing
+pages 3–6 are the substantive content, and page 1 supplies the critical framing
 that distinguishes a good answer from a list of definitions.
 
 **If you only want the practical skill**, page 2 stands alone and will save you
