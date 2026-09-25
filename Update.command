@@ -125,13 +125,16 @@ echo
 
 PUBLISH_ARGS="--no-render --no-browser"
 # Once _publish.yml holds the Netlify site id, no questions need to be asked.
-if grep -qE "^ *- *id: *[A-Za-z0-9]" _publish.yml 2>/dev/null; then
-  PUBLISH_ARGS="$PUBLISH_ARGS --no-prompt"
+# The id is passed explicitly: if _publish.yml ever lists more than one previous
+# publish, Quarto would otherwise refuse to guess which site is meant.
+SITE_ID=$(sed -n "s/^ *- *id: *'\{0,1\}\([^'\"]*\)'\{0,1\} *$/\1/p" _publish.yml 2>/dev/null | head -1)
+if [ -n "$SITE_ID" ]; then
+  PUBLISH_ARGS="$PUBLISH_ARGS --no-prompt --id $SITE_ID"
 else
   echo "Note: _publish.yml has no Netlify site id yet, so Quarto will ask which"
   echo "      site to publish to (and, the first time, for an access token)."
-  echo "      Pick the EXISTING 'euf-methodology-hub' site rather than creating a"
-  echo "      new one, so the published URL stays the same."
+  echo "      Careful: confirm the EXISTING 'euf-methodology-hub' site — answering"
+  echo "      wrongly creates a second, randomly named site."
   echo
 fi
 
