@@ -1,4 +1,4 @@
-INBOX/
+_INBOX/
 .DS_Store
 .Rhistory
 .RData
@@ -6,6 +6,7 @@ INBOX/
 *.Rproj
 __pycache__/
 .env
+*.swp
 
 /.quarto/
 **/*.quarto_ipynb
