@@ -364,10 +364,10 @@ ranking |>
 Three things are worth drawing out.
 
 **Output and health agree, but only loosely.** The correlation is positive and
-substantial: richer countries do tend to live longer. But Costa Rica outranks
-several far richer countries on health, and the United States ranks well below
-its income position — the well-known fact that the US buys unusually little
-longevity with unusually large expenditure.
+substantial: richer countries do tend to live longer. But the United States
+ranks well below its income position, and Costa Rica — on roughly a third of
+US income per head — has the higher life expectancy of the two. Income buys
+longevity, but the exchange rate between them varies a great deal.
 
 **Output and equity are close to unrelated.** Knowing a country's income rank
 tells you almost nothing about its distributional rank. A conception of
