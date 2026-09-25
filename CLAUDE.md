@@ -40,8 +40,11 @@ learning-objectives:             # MANDATORY — 2–4 bullet points, each a con
   - "Understand what tidy data is and why it matters"
   - "Use pivot_longer() to reshape a wide dataset"
 
-categories:
-  - [at least one thematic tag]
+categories:     # thematic tags, PLUS the content type and every level again —
+  - [at least one thematic tag]   # the listing filter reads this field only
+  - tutorial
+  - BA
+  - MA
 
 level:
   - BA          # BA | MA | PhD — list all that apply
@@ -118,13 +121,25 @@ Default to Pattern 1. Switch to Pattern 2 only when you find yourself writing a 
 ### Tags
 Use existing tags from the taxonomy before inventing new ones. Current tags:
 
-**Thematic** (go in `categories:`): `data-cleaning`, `R`, `visualization`, `experiments`, `statistics`, `regression`, `causal-inference`, `literature-review`, `research-design`, `qualitative-methods`, `reproducibility`, `quarto`, `survey-methods`, `epistemology`, `artificial-intelligence`, `philosophy`, `logic`, `argumentation`, `mixed-methods`, `interviews`, `case-study`, `measurement`, `indicators`
+**Thematic** (go in `categories:`): `data-cleaning`, `R`, `visualization`, `experiments`, `statistics`, `regression`, `causal-inference`, `literature-review`, `research-design`, `qualitative-methods`, `reproducibility`, `quarto`, `survey-methods`, `epistemology`, `artificial-intelligence`, `philosophy`, `logic`, `argumentation`, `mixed-methods`, `interviews`, `case-study`, `measurement`, `indicators`, `institutions`
 
-**Content type** (go in `content-type:` field, NOT in `categories:`): `tutorial`, `video`, `slides`, `reading`, `exercise`, `concept`
+**Content type**: `tutorial`, `video`, `slides`, `reading`, `exercise`, `concept`
 
-**Level** (go in `level:` field, NOT in `categories:`): `BA`, `MA`, `PhD`
+**Level**: `BA`, `MA`, `PhD`
 
-Note: `tidyverse` has been retired as a tag — use `R` instead. The `categories:` field should contain only thematic tags; level and content-type have dedicated fields and are exposed as separate search filters.
+**Where each kind of tag goes.** Content type and level each have their own
+dedicated front-matter field (`content-type:`, `level:`) **and** are repeated in
+`categories:`. Both are required, and the duplication is deliberate: the
+dedicated fields are the schema, but the filter panel on
+`resources/index.qmd` is a Quarto listing whose `filter-ui` reads `categories`,
+so a tag that appears only in `level:` or `content-type:` is invisible to the
+filter. The `assets/scripts/multi-select-filter.html` script is what splits the
+combined `categories` list back into the three panel sections (Topics, Level,
+Content type). So a tutorial for BA and MA students carries its thematic tags
+plus `tutorial`, `BA`, and `MA` in `categories:`, and also sets
+`content-type: tutorial` and `level: [BA, MA]`.
+
+Note: `tidyverse` has been retired as a tag — use `R` instead.
 
 New thematic tags may be added when genuinely needed — add them to this file.
 
@@ -133,6 +148,26 @@ New thematic tags may be added when genuinely needed — add them to this file.
 - **On OSF (linked, not hosted):** large datasets, verbatim third-party data, datasets where acquisition is part of the learning
 - Data files live in `resources/data/` — co-located with the resource library (all pages are in `resources/`, so `resources/data/` is shared across all pages)
 - R scripts go **in the `.qmd` file as code blocks** by default; standalone `.R` files only when genuinely needed
+
+**World Bank data outside the WDI.** The `WDI()` function queries one database
+only — source 2, the World Development Indicators. Several World Bank datasets
+live in their own sources and are invisible to it: the Worldwide Governance
+Indicators are source 3, with prefixed codes such as `GOV_WGI_CC.EST`. Asking
+`WDI()` for one of those returns "indicator was not found", which is easy to
+misread as a retired code. Query those sources directly instead:
+
+```
+https://api.worldbank.org/v2/country/all/indicator/<CODE>?source=<N>&format=json&per_page=20000&date=<start>:<end>
+```
+
+and parse with `jsonlite::fromJSON()`. `https://api.worldbank.org/v2/sources?format=json`
+lists the source ids. Two traps worth knowing: the response mixes regional and
+income aggregates in with countries (join against
+`WDI::WDI_data$country` filtered on `region != "Aggregates"` to drop them), and
+a handful of entities come back with an empty `countryiso3code`, which silently
+collide with each other when the data are pivoted wide. Wrap the download in an
+`eval: false` chunk and commit the resulting cache file, as
+`resources/measuring-institutions-wgi.qmd` does.
 
 ### File naming
 - Resource pages: `kebab-case.qmd` matching the page title closely
