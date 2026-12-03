@@ -9,6 +9,8 @@ project:
     - "resources/*.qmd"
     - "tracks/**/*.qmd"
     - "blog/**/*.qmd"
+    # Unpublished until it meets the front matter schema - see TODO.md
+    - "!resources/git-github-rstudio.qmd"
 
 bibliography: references/references.bib
 
@@ -25,6 +27,13 @@ execute:
 website:
   title: "Method and Inquiry"
   site-url: https://euf-methodology-hub.netlify.app
+
+  # Not ready to be published - see TODO.md. Listed here as well as excluded
+  # from the render list above, because a listing reads the source files
+  # directly and would otherwise keep linking to a page that is not built.
+  drafts:
+    - resources/git-github-rstudio.qmd
+  draft-mode: gone
 
   navbar:
     left:
