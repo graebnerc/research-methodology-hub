@@ -1,5 +1,6 @@
 ---
 title: "About the Method and Inquiry"
+comments: false   # landing and listing pages take no comments
 ---
 
 ## Purpose

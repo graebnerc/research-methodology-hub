@@ -10,6 +10,7 @@ listing:
   feed: true
   fields: [image, date, title, description, categories]
   page-size: 12
+comments: false   # landing and listing pages take no comments
 ---
 
 ::: {.grid .mb-4}

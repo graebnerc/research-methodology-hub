@@ -161,19 +161,3 @@ sudo chown -R `whoami`:admin /usr/local/bin
 
 Then install `tinytex` again as described above, restart your computer, and
 try to render a PDF again.
-
-<script src="https://giscus.app/client.js"
-        data-repo="graebnerc/research-methodology-hub"
-        data-repo-id="R_kgDOS7J-4w"
-        data-category="Comments"
-        data-category-id="DIC_kwDOS7J-484C_N51"
-        data-mapping="pathname"
-        data-strict="0"
-        data-reactions-enabled="1"
-        data-emit-metadata="0"
-        data-input-position="bottom"
-        data-theme="preferred_color_scheme"
-        data-lang="en"
-        crossorigin="anonymous"
-        async>
-</script>

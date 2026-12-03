@@ -79,6 +79,17 @@ format:
     highlight-style: github
     number-sections: true
     number-depth: 2
+    comments:
+      giscus:
+        repo: graebnerc/research-methodology-hub
+        repo-id: R_kgDOS7J-4w
+        category: Comments
+        category-id: DIC_kwDOS7J-484C_N51
+        mapping: pathname
+        reactions-enabled: true
+        input-position: bottom
+        theme: preferred_color_scheme
+        language: en
     include-after-body:
       - assets/scripts/collapse-callouts.html
       - assets/scripts/rename-categories-to-tags.html

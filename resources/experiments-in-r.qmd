@@ -891,19 +891,3 @@ The exercise asks you to:
 4. If significant, identify which groups differ using Tukey's HSD and calculate eta-squared as an effect size measure
 5. Create a visualization of the results and write a short interpretation
 6. As a bonus, add years of experience as a covariate (ANCOVA) and check if this changes your conclusions
-
-<script src="https://giscus.app/client.js"
-        data-repo="graebnerc/research-methodology-hub"
-        data-repo-id="R_kgDOS7J-4w"
-        data-category="Comments"
-        data-category-id="DIC_kwDOS7J-484C_N51"
-        data-mapping="pathname"
-        data-strict="0"
-        data-reactions-enabled="1"
-        data-emit-metadata="0"
-        data-input-position="bottom"
-        data-theme="preferred_color_scheme"
-        data-lang="en"
-        crossorigin="anonymous"
-        async>
-</script>

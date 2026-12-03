@@ -430,19 +430,3 @@ for installation instructions.
 
 - [Chapter 16](https://r4ds.hadley.nz/factors) in R for Data Science
 - [Chapter 10](https://r4ds.had.co.nz/tibbles.html) on tibbles in R for Data Science
-
-<script src="https://giscus.app/client.js"
-        data-repo="graebnerc/research-methodology-hub"
-        data-repo-id="R_kgDOS7J-4w"
-        data-category="Comments"
-        data-category-id="DIC_kwDOS7J-484C_N51"
-        data-mapping="pathname"
-        data-strict="0"
-        data-reactions-enabled="1"
-        data-emit-metadata="0"
-        data-input-position="bottom"
-        data-theme="preferred_color_scheme"
-        data-lang="en"
-        crossorigin="anonymous"
-        async>
-</script>

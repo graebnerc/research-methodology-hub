@@ -1,6 +1,7 @@
 ---
 title: "Teaching"
 number-sections: false
+comments: false   # landing and listing pages take no comments
 ---
 
 This page lists the courses I teach, most of which have their own site with the

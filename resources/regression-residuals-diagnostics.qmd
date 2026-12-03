@@ -715,19 +715,3 @@ $$\text{sign(bias)} = \text{sign}(\text{corr}(X, Z)) \times \text{sign}(\beta_Z)
 
 Use this rule to audit your model: list plausible omitted variables, sign the expected correlations, and report the likely direction of bias honestly.
 :::
-
-<script src="https://giscus.app/client.js"
-        data-repo="graebnerc/research-methodology-hub"
-        data-repo-id="R_kgDOS7J-4w"
-        data-category="Comments"
-        data-category-id="DIC_kwDOS7J-484C_N51"
-        data-mapping="pathname"
-        data-strict="0"
-        data-reactions-enabled="1"
-        data-emit-metadata="0"
-        data-input-position="bottom"
-        data-theme="preferred_color_scheme"
-        data-lang="en"
-        crossorigin="anonymous"
-        async>
-</script>

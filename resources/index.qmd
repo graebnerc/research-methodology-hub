@@ -11,6 +11,7 @@ listing:
   sort: "date desc"
   fields: [image, title, description, categories, date]
   page-size: 24
+comments: false   # landing and listing pages take no comments
 ---
 
 ::: {.grid .mb-4}

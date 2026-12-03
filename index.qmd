@@ -3,6 +3,7 @@ title: "Method and Inquiry"
 description: "A citable resource library for research methods — for BA, MA, and PhD students."
 date: 2026-06-15
 number-sections: false
+comments: false   # landing and listing pages take no comments
 ---
 
 ::: {.grid}
