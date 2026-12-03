@@ -122,7 +122,7 @@ These are what we've been discussing—the basic difference between observed and
 
 where $\hat{\sigma}$ is the residual standard error and $h_i$ is the leverage. Standardized residuals have approximately unit variance, making them comparable across observations. Values beyond ±2 or ±3 suggest potential outliers.
 
-::: {.callout-note icon=false collapse="true"}
+::: {.callout-note icon=false}
 ## Understanding Leverage
 
 **Leverage** (denoted as $h_i$ or "hat value") measures how unusual or extreme an observation's predictor values (X values) are compared to the rest of the data. It quantifies how far an observation is from the center of the predictor space.
@@ -448,7 +448,7 @@ ggplot(hetero_data, aes(x = fitted, y = sqrt_std_residuals)) +
 
 **How it works:** Plots standardized residuals against leverage (hat values). Includes Cook's distance contours to identify problematic points.
 
-::: {.callout-note icon="false" collapse="true"}
+::: {.callout-note icon="false"}
 ## Understanding Cook's Distance and Contours
 
 **Cook's Distance** measures the influence of each observation on the fitted values:

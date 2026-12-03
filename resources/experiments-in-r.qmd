@@ -166,7 +166,7 @@ summary(factorial_study) |>
 
 **Short recap**: How have these data sets been created? How do they connect to experimental designs?
 
-::: {.callout-tip title="Possible answers" collapse="true"}
+::: {.callout-tip title="Possible answers"}
 - **Dataset 1**: Classic randomized controlled trial (RCT) with treatment and control groups
 - **Dataset 2**: One-way experimental design with three conditions (between-subjects)
 - **Dataset 3**: 2×2 factorial design allowing us to test main effects and interactions
@@ -389,7 +389,7 @@ print(cohens_d_within_b)
 
 **Exercise**: Interpret the results of the test above. What can we conclude about the effectiveness of leadership training?
 
-::: {.callout-tip title="Possible answers" collapse="true"}
+::: {.callout-tip title="Possible answers"}
 - **Statistical significance**: If $p < 0.05$, training significantly improved performance; since $p\approx 0$, the training has a highly significant effect
 - **Effect size interpretation**: Cohen's d is large, so we have a large effect. This suggests the effect of the training is also practically meaningful.
 - **Confidence interval**: If the CI doesn't include 0, we're confident there's a real difference
@@ -558,7 +558,7 @@ Still, they offer different perspectives:
 - Building toward more complex models
 
 
-::: {.callout-tip collapse="true"}
+::: {.callout-tip}
 ### Example: From ANOVA to ANCOVA
 
 If we add a continuous variable to an ANOVA, we get an ANCOVA:
@@ -600,7 +600,7 @@ The ANOVA tells us there's a difference somewhere among the groups, but not whic
 This is why we need post-hoc tests:
 they provide these pairwise comparisons while controlling for multiple testing.
 
-::: {.callout-tip collapse="true"}
+::: {.callout-tip}
 ### The multiple testing problem
 
 If we do multiple t-tests (e.g. one for each pairwise comparison), our Type I error rate will inflate.

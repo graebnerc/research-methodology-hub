@@ -95,7 +95,7 @@ Then do the following:
    *(The HTML file must be named `index.html` for Netlify Drop to work.)*
 3. Render to PDF and include a table of contents.
 
-::: {.callout-tip collapse="true"}
+::: {.callout-tip}
 ## Sample solution
 A sample solution is available as a [GitHub Gist](https://gist.github.com/graebnerc/f42962b9ecbf9d7a7e6dc5593be691bd).
 The rendered Netlify version is [here](https://quarto-ex-solution.netlify.app/).

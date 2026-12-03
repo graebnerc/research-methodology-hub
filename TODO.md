@@ -116,13 +116,3 @@ were only used by the log and quadratic examples that were removed from
 `resources/linear-regression-r.qmd` when that material was consolidated into
 `resources/logs-and-functional-forms-in-regression.qmd`. No page reads them any
 more. Delete them, or reuse them in an exercise.
-
-### `collapse="true"` on individual callouts
-
-Five pages still set `collapse="true"` on individual callouts. The global
-`assets/scripts/collapse-callouts.html` already collapses every callout, so
-these produce a duplicated toggle. Find them with:
-
-```
-grep -rln 'collapse="true"' resources tracks
-```

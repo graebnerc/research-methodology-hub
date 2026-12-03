@@ -48,7 +48,7 @@ via the command line (your terminal). But since this might feel a bit quirky
 in the beginning, using the Git integration from RStudio works very well for
 the beginning!
 
-::: {.callout-note collapse="true"}
+::: {.callout-note}
 ## Why the names look so similar
 GitHub is named after Git and was built to host Git repositories.
 It is, however, not made by the same people who are responsible for Git.
@@ -95,7 +95,7 @@ The installer asks a lot of questions, several of them about things you have no
 opinion on. The defaults are correct for our purposes and there is nothing to decide
 that would matter a lot.
 
-::: {.callout-note collapse="true"}
+::: {.callout-note}
 ## The one screen that looks alarming
 One page asks you to choose a default editor and offers **Vim**. It does not matter
 what you pick — RStudio never uses it — but if you leave it on Vim and some other
@@ -128,7 +128,7 @@ Terminal here for one line, because it is the thing that triggers Apple's
 installer — not because Git needs it.
 :::
 
-::: {.callout-warning collapse="true"}
+::: {.callout-warning}
 ## If the developer tools installation fails
 It sometimes does, usually with a vague network error, and usually on a slow
 connection. Two alternatives:
@@ -291,7 +291,7 @@ folder — deal with that *first*, with `use_git_ignore()`. Getting it back out 
 requires the command line.
 :::
 
-::: {.callout-note collapse="true"}
+::: {.callout-note}
 ## If your course uses a GitHub organisation
 Courses often collect work in a shared organisation, so that the teaching staff can
 see it. In that case `use_github()` takes an extra argument:
@@ -328,7 +328,7 @@ The five failures that account for nearly everything, and what each one means.
 Close everything, open the `.Rproj` file, and look again.
 :::
 
-::: {.callout-note collapse="true"}
+::: {.callout-note}
 ## Reading a Git error message
 Git messages are written for people who already know Git, and they tend to explain
 the situation rather than the fix. Two habits make them usable:

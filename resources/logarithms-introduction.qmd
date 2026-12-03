@@ -100,7 +100,7 @@ log(-1) # negative logs are not defined.
 
 
 
-::: {.callout-note collapse="true"}
+::: {.callout-note}
 ## Business Example: Understanding Bases
 
 Imagine you're analyzing company growth rates:
@@ -123,7 +123,7 @@ log(100)
 exp(1)
 ```
 
-::: {.callout-tip collapse="true"}
+::: {.callout-tip}
 ## Business Example: Why Natural Logarithms in Finance
 
 Banks use continuous compounding, which naturally involves *e*. If you invest 1,000 EUR at 5% annual interest compounded continuously:
@@ -246,7 +246,7 @@ ggarrange(p1, p2, ncol = 2, labels = c("A)", "B)"))
 
 **Interpreting percentage changes.** When we use logarithms in regression models, our results tell us about proportional or percentage changes rather than absolute changes. For instance, if you're studying how education affects income, using log(income) helps you say "an extra year of education is associated with a 10% increase in income" rather than "an extra year increases income by EUR 5,000" — which is more meaningful since a 5,000 EUR increase means very different things to someone earning 20,000 EUR versus 200,000 EUR.
 
-::: {.callout-note collapse="true"}
+::: {.callout-note}
 ## The Mathematics Behind Percentage Interpretation
 
 When you use log(Y) as your dependent variable in regression, the coefficient tells you about **proportional changes** rather than absolute changes. Here's why:
@@ -266,7 +266,7 @@ For example, if $\beta_1=0.1$, then a one-unit increase in $X$ is associated wit
 
 **Analyzing multiplicative relationships.** Some phenomena grow or shrink by multiplication rather than addition—like compound interest, population growth, or market dynamics. Logarithms transform these multiplicative relationships into additive ones, which are much simpler to work with statistically.
 
-::: {.callout-note collapse="true"}
+::: {.callout-note}
 ## Example: Multiplicative vs. Additive Relationships
 
 **Multiplicative relationship (harder to model):**
