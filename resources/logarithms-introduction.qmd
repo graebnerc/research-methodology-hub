@@ -3,13 +3,13 @@ title: "Logarithms: A Gentle Introduction"
 description: "A practical introduction to logarithms for data science: what they are, the natural logarithm, the relationship with exponential functions, and when and why to use log transformations in statistical analysis."
 author: "Claudius Gräbner-Radkowitsch"
 date: 2026-06-16
-date-modified: 2026-06-16
+date-modified: 2026-12-03
 image: ../assets/images/r-programming.png
 
 learning-objectives:
   - "Explain what a logarithm is and compute base-10, base-2, and natural logarithms in R"
   - "Describe the inverse relationship between the natural logarithm and the exponential function"
-  - "Identify situations where a log transformation is appropriate: skewed data, exponential relationships, multiplicative processes"
+  - "Identify situations where a log transformation is appropriate: exponential growth, multiplicative processes, and variables spanning several orders of magnitude"
   - "Interpret regression coefficients from a log-linear model as approximate percentage changes"
 
 categories:
@@ -192,7 +192,23 @@ ggarrange(p1, p2, ncol = 2, labels = c("A)", "B)"))
 
 Logarithms are useful in statistics and research for a number of reasons:
 
-**Making skewed data more symmetric.** Many real-world variables—like income, property prices, or company revenues—have a few very large values and many small values. Taking the logarithm compresses those large values and spreads out the small ones, making the data easier to analyze with standard statistical methods, as illustrated in @fig-skewed-data.
+**Compressing a long right tail.** Many real-world variables—like income, property prices, or company revenues—have a few very large values and many small values. Taking the logarithm compresses those large values and spreads out the small ones, which makes such a variable far easier to plot and to summarise, as illustrated in @fig-skewed-data.
+
+::: {.callout-important}
+## A skewed variable is not by itself a reason to log it in a regression
+Reaching for a log because a histogram looks skewed is one of the most common
+mistakes in applied work. Linear regression does not assume that your variables
+are normally distributed: its assumptions concern the **errors**, which you
+inspect through the residuals. A skewed variable can be perfectly fine in an
+untransformed model, and logging it can make the model worse.
+
+The legitimate reasons are either **substantive** — the relationship is
+proportional, or the quantity you care about is an elasticity or a growth rate
+— or they come from the **residuals**, whose spread may grow with the level or
+show a long right tail. See
+[Logs and Other Functional Forms in Regression](logs-and-functional-forms-in-regression.qmd)
+for the full list of reasons and how to weigh them.
+:::
 
 ```{r}
 #| label: fig-skewed-data
@@ -364,23 +380,12 @@ In this example, the coefficient for weeks (`r round(log_growth_coef, 3)`, see @
 
 You don't need to calculate logarithms by hand—statistical software handles this automatically. What matters is understanding when and why we use them in our analyses:
 
-- Use logarithms when your data is highly skewed
+- Use logarithms when a variable spans several orders of magnitude, so that a plot or table on the original scale is dominated by a few huge values
 - Use logarithms when you're interested in percentage changes rather than absolute changes
 - Use logarithms when relationships are exponential or multiplicative rather than linear
 - Remember that `log()` in R gives you the natural logarithm
 
-<script src="https://giscus.app/client.js"
-        data-repo="graebnerc/research-methodology-hub"
-        data-repo-id="R_kgDOS7J-4w"
-        data-category="Comments"
-        data-category-id="DIC_kwDOS7J-484C_N51"
-        data-mapping="pathname"
-        data-strict="0"
-        data-reactions-enabled="1"
-        data-emit-metadata="0"
-        data-input-position="bottom"
-        data-theme="preferred_color_scheme"
-        data-lang="en"
-        crossorigin="anonymous"
-        async>
-</script>
+Once you take these reasons into a regression, the next questions are which
+variables to log, what the resulting coefficients mean, and how to decide
+between the possible combinations. These are treated in
+[Logs and Other Functional Forms in Regression](logs-and-functional-forms-in-regression.qmd).

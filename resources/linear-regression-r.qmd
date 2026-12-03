@@ -1,16 +1,16 @@
 ---
 title: "Linear Regression in R"
-description: "Practical implementation of simple and multiple linear regression in R: fitting models with lm(), interpreting coefficients, computing R², understanding omitted variable bias, applying log and quadratic transformations, and reading diagnostic plots."
+description: "Practical implementation of simple and multiple linear regression in R: fitting models with lm(), interpreting coefficients, computing R², understanding omitted variable bias, and reading diagnostic plots."
 author: "Claudius Gräbner-Radkowitsch"
 date: 2026-06-16
-date-modified: 2026-06-16
+date-modified: 2026-12-03
 image: ../assets/images/r-programming.png
 
 learning-objectives:
   - "Fit simple and multiple linear regression models using `lm()` and interpret the coefficients"
   - "Calculate and interpret R² manually and with R's built-in functions"
   - "Explain omitted variable bias and demonstrate it with an example"
-  - "Apply log and quadratic transformations to linearize non-linear relationships"
+  - "Read the standard diagnostic plots of a fitted model and say what each one checks"
 
 categories:
   - R
@@ -82,8 +82,6 @@ For this tutorial, we'll work with the following business data sets that demonst
 marketing_data <- read_csv("data/marketing_roi.csv")
 pricing_data <- read_csv("data/pricing_strategy.csv")
 hr_data <- read_csv("data/hr_salaries.csv")
-firm_growth_data <- read_csv("data/firm_growth.csv")
-marketing_efficiency_data <- read_csv("data/marketing_efficiency.csv")
 ```
 
 # Simple Linear Regression
@@ -409,174 +407,34 @@ gridExtra::grid.arrange(p1, p2, ncol = 2)
 In this example we see that both assumptions seem to be satisfied, although some
 small structure in the residuals persist.
 
-# Data Transformation for Non-linear Relationships
+# Non-linear Relationships
 
 Not all relationships are linear!
 But remember that for linear regression, we only need to assume
 *linearity in parameters*!
-This means that sometimes we can transform our data to make initially non-linear relationships linear and still use linear regression effectively.
+This means we can often transform a variable — take its logarithm, add a
+squared term — and keep using `lm()` exactly as above.
 
-## When to Transform Data
+The diagnostic plots are what tell you a transformation is needed: if the
+Tukey-Anscombe plot shows structure, a straight line through the original
+variables is missing something systematic.
 
-Common scenarios requiring transformation:
+Which transformation to choose, and how the coefficients are to be read
+afterwards, is a substantial topic of its own. Rather than sketch it here, this
+page points you to the three resources that treat it properly:
 
-- **Exponential relationships**: Often seen with salary/experience, population growth
-- **U-shaped relationships**: Common in economics (e.g., effort vs performance)
-- **Diminishing returns**: Sales response to advertising often follows this pattern
-
-In practice, always visualize your data first and experiment with various transformation strategies - this is the best way to determine whether data transformation can help you.
-
-Also, the diagnostic plots discussed above can also provide hints on necessary transformations:
-if the Tukey-Anscombe plot shows structure, think about transforming the data!
-
-## Log Transformation Example
-
-Let's examine a **company's revenue growth over time** - a classic example of exponential growth that appears linear after log transformation:
-
-```{r}
-#| label: log-transformation-setup
-# First, visualize the raw exponential relationship
-ggplot(firm_growth_data, aes(x = year, y = revenue)) +
-  geom_point(size = 2, alpha = 0.8) +
-  geom_smooth(method = "lm", se = FALSE, color = "red", linewidth = 1) +
-  geom_smooth(method = "loess", se = FALSE, color = "blue", linewidth = 1) +
-  labs(
-    title = "Company Revenue Growth Over Time (Raw Data)",
-    subtitle = "Red = Linear fit (clearly inadequate), Blue = Flexible fit",
-    x = "Year",
-    y = "Revenue (EUR)",
-    caption = "Notice how the linear fit completely misses the exponential pattern"
-  ) +
-  scale_y_continuous(labels = scales::comma) +
-  theme_minimal()
-```
-
-The exponential pattern is very clear! The red linear line completely fails to capture the relationship. Let's try a log transformation:
-
-```{r}
-#| label: log-transformation
-# Create log-transformed variable
-firm_growth_data_log <- firm_growth_data %>%
-  mutate(log_revenue = log(revenue))
-
-# Fit both models
-model_linear_exp <- lm(revenue ~ year, data = firm_growth_data)
-model_log_exp <- lm(log_revenue ~ year, data = firm_growth_data_log)
-
-# Visualize the log-transformed relationship
-ggplot(firm_growth_data_log, aes(x = year, y = log_revenue)) +
-  geom_point(size = 2, alpha = 0.8) +
-  geom_smooth(method = "lm", se = FALSE, color = "blue", linewidth = 1) +
-  labs(
-    title = "Log(Revenue) vs Year",
-    subtitle = "Perfect linear relationship after transformation!",
-    x = "Year",
-    y = "Log(Revenue)",
-    caption = "The transformation successfully linearizes the exponential relationship"
-  ) +
-  theme_minimal()
-```
-
-```{r}
-modelsummary::modelsummary(
-  models = list("Lin-Lin"=model_linear_exp, "Log-lin"=model_log_exp),
-  gof_map = c("nobs", "r.squared"),
-  stars = TRUE, output = "kableExtra")
-```
-
-
-### Interpreting Log Models
-
-When you transform data, you need to interpret your results accordingly.
-For instance, when the dependent variable is log-transformed, coefficients represent **percentage changes**:
-
-> Every year is, on average, associated with a
-`r round( coef(model_log_exp)["year"] * 100, 1)`
-% increase in revenue.
-
-
-::: {.callout-important}
-### Why Log Transformation Works for Exponential Data
-
-Exponential relationships have the form: $Y = A \cdot e^{Bx}$
-
-Taking the natural log: $\ln(Y) = \ln(A) + Bx$
-
-This transforms the exponential curve into a straight line where:
-- The slope B represents the **growth rate**
-- $e^B - 1$ gives the percentage change per unit increase in x
-:::
-
-## Quadratic Relationships
-
-Sometimes relationships are U-shaped or inverted-U shaped. A perfect example is **marketing efficiency**: too little spending is inefficient (high fixed costs), and too much spending leads to diminishing returns:
-
-```{r}
-#| label: exercise-2
-# First, visualize the clear U-shaped relationship
-ggplot(marketing_efficiency_data, aes(x = marketing_spend, y = cost_per_acquisition)) +
-  geom_point(size = 2, alpha = 0.8, color = "darkblue") +
-  geom_smooth(method = "lm", se = FALSE, color = "red", linewidth = 1) +
-  geom_smooth(method = "loess", se = FALSE, color = "blue", linewidth = 1) +
-  labs(
-    title = "Marketing Efficiency: Cost per Acquisition vs Marketing Spend",
-    subtitle = "Red = Linear fit (completely wrong!), Blue = Flexible fit (captures U-shape)",
-    x = "Marketing Spend (thousands EUR)",
-    y = "Cost per Acquisition (EUR)",
-    caption = "Clear U-shaped pattern: optimal spending around 50k EUR"
-  ) +
-  theme_minimal()
-```
-
-The U-shaped pattern is unmistakable! Now let's compare linear vs quadratic models:
-
-```{r}
-#| label: quadratic-models
-# Create squared term for quadratic model
-marketing_efficiency_data <- marketing_efficiency_data %>%
-  mutate(marketing_spend_squared = marketing_spend^2)
-
-# Fit both models
-marketing_linear <- lm(cost_per_acquisition ~ marketing_spend, data = marketing_efficiency_data)
-marketing_quadratic <- lm(cost_per_acquisition ~ marketing_spend + marketing_spend_squared,
-                         data = marketing_efficiency_data)
-
-# Compare R²
-r2_linear_quad <- summary(marketing_linear)$r.squared
-r2_quadratic <- summary(marketing_quadratic)$r.squared
-
-cat("Linear model R²:", round(r2_linear_quad, 3))
-cat("\nQuadratic model R²:", round(r2_quadratic, 3))
-cat("\nImprovement:", round(r2_quadratic - r2_linear_quad, 3))
-```
-
-With quadratic terms, interpretation becomes more nuanced because the effect of the variable **changes** depending on its current level:
-
-```{r}
-#| label: quadratic-interpretation
-# Extract coefficients for interpretation
-linear_coef <- coef(marketing_quadratic)["marketing_spend"]
-quadratic_coef <- coef(marketing_quadratic)["marketing_spend_squared"]
-
-# Find the optimal point (minimum of the parabola)
-optimal_spend <- -linear_coef / (2 * quadratic_coef)
-cat("Optimal marketing spend:", round(optimal_spend, 1), "thousand EUR\n")
-```
-
-::: {.callout-tip}
-Understanding Quadratic Models
-
-**The quadratic model equation**: Cost = β₀ + β₁×Spend + β₂×Spend²
-
-**Key insights:**
-
-1. **Linear term** (β₁ = `r round(linear_coef, 3)`): The initial direction of the relationship
-2. **Quadratic term** (β₂ = `r round(quadratic_coef, 4)`): How the slope changes
-   - Positive β₂ → U-shaped (costs increase at extremes)
-   - Negative β₂ → Inverted-U (optimal point in middle)
-3. **Optimal point**: Where marginal effect = 0
-
-:::
+- [Logarithms: A Gentle Introduction](logarithms-introduction.qmd) — what a
+  logarithm is, why the natural logarithm is the one we use, and why percentage
+  change is the natural scale for many economic variables. Start here if logs
+  are new to you.
+- [Logs and Other Functional Forms in Regression](logs-and-functional-forms-in-regression.qmd)
+  — the reasons for logging a variable and how much each one weighs, how to
+  read the coefficients of level–level, log–level, level–log and log–log
+  models, how to settle the choice by estimating and re-specifying, and how
+  quadratic terms and their turning points work.
+- [Regression Residuals and Model Diagnostics](regression-residuals-diagnostics.qmd)
+  — the full set of diagnostic plots, what each one is checking, and what to do
+  when one of them looks wrong.
 
 # Key Takeaways
 
@@ -584,12 +442,11 @@ Understanding Quadratic Models
 
 1. **Multiple regression** controls for confounding variables and reduces omitted variable bias
 2. **$R^2$** measures explained variance but isn't the only criterion for model quality
-3. **Data transformation** can help linearize non-linear relationships
+3. **Data transformation** (logs, squared terms) keeps `lm()` usable when a relationship is not a straight line — see the resources linked above
 4. **geom_smooth(method = "lm")** provides easy and effective visualization of regression fits
 5. **Residual analysis** is crucial for checking model assumptions
 6. **Business context** should always guide model interpretation
 7. **Omitted variable bias** can completely reverse coefficient signs and lead to wrong business decisions
-8. **Quadratic models** capture non-linear relationships and reveal optimal points
 
 ## Common Pitfalls to Avoid
 
@@ -627,19 +484,3 @@ for installation instructions.
 ## Further reading
 
 - [Chapter 5](https://moderndive.com/v2/regression.html) and [Chapter 6](https://moderndive.com/v2/multiple-regression.html) in ModernDive
-
-<script src="https://giscus.app/client.js"
-        data-repo="graebnerc/research-methodology-hub"
-        data-repo-id="R_kgDOS7J-4w"
-        data-category="Comments"
-        data-category-id="DIC_kwDOS7J-484C_N51"
-        data-mapping="pathname"
-        data-strict="0"
-        data-reactions-enabled="1"
-        data-emit-metadata="0"
-        data-input-position="bottom"
-        data-theme="preferred_color_scheme"
-        data-lang="en"
-        crossorigin="anonymous"
-        async>
-</script>
