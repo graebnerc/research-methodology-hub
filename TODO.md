@@ -2,6 +2,41 @@
 
 Working list of known gaps. Items are removed once done, not ticked off.
 
+## Deployment
+
+### The site has not been published since 15 October
+
+Everything below the line is committed and pushed, but Netlify is not connected
+to this repository, so **pushing deploys nothing**. The live site still serves
+the October build. Publish with the double-clickable `Update.command`, or:
+
+```
+quarto render && quarto publish netlify --no-render
+```
+
+`_site` is already rendered and consistent with the current `_quarto.yml`, so
+the publish needs no preparation. What is waiting to go live:
+
+- **Logs and Other Functional Forms in Regression**, and its place as step 4 of
+  the Introduction to Regression in R track.
+- The consolidation that followed it: the corrected skewness advice on the
+  logarithms page, and the removal of the duplicated log and quadratic examples
+  from Linear Regression in R.
+- **Comments on every page.** They were on 22 of 51 resource pages; the giscus
+  configuration now sits once in `_quarto.yml`, so all of them have comments
+  except the landing and listing pages.
+- **Body headings now start at `##`**, so every page has a single `<h1>`.
+  Section numbering is unchanged. External deep links are safe: Quarto wraps
+  each section in `<section id="...">` with the id slugified from the heading
+  text, and only the `class="levelN"` beside it changed, so a link such as
+  `/resources/logarithms-introduction.html#what-are-logarithms` still resolves.
+- **The Git and GitHub with RStudio page disappears from the site**, including
+  from the resource listing, the search index and the sitemap. Its URL,
+  `/resources/git-github-rstudio.html`, will 404. It was live from 15 October,
+  so if it has been linked from a course site or a mail, that link breaks until
+  the page is brought up to schema (see below).
+- The dead epistemology sibling link, and the duplicated callout toggles.
+
 ## Content
 
 ### Git and GitHub with RStudio — bring up to schema, then republish
