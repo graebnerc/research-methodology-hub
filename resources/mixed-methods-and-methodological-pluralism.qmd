@@ -41,11 +41,11 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/mixed-methods-and-methodological-pluralism
 ---
 
-# Introduction
+## Introduction
 
 Once you see that qualitative and quantitative approaches each have characteristic strengths and blind spots (see [Qualitative vs Quantitative Research](qualitative-vs-quantitative-research.qmd)), an obvious move suggests itself: combine them. This page introduces **mixed-methods research** — combining approaches within a single study — and **methodological pluralism** — a broader stance about the diversity of methods a discipline should sustain. They are related but operate at different levels, and confusing them is a common mistake.
 
-# Why Combine Methods?
+## Why Combine Methods?
 
 Two motivations stand out:
 
@@ -54,7 +54,7 @@ Two motivations stand out:
 
 The cartoon of blindfolded scientists around an elephant — one declaring "it's a rope!" (the tail), another "it's a wall!" (the side), another "it's a spear!" (the tusk) — captures the predicament. Each observer reports accurately and reaches a different conclusion. Combining perspectives is what reveals the elephant.
 
-# Mixed-Methods Research
+## Mixed-Methods Research
 
 Mixed methods is, in one standard definition:
 
@@ -68,7 +68,7 @@ The key phrase is **single study**: mixed methods answers **one research questio
 
 A cartoon often used to summarise the field shows three figures: one insisting *"qualitative methods are best"* (constructivism, inductive logic, exploratory research), another *"quantitative methods are best"* (post-positivism, deductive logic, confirmatory research), and a third in the middle holding that *"the research question drives everything"* (pragmatism, abductive logic, combining QUAL and QUANT). The middle position is the spirit of mixed methods.
 
-# Methodological Pluralism
+## Methodological Pluralism
 
 **Methodological pluralism** operates one level up. Where mixed methods combines approaches to answer a *single* research question, methodological pluralism is about employing a **multitude of methods at the level of a whole discipline**.
 
@@ -91,18 +91,18 @@ Different methodological approaches can reveal different aspects of social pheno
 The distinction between *consensual*, *agonistic* and *antagonistic* pluralism is worth unpacking. Consensual pluralism treats rival approaches as complementary pieces of one puzzle; agonistic pluralism keeps them in productive but unresolved tension; antagonistic pluralism holds that some positions are genuinely incompatible and competing. Which form is appropriate is itself contested, and bears on debates about **paradigm incommensurability** (can findings from incompatible paradigms even be combined?) and on the integrity of mixed-methods inference. In economics and management specifically, methodological pluralism is also an argument about the *sociology* of a discipline — about which approaches get funded, published and taught.
 :::
 
-# Summary
+## Summary
 
 - **Mixed methods** combines qualitative and quantitative techniques within a **single study** to answer one research question; main designs are **sequential**, **concurrent** and **embedded**.
 - **Methodological pluralism** is a **disciplinary-level** stance valuing a diversity of methods; it distinguishes plurality from pluralism and comes in consensual, agonistic and antagonistic forms.
 - Both rest on the same insight: a single method can miss aspects of a phenomenon that another reveals — but they operate at different scales.
 
-# What to Read Next
+## What to Read Next
 
 - [Qualitative vs Quantitative Research](qualitative-vs-quantitative-research.qmd) — the two approaches mixed methods combines.
 - [Conducting Research Interviews](conducting-research-interviews.qmd) and [Case Study Research Design](case-study-research-design.qmd) — methods that frequently appear in mixed designs.
 
-# Further Reading
+## Further Reading
 
 - Johnson, R. B., & Onwuegbuzie, A. J. (2004). "Mixed Methods Research: A Research Paradigm Whose Time Has Come." *Educational Researcher*, 33(7), 14–26.
 - Creswell, J. W., & Plano Clark, V. L. (2017). *Designing and Conducting Mixed Methods Research* (3rd ed.). SAGE.

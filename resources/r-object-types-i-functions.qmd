@@ -40,7 +40,7 @@ citation:
 </div>
 ```
 
-# Video lecture {.unnumbered}
+## Video lecture {.unnumbered}
 
 ```{=html}
 <div class="embed-container">
@@ -48,7 +48,7 @@ citation:
 </div>
 ```
 
-# Overview
+## Overview
 
 We already learned that everything in `R` that exists is an *object*.
 You most likely already noted that there are different types of objects:
@@ -70,7 +70,7 @@ the upcoming tutorials:
 - [Object Types in R II: Vectors](r-object-types-ii-vectors.qmd)
 - [Object Types in R III: Factors and Data Frames](r-object-types-iii-factors-dataframes.qmd)
 
-# Functions
+## Functions
 
 Functions are algorithms that apply a certain routine on an *input*, thereby
 producing (almost always) an *output*.
@@ -307,7 +307,7 @@ Many of these reasons are related to the fundamental programming principle
 [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
 ("Don't Repeat Yourself").
 
-# Practice
+## Practice
 
 The `Functions` exercise set in the `DataScienceExercises` package covers the
 main concepts from this tutorial:
@@ -323,7 +323,7 @@ learnr::run_tutorial(
 See the [blog post on DataScienceExercises](../blog/2026-06-16-datascienceexercises/index.qmd)
 for installation instructions.
 
-# Further reading
+## Further reading
 
 - Sections 1-3 in [Chapter 12](https://r4ds.hadley.nz/logicals) of R for Data Science
 - [Chapter 13](https://r4ds.hadley.nz/numbers) in R for Data Science

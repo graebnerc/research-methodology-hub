@@ -20,47 +20,13 @@ from `_site`, so it is no longer live. To bring it back:
   date-sorted resource listing — changed on every render.
 - Drop the page-level `format:` block; the project-level settings in
   `_quarto.yml` already cover `toc`, numbering and code tools.
-- Decide on the heading level once the site-wide question below is settled.
+- Nothing to do about its heading levels: it already starts at `##`, which is
+  now the site-wide convention.
 - Remove the render exclusion from `_quarto.yml`.
 
 The page also promises a **second page on Git workflows** ("I will add a post on
 this shortly") — commit, push, pull, branches, resolving conflicts in RStudio.
 That page does not exist yet. Either write it, or drop the promise.
-
-## Site-wide
-
-### Move body headings from `#` to `##`
-
-`##` is the better practice, and the current CLAUDE.md rule ("body content
-always starts at level 1") is wrong. Quarto renders the page title as an
-`<h1 class="title">`, so a body that starts at `#` emits several `<h1>`
-elements per page — five on `resources/logarithms-introduction.qmd`, for
-instance. Screen readers and search engines both read the heading levels as a
-document outline, and that outline should have exactly one top-level entry. The
-pages that already start at `##` (`about.qmd`, `teaching.qmd`, `index.qmd`,
-`tracks/index.qmd`, `tracks/statistics-recap.qmd`, the one blog post, and
-`resources/git-github-rstudio.qmd`) render with a single `<h1>` and sections
-still numbered 1, 2, 3.
-
-Scope of the change: **734 headings across 54 pages** (362 at `#`, 339 at `##`,
-33 at `###`). It needs to be done with a script that shifts every heading down
-one level while skipping
-
-- `#` comment lines inside R code chunks, and
-- `##` callout titles inside `:::` fences, which are callout syntax and must
-  stay as they are.
-
-Two further changes belong with it:
-
-- `number-depth: 2` in `_quarto.yml` must become `3`. The depth counts absolute
-  heading levels, so after the shift a depth of 2 would number only the top
-  level and leave subsections unnumbered.
-- The heading-hierarchy table in `CLAUDE.md`, its "never use `##` as the first
-  heading level" rule, and the `# Video lecture {.unnumbered}` and
-  `# References {.unnumbered}` conventions all have to be rewritten to match.
-
-Do it as a single commit of its own, followed by a full render and a look at a
-few pages, since it touches every content page on the site.
 
 ## Visual
 

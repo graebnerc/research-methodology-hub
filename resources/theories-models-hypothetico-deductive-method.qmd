@@ -40,11 +40,11 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/theories-models-hypothetico-deductive-method
 ---
 
-# Introduction
+## Introduction
 
 The [deductive-nomological model](scientific-explanation-deductive-nomological-model.qmd) tells us what a scientific *explanation* looks like. But explanations rely on laws, and laws live inside larger structures: **theories** and **models**. And once we accept the DN picture, a particular view of *how research should proceed* follows almost automatically — the **hypothetico-deductive method**. This page connects those pieces and illustrates them with a famous case from the history of medicine.
 
-# Theories and Models
+## Theories and Models
 
 These two words are often used loosely, but they pick out different things.
 
@@ -64,7 +64,7 @@ A theory, in other words, is a coherent web of laws and concepts from which expl
 Holding the theory/model distinction clearly in mind matters for reading research. When a paper presents "a model", ask whether it is offered as an approximation derived from an accepted theory, or as a free-standing tool for reasoning about a phenomenon for which no settled theory exists.
 :::
 
-# From the DN Model to Positivist Research
+## From the DN Model to Positivist Research
 
 The classical **positivist** approach to research can be read straight off the DN model. If explaining is deducing outcomes from laws and conditions, then:
 
@@ -73,7 +73,7 @@ The classical **positivist** approach to research can be read straight off the D
 
 To pursue that goal, an idealised procedure was developed which — despite well-known problems — remains prominent: the **hypothetico-deductive (H-D) method**.
 
-# The Hypothetico-Deductive Method
+## The Hypothetico-Deductive Method
 
 The H-D method runs, in essence:
 
@@ -85,7 +85,7 @@ The H-D method runs, in essence:
 
 The asymmetry in step 5 is important: a hypothesis is never conclusively *proven*, only **not yet falsified**. This connects to the [problem of induction](evaluating-arguments-validity-soundness-fallacies.qmd) — confirming instances never strictly establish a universal law, but a single genuine counter-instance can refute it.
 
-## The Semmelweis case
+### The Semmelweis case
 
 The method is beautifully illustrated by Ignaz Semmelweis, a physician in Vienna between 1844 and 1848. He faced a stark puzzle: one maternity division of his hospital had a high mortality rate from childbed (puerperal) fever, while a second division did not.
 
@@ -105,19 +105,19 @@ Only the hygiene hypothesis survived testing, and a lack of hygiene (doctors mov
 The H-D method's "despite fundamental problems" caveat is doing real work. Beyond the problem of induction, the **Duhem–Quine thesis** notes that hypotheses are never tested in isolation but only together with a bundle of auxiliary assumptions — so a failed prediction never tells you *which* assumption to give up. Popper's **falsificationism** sharpened the method into a demarcation criterion, while Kuhn, Lakatos and Feyerabend challenged the idea that science actually proceeds by tidy conjecture-and-refutation. Note too that the positivist framing brackets the **context of discovery** (where hypotheses originate) in favour of the **context of justification** — a separation that qualitative and abductive approaches to research deliberately reject.
 :::
 
-# Summary
+## Summary
 
 - A **theory** is a systematised web of laws from which further statements can be derived; a **model** is a simplified representation whose status (subsidiary to theory vs. independent reasoning tool) is itself debated.
 - The **classical positivist** view of science follows from the DN model: science *tests* hypotheses in pursuit of general, true laws.
 - The **hypothetico-deductive method** formulates hypotheses, deduces testable consequences, and rejects those that fail — hypotheses are never proven, only **not yet falsified**.
 - The **Semmelweis case** shows the method at work: five hypotheses proposed, four refuted, one (lack of hygiene) retained.
 
-# What to Read Next
+## What to Read Next
 
 - [What Makes an Explanation Scientific? The Deductive-Nomological Model](scientific-explanation-deductive-nomological-model.qmd) — the model this approach rests on.
 - [Qualitative vs Quantitative Research](qualitative-vs-quantitative-research.qmd) — how the positivist picture contrasts with constructivist, inductive approaches.
 
-# Further Reading
+## Further Reading
 
 - Hempel, C. G. (1966). *Philosophy of Natural Science*. Prentice-Hall. (On Semmelweis and the H-D method.)
 - Popper, K. (1959). *The Logic of Scientific Discovery*. Hutchinson.

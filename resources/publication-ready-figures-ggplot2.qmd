@@ -32,13 +32,13 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/publication-ready-figures-ggplot2
 ---
 
-# Introduction
+## Introduction
 
 The [Visualization with ggplot2](visualization-ggplot2.qmd) tutorial covers the fundamentals: layers, aesthetics, themes, and `ggsave()`. This tutorial picks up where that one ends and addresses the gap between a working exploratory plot and a figure that is genuinely publication-ready.
 
 That gap has three components. First, many figures are **ugly** — they use default styling that obscures the message. Second, some figures are **bad** — they use the wrong encoding for the question and actively mislead. Third, a few are technically **wrong** — truncated axes, missing uncertainty, or incorrect aggregation. Each problem requires a different fix.
 
-## Packages
+### Packages
 
 ```{r}
 #| label: setup
@@ -54,7 +54,7 @@ library(gapminder)   # demo data: countries, GDP per capita, life expectancy
 library(broom)       # for coefficient plots
 ```
 
-# Diagnosing Figures: Ugly, Bad, Wrong
+## Diagnosing Figures: Ugly, Bad, Wrong
 
 The clearest framework for figure critique comes from Wilke (2019):
 
@@ -68,7 +68,7 @@ The clearest framework for figure critique comes from Wilke (2019):
 "It doesn't look great" is not a diagnosis. "The y-axis is truncated and the comparison is therefore wrong" is. Always identify *which* category of problem you are fixing before changing any code.
 :::
 
-## Same data, two figures
+### Same data, two figures
 
 ```{r}
 #| label: fig-exploratory
@@ -105,7 +105,7 @@ gapminder |>
 
 The first version is exploratory — fine for your own analysis. The second is ready for a report or submission. Notice what changed: log scale to linearise the relationship, country labels for key points, color by continent, clean theme, human-readable axis labels, and a source caption.
 
-# Choosing the Right Chart Type
+## Choosing the Right Chart Type
 
 ::: {.callout-important}
 ## Decide before you code
@@ -120,7 +120,7 @@ Choose the chart type based on the research question, **before** opening any AI 
 | Time series, multiple units | Highlighted lines | `geom_line()` + `gghighlight()` |
 | Event study / treatment effect | Centred point-range | `geom_pointrange()` + `geom_vline()` |
 
-## Example 1: Coefficient plot
+### Example 1: Coefficient plot
 
 *"What predicts life expectancy, and how uncertain are we?"*
 
@@ -145,7 +145,7 @@ tidy(fit, conf.int = TRUE) |>
 
 Key geom: `geom_pointrange()` — estimate and uncertainty in a single layer. Always more informative than a bar chart showing only point estimates.
 
-## Example 2: Violin + jitter
+### Example 2: Violin + jitter
 
 *"How does life expectancy distribute across continents?"*
 
@@ -167,7 +167,7 @@ gapminder |>
 
 Violins show the shape of the distribution; jitter shows the raw data points. Together they communicate more than a box plot alone.
 
-## Example 3: Highlighted lines
+### Example 3: Highlighted lines
 
 *"How has life expectancy evolved across European countries, highlighting Germany and Bulgaria?"*
 
@@ -191,9 +191,9 @@ gapminder |>
 
 `gghighlight` greys out non-highlighted lines and adds direct labels — keeping context without spaghetti.
 
-# Five Extensions Worth Knowing
+## Five Extensions Worth Knowing
 
-## patchwork — multi-panel layout
+### patchwork — multi-panel layout
 
 Compose separate `ggplot` objects with `+`, `|`, and `/`:
 
@@ -234,7 +234,7 @@ For more control, use `plot_annotation()` for shared titles and `plot_layout(gui
   plot_layout(guides = "collect")
 ```
 
-## ggrepel — non-overlapping labels
+### ggrepel — non-overlapping labels
 
 ```{r}
 #| eval: false
@@ -245,7 +245,7 @@ geom_label_repel(aes(label = country))    # repels label boxes
 
 Use `max.overlaps = Inf` to force all labels, or filter `data =` to label only specific points.
 
-## gghighlight — focus attention
+### gghighlight — focus attention
 
 ```{r}
 #| eval: false
@@ -256,7 +256,7 @@ gghighlight(continent == "Europe")      # keep only one group
 
 Combine with `use_direct_label = FALSE` if you want to add your own labels via `geom_text_repel`.
 
-## ggtext — Markdown in plot text
+### ggtext — Markdown in plot text
 
 Use `element_markdown()` to render Markdown in titles, subtitles, and axis labels:
 
@@ -270,7 +270,7 @@ ggplot(data, aes(x, y)) +
 
 This allows bold, italic, and coloured text without external image editing — useful for publication titles that reference specific groups or model specifications.
 
-## scales — axis formatting
+### scales — axis formatting
 
 ```{r}
 #| eval: false
@@ -283,7 +283,7 @@ scale_x_log10(labels = label_dollar(suffix = "k", scale = 0.001)) # $1k
 
 Never leave raw variable names or scientific notation on axes in a submitted figure.
 
-# The 7-Item Publication Checklist
+## The 7-Item Publication Checklist
 
 Before finalising any figure, verify:
 
@@ -295,7 +295,7 @@ Before finalising any figure, verify:
 6. **Source and notes** in `labs(caption = "...")`
 7. **Saved with explicit dimensions** — `ggsave()` with width, height, and units
 
-## Saving correctly
+### Saving correctly
 
 Never use the RStudio Export button — it produces inconsistently sized output that will not match a submitted manuscript:
 
@@ -314,7 +314,7 @@ ggsave(
 
 For HTML output, save as `.png` with `dpi = 300`. For Word output, save as `.png` with `dpi = 300` and insert via `knitr::include_graphics()`.
 
-# Summary
+## Summary
 
 | Skill | Key tool | When to use |
 |---|---|---|
@@ -327,7 +327,7 @@ For HTML output, save as `.png` with `dpi = 300`. For Word output, save as `.png
 | Axis formatting | `scales` | Any numeric axis |
 | Save correctly | `ggsave()` | Every figure in every project |
 
-# Further Reading
+## Further Reading
 
 - Wilke, C. (2019). *Fundamentals of Data Visualization*. O'Reilly. [clauswilke.com/dataviz](https://clauswilke.com/dataviz) — Open access; the ugly/bad/wrong framework comes from here.
 - Healy, K. (2018). *Data Visualization: A Practical Introduction*. Princeton UP. [socviz.co](https://socviz.co) — Open access draft; strong on the sociology of figures.

@@ -33,17 +33,17 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/reasoning-with-dags
 ---
 
-# Introduction
+## Introduction
 
 Regression tells you how Y varies with X, holding other variables constant. That is a precise and useful statement — but it is not a causal statement. Whether a regression coefficient can be interpreted as *the effect of X on Y* depends on a separate argument about research design, which no amount of statistical testing can substitute for.
 
 This tutorial introduces **Directed Acyclic Graphs (DAGs)** as a tool for making that argument explicit. A DAG is a diagram of your assumed causal model. It makes hidden assumptions visible, shows which variables to control for (and which to avoid), and clarifies what question each model specification actually answers.
 
-## Research question
+### Research question
 
 > *Is there a gender wage gap among US workers — and what would it take to interpret a regression coefficient as evidence of discrimination?*
 
-## Data and packages
+### Data and packages
 
 We use the CPS MORG 2014 data. See [Categorical Variables and Interaction Terms](multiple-regression-categorical-interactions.qmd) for setup details; the data file `morg-2014-emp.csv` is from [gabors-data-analysis.com](https://gabors-data-analysis.com/datasets/cps-earnings).
 
@@ -83,7 +83,7 @@ cps <- raw |>
   select(wage, female, age, educ, occ)
 ```
 
-# The Identification Problem
+## The Identification Problem
 
 Regression answers:
 
@@ -95,7 +95,7 @@ This is **not** the same as:
 
 The gap between the two is closed — or not — by an **identification argument**: a claim about why the variation in X that the regression exploits is plausible to treat as if it were randomly assigned.
 
-## A motivating puzzle
+### A motivating puzzle
 
 Consider the raw gender wage gap:
 
@@ -115,7 +115,7 @@ cps |>
 
 There is a clear difference. But is it discrimination? It could be. Or it could partly reflect differences in age, education, or occupation. The three-model progression below shows how much the estimated gap depends on what we control for — and why "more controls" is not always better.
 
-# Three Models, Three Questions
+## Three Models, Three Questions
 
 ```{r}
 #| label: fit-models
@@ -155,7 +155,7 @@ gap_m3 <- coef(m3)["female"] |> round(3)
 
 The female coefficient changes from `r gap_m1` (Model 1) to `r gap_m2` (Model 2) to `r gap_m3` (Model 3). **This does not mean Model 3 is the most correct.** Each model answers a different question. A DAG makes these differences explicit.
 
-## What each model claims
+### What each model claims
 
 **Model 1 — the raw gap:** a pure descriptive statement. The coefficient absorbs everything that co-varies with gender: age, education, occupation, and pay discrimination.
 
@@ -163,16 +163,16 @@ The female coefficient changes from `r gap_m1` (Model 1) to `r gap_m2` (Model 2)
 
 **Model 3 — adding occupation:** this is the key trap. If gender discrimination causes occupational sorting (women are steered toward lower-paying jobs), then occupation is a **mediator** — it lies on the causal path from gender to wages. Controlling for it blocks part of the very effect we are trying to measure.
 
-# DAG Concepts
+## DAG Concepts
 
-## Nodes and arrows
+### Nodes and arrows
 
 A DAG consists of:
 - **Nodes** — variables in the causal model
 - **Arrows** (directed edges) — representing direct causal claims ("X causes Y")
 - **No cycles** — causes flow forward; you cannot find a path that loops back to its starting node
 
-## The three roles a variable can play
+### The three roles a variable can play
 
 | Role | Definition | What happens if you control for it? |
 |---|---|---|
@@ -185,11 +185,11 @@ A DAG consists of:
 Controlling for a mediator does not give a better estimate of the total causal effect — it answers a different, narrower question. Controlling for a collider *introduces* spurious association that was not there to begin with.
 :::
 
-# Using dagitty and ggdag in R
+## Using dagitty and ggdag in R
 
 `dagitty` lets you specify a DAG as a text string and ask computational questions about it — in particular, what adjustment sets are implied by the model. `ggdag` visualises the result.
 
-## Specify the wage gap DAG
+### Specify the wage gap DAG
 
 ```{r}
 #| label: fig-dag-gap
@@ -204,7 +204,7 @@ gap_dag <- dagitty("dag {
 ggdag(gap_dag) + theme_dag()
 ```
 
-## Query adjustment sets
+### Query adjustment sets
 
 The key function is `adjustmentSets()`. It returns the variables you need to hold fixed to identify a stated causal effect.
 
@@ -229,7 +229,7 @@ Now we must control for Gender. When the exposure changes, the adjustment set ch
 Confounder and mediator are not fixed properties of a variable. They depend on the *question*. Occupation is a mediator for the gender→wage question and a variable to adjust for when studying the occupation→wage question. This is why you must state your research question before deciding what to control for.
 :::
 
-## What about unobserved confounders?
+### What about unobserved confounders?
 
 ```{r}
 gap_dag_full <- dagitty("dag {
@@ -245,7 +245,7 @@ adjustmentSets(gap_dag_full, exposure = "Gender", outcome = "Wage")
 
 When we add `Background` (e.g., family wealth, social networks) as an unobserved confounder, the adjustment set requires controlling for it — but we cannot, because it is unobserved. This is the fundamental problem: the adjustment set tells us what we *need*; the data constrains what we *can* control for.
 
-# Visualising the Coefficient Path
+## Visualising the Coefficient Path
 
 ```{r}
 #| label: fig-gap-across-models
@@ -278,7 +278,7 @@ tibble(
   theme_minimal()
 ```
 
-# Why Observational Regression Cannot Prove Discrimination
+## Why Observational Regression Cannot Prove Discrimination
 
 Each of these models is a conditional association. Even Model 2 cannot rule out unobserved differences between men and women that drive both wages and correlate with gender — negotiation behaviour, network access, employer pay-setting practices.
 
@@ -288,7 +288,7 @@ An **identification argument** would need to claim: *"The variation in gender I 
 This is not a failure of the data or the technique — it is a property of the question. Gender is not randomly assigned, and the labour market is not an experiment. Two strategies that can achieve identification: **panel fixed effects** (see [Panel Data and Fixed Effects](panel-data-fixed-effects.qmd)) control for all stable individual characteristics; **randomised experiments** such as résumé audit studies provide clean identification for narrow channels of discrimination.
 :::
 
-# Summary
+## Summary
 
 | Model | Controls | Question answered |
 |---|---|---|
@@ -298,11 +298,11 @@ This is not a failure of the data or the technique — it is a property of the q
 
 The coefficient changes across models not because we are getting closer to the truth, but because we are changing the question each time. A DAG makes those changes explicit and principled.
 
-# Practice
+## Practice
 
 Apply DAG reasoning to a different substantive context in the [exercise on the gender wage gap and causal reasoning](exercise-gender-wage-gap-dags.qmd).
 
-# Further Reading
+## Further Reading
 
 - Pearl, J., Glymour, M., & Jewell, N. (2016). *Causal Inference in Statistics: A Primer*. Wiley. — The standard introduction to DAG-based causal reasoning.
 - Huntington-Klein, N. (2022). *The Effect: An Introduction to Research Design and Causality*. Ch. 7–9. [theeffectbook.net](https://theeffectbook.net) — Accessible applied treatment.

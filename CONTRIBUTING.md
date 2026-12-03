@@ -1,4 +1,7 @@
-# Contributing to the Method and Inquiry
+---
+title: "Contributing to Method and Inquiry"
+description: "Conventions for adding or updating resource pages: page granularity, the front matter schema, the tag taxonomy, level differentiation, file naming, data files, and the build and deploy workflow."
+---
 
 This guide is written for future contributors who want to add or update resource pages. Read it alongside `CLAUDE.md` if you are working with Claude Code; `CLAUDE.md` contains the same conventions plus instructions specific to AI-assisted editing.
 

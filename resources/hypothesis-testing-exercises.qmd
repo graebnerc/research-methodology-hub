@@ -42,9 +42,9 @@ Work through that page first, then use these exercises to check your understandi
 Solutions are hidden — try each exercise before revealing the answer.
 :::
 
-# Conceptual exercises
+## Conceptual exercises
 
-## Exercise 1 — Interpreting a confidence interval
+### Exercise 1 — Interpreting a confidence interval
 
 You survey 200 participants and find an average rating of 7.8 out of 10, with a 95%
 confidence interval of [7.5, 8.1]. A colleague says: "We know that 95% of all participants
@@ -72,7 +72,7 @@ $\bar{x} \pm 2s$, which uses the standard deviation (not the standard error) and
 produce a much wider interval.
 :::
 
-## Exercise 2 — Interpreting a p-value
+### Exercise 2 — Interpreting a p-value
 
 A study yields $p = 0.08$ at a pre-specified significance level of $\alpha = 0.05$. A
 colleague concludes: "The test failed — there's no effect."
@@ -100,7 +100,7 @@ confidence interval, and avoid concluding that no effect exists."
 $p > \alpha$ means "insufficient evidence to reject $H_0$" — not "$H_0$ is true."
 :::
 
-## Exercise 3 — Statistical vs. practical significance
+### Exercise 3 — Statistical vs. practical significance
 
 Two independent studies test the same intervention:
 
@@ -132,7 +132,7 @@ enough samples, trivially small effects become statistically significant. Always
 effect size and practical relevance alongside the $p$-value.
 :::
 
-## Exercise 4 — Type I and Type II errors
+### Exercise 4 — Type I and Type II errors
 
 A quality control process tests whether a production batch meets safety standards.
 
@@ -174,9 +174,9 @@ safety-critical components.
 of more false positives. When only money is at risk, balance error costs more evenly.
 :::
 
-# Computational exercises
+## Computational exercises
 
-## Exercise 5 — Constructing a confidence interval
+### Exercise 5 — Constructing a confidence interval
 
 A sample of 64 measurements yields:
 
@@ -221,7 +221,7 @@ c(x_bar - t_star * se, x_bar + t_star * se)
 ```
 :::
 
-## Exercise 6 — Running a hypothesis test
+### Exercise 6 — Running a hypothesis test
 
 A service provider claims its average response time is 3 minutes. You observe 36 service
 interactions and find:
@@ -265,7 +265,7 @@ t.test(your_data, mu = 3, alternative = "two.sided")
 ```
 :::
 
-## Exercise 7 — Interpreting a two-sample comparison
+### Exercise 7 — Interpreting a two-sample comparison
 
 Two training methods are compared on the same outcome measure:
 
@@ -309,4 +309,4 @@ which error (acting too soon vs. waiting too long) is more costly.
    retention, scalability)?
 :::
 
-# Comments and questions
+## Comments and questions

@@ -37,7 +37,7 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/theory-ladenness-of-observation
 ---
 
-# Introduction
+## Introduction
 
 Empirical research is often described as a two-stage process: first you observe
 the world, then you interpret what you saw. Theory enters at the second stage;
@@ -73,9 +73,9 @@ a substantive claim that has to be argued for — not a technical preliminary th
 can be delegated to whatever happens to be available.
 :::
 
-# What Theory-Ladenness Means
+## What Theory-Ladenness Means
 
-## The basic argument
+### The basic argument
 
 Consider the seemingly innocent statement: *"Country A is more developed than
 Country B."* To check this against data, you need a number for each country. To
@@ -94,7 +94,7 @@ is. The data cannot arbitrate between them, because you need one of them
 That is the core of the argument. Theory does not merely interpret observations
 after the fact; it determines which observations get made in the first place.
 
-## Why this is not a defect
+### Why this is not a defect
 
 It is tempting to read this as a problem to be solved — as if a sufficiently
 careful researcher could strip out the theory and get to the raw facts. But
@@ -118,7 +118,7 @@ making theoretical commitments, you should:
 4. **Report the choice as a finding, not as housekeeping.** "We use GDP per
    capita" is not a methods footnote. It is a claim about what development means.
 
-# Where Theory Enters: The Operationalization Chain
+## Where Theory Enters: The Operationalization Chain
 
 It helps to be precise about *where* in the process the discretionary choices
 sit. Every quantitative indicator can be traced through four steps, and each one
@@ -136,7 +136,7 @@ flowchart TD
     A --> B --> C --> D --> E
 ```
 
-## Step 1: From concept to conception
+### Step 1: From concept to conception
 
 The concept is the word — "development". The conception is a specific account of
 what the word picks out. Amartya Sen's conception is the expansion of
@@ -148,7 +148,7 @@ disagree.
 Nothing in the data selects between them. This is a normative and theoretical
 choice, and it should be argued for.
 
-## Step 2: From conception to dimensions
+### Step 2: From conception to dimensions
 
 Having fixed a conception, you must decide which dimensions of it to include.
 The HDI, for instance, adopts a broadly capability-oriented conception but then
@@ -163,7 +163,7 @@ Notice what has happened: a data-availability constraint has silently become a
 theoretical statement about what development consists of. This is extremely
 common, and it is worth learning to spot.
 
-## Step 3: From dimensions to indicators
+### Step 3: From dimensions to indicators
 
 Each dimension then needs an observable proxy. "Knowledge" becomes mean and
 expected years of schooling. But years of schooling measure exposure, not
@@ -175,7 +175,7 @@ Every proxy captures part of its dimension and misses part. The gap between the
 dimension and the proxy is where a great deal of criticism of any indicator
 lives.
 
-## Step 4: From indicators to a single number
+### Step 4: From indicators to a single number
 
 Finally, the components must be combined, and this step embeds at least three
 further choices:
@@ -205,7 +205,7 @@ it is worth asking whether its designers intended it as a measurement or as an
 intervention in a public argument.
 :::
 
-# Demonstration: The Same Countries, Four Rankings
+## Demonstration: The Same Countries, Four Rankings
 
 The argument so far has been conceptual. Let us make it concrete. If
 theory-ladenness has real consequences, then adopting different conceptions of
@@ -225,7 +225,7 @@ correspond to four conceptions of what development is:
 Each of these has been seriously defended. None of them is a distortion of the
 others. They simply answer the question "what is development?" differently.
 
-## Getting the data
+### Getting the data
 
 We use the `WDI` package, which queries the World Bank API directly. To avoid
 re-downloading on every render, we wrap the call in a small caching helper: the
@@ -311,7 +311,7 @@ generic hazard when you rename columns to short, convenient names — `df`, `t`,
 `c`, and `CO2` are all live names in R. Prefer slightly longer column names.
 :::
 
-## The result
+### The result
 
 ```{r}
 #| label: tbl-rankings
@@ -412,7 +412,7 @@ question that matters: which conception does *your* research question commit you
 to, and can you defend that commitment against the alternatives?
 :::
 
-# Working Rules
+## Working Rules
 
 The upshot for your own empirical work:
 
@@ -437,7 +437,7 @@ states a finding about development, wellbeing, or sustainability, the first
 question is not "is the estimate precise?" but "what conception is embedded in
 this measure, and would a different one change the conclusion?"
 
-# Where to Go From Here
+## Where to Go From Here
 
 The remaining pages in the [Measuring Development](../tracks/measuring-development.qmd)
 track work through the major families of indicators in detail — what each one
@@ -453,7 +453,7 @@ Read each of them with the operationalization chain in mind. Every indicator you
 meet is a set of answers to the four questions above, and the answers are always
 contestable.
 
-# References {.unnumbered}
+## References {.unnumbered}
 
 ::: {#refs}
 :::

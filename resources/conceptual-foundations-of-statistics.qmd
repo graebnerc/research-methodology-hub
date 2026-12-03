@@ -78,7 +78,7 @@ naive_increase_2024 <- (
 approx_odds <- round(1 / pnorm(200, mean = 178.9, sd = 7.3, lower.tail = FALSE))
 ```
 
-# Why Statistics Might Feel Intimidating (And Why It Shouldn't)
+## Why Statistics Might Feel Intimidating (And Why It Shouldn't)
 
 If you are approaching statistics with a sense of dread, you are not alone. Many students in social science and business fields approach statistics with apprehension — often because they have had negative experiences with mathematics in the past, or because statistics feels abstract and removed from the practical questions they actually care about.
 
@@ -86,7 +86,7 @@ Let us start by addressing this directly: statistics is not about complex mathem
 
 Think of statistics as a language — a way of communicating with data and extracting meaningful insights from noise. Just as you would not expect to become fluent in a foreign language overnight, becoming comfortable with statistical thinking takes time and practice. The goal is not to become a mathematician; it is to develop a mindset that helps you navigate uncertainty with confidence.
 
-# What is Statistics and Why Do We Need It?
+## What is Statistics and Why Do We Need It?
 
 At its core, statistics is the science of learning from data. More specifically, it is a collection of methods and principles that help us collect, organize, analyze, and interpret information to answer questions and solve problems. But why do we need this formal approach? Why can't we just look at data and draw conclusions intuitively?
 
@@ -205,7 +205,7 @@ These questions illustrate why we need statistics. Our intuition, while valuable
 
 Statistics serves several crucial functions. First, it helps us **describe and summarize** large amounts of data in meaningful ways. Second, it enables us to **make inferences** about populations based on samples — it is often impractical to survey every customer or test every possible scenario. Third, statistics helps us **test hypotheses** and evaluate claims. Finally, it enables **prediction and forecasting** by helping us understand relationships between variables.
 
-# What is Probability Theory and Why Do We Need It?
+## What is Probability Theory and Why Do We Need It?
 
 Probability theory might sound abstract, but it serves a crucial practical purpose: it provides the reference point we need to make sense of what we observe in data. Without probability theory, we cannot determine whether our observations are surprising, expected, or somewhere in between.
 
@@ -325,7 +325,7 @@ ggplot(defect_probs |> filter(defects <= 15), aes(x = defects, y = cumulative_pr
   scale_x_continuous(breaks = 0:15)
 ```
 
-# How Do Probability and Statistics Work Together?
+## How Do Probability and Statistics Work Together?
 
 Probability provides the theoretical framework — it tells us what patterns we should expect to see if certain assumptions are true. Statistics then examines real data to see whether these expected patterns actually appear.
 
@@ -409,7 +409,7 @@ This partnership creates several important capabilities. It allows us to move be
 
 > If probability calculations show that we'd see a 15% sales increase less than 5% of the time purely by chance, we can be fairly confident that our marketing campaign contributed to the improvement. If such an increase would happen 40% of the time by chance alone, we should be much more cautious about claiming success.
 
-# The Role of Uncertainty in Business and Research
+## The Role of Uncertainty in Business and Research
 
 Understanding uncertainty represents perhaps the most crucial mindset shift for approaching statistics. Rather than eliminating uncertainty, statistics teaches us to acknowledge it as an inherent feature of complex systems and to make rational decisions despite incomplete information.
 
@@ -423,7 +423,7 @@ Statistics teaches us that uncertainty isn't a flaw in our analysis — it's a f
 
 Embracing uncertainty also cultivates intellectual humility. Statistical thinking encourages us to be appropriately cautious about our conclusions, to acknowledge the limitations of our data and methods, and to update our beliefs when presented with new evidence.
 
-# Building Statistical Intuition
+## Building Statistical Intuition
 
 As you work through these materials, remember that developing statistical understanding is not just about tools and techniques — it is about cultivating a way of thinking about evidence, uncertainty, and decision-making.
 
@@ -437,4 +437,4 @@ The concepts introduced here — the need for reference points to interpret data
 
 ---
 
-# Comments and questions
+## Comments and questions

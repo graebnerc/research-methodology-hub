@@ -87,7 +87,9 @@ format:
     code-copy: true
     highlight-style: github
     number-sections: true
-    number-depth: 2
+    # 3, not 2: the depth counts absolute heading levels and the body starts
+    # at ##, so 3 is what numbers both section levels. See CLAUDE.md.
+    number-depth: 3
     comments:
       giscus:
         repo: graebnerc/research-methodology-hub

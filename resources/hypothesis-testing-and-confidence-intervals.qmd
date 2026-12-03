@@ -69,7 +69,7 @@ ci_lower <- p_hat - z_star * se_prop
 ci_upper <- p_hat + z_star * se_prop
 ```
 
-# Two Questions Sampling Theory Can Answer
+## Two Questions Sampling Theory Can Answer
 
 The previous ressource on [Sampling and Statistical Inference](sampling-and-inference.qmd) introduced some essential tools for statistical inference: sampling distributions, standard error, and the Central Limit Theorem. In this resource we look on how we can use these tools to quantify the uncertainty associate with the estimates we produce when doing statistical inference.
 
@@ -81,9 +81,9 @@ There are two types of questions that arise naturally whenever we work with samp
 
 Both questions rest on exactly the same foundation: under fairly general conditions, the CLT guarantees that our sample statistic is approximately normally distributed around the true population parameter, with spread equal to the standard error. This fact helps us to conduct hypothesis tests and compute confidence intervals.
 
-# Hypothesis Testing
+## Hypothesis Testing
 
-## The Logic
+### The Logic
 
 Hypothesis testing is a formal procedure for deciding whether observed data are consistent with a specific claim about the population.
 
@@ -92,7 +92,7 @@ In this context, the claim we want to evaluate is called the **null hypothesis**
 The key question is: *if $H_0$ were true, how likely would we be to observe a result at least as extreme as what we actually observed?*. 
 This probability is the **p-value**. A small p-value means our observed data would be very unusual under $H_0$ — which we can take as evidence against $H_0$. If, on the other hand, we have a high p-value that means that the data we observe was very likely when the $H_0$ would be true - so it is treated as evidence against rejecting $H_0$.
 
-## A Worked Example: Customer Satisfaction
+### A Worked Example: Customer Satisfaction
 
 A company claims its product achieves an average customer satisfaction of 8.0 out of 10. 
 To test whether this claim is plausible, you survey 100 randomly selected customers and find:
@@ -196,7 +196,7 @@ ggplot(df_curve, aes(x = x, y = y)) +
   theme(panel.grid.minor = element_blank())
 ```
 
-## The Decision Rule
+### The Decision Rule
 
 Before seeing the data, researchers choose a **significance level** $\alpha$ — typically 0.05 — as the threshold for rejecting $H_0$. If $p\text{-value} \leq \alpha$, we reject $H_0$. If $p\text{-value} > \alpha$, we fail to reject $H_0$ (we do not "accept" it — absence of evidence is not evidence of absence).
 
@@ -296,7 +296,7 @@ knitr::kable(power_table)
 
 The table confirms the intuition from @fig-power: a stricter $\alpha$ (0.01 instead of 0.05) reduces false positives but cuts power nearly in half. The choice of $\alpha$ is therefore not a mechanical decision — it reflects a deliberate judgement about which type of error is more costly in your specific context. And the common value of $\alpha=0.05$ is exactly that: a more or less deliberate choice that has become a convention.
 
-# Understanding p-values
+## Understanding p-values
 
 The p-value is one of the most commonly misunderstood quantities in statistics. Getting it right matters.
 
@@ -357,9 +357,9 @@ At MA/PhD level, two further issues deserve attention.
 **The multiple comparisons problem.** If you test 20 hypotheses at α = 0.05, you expect about one false rejection by chance alone. Corrections such as Bonferroni or Benjamini–Hochberg control the family-wise error rate or false discovery rate when testing many hypotheses simultaneously.
 :::
 
-# Confidence Intervals
+## Confidence Intervals
 
-## The Logic
+### The Logic
 
 A **confidence interval** (CI) is a range of plausible values for the population parameter, constructed from the sample data. Rather than committing to a single point estimate, a CI gives a plausible range for the true value.
 By doing so, it also communicates the *precision* of our estimate: larger CI indicate greater uncertainty and vice versa.
@@ -368,7 +368,7 @@ A 95% confidence interval is constructed so that **if we repeated the sampling p
 
 This is subtler than it sounds — and easy to get wrong (see below).
 
-## Constructing a Confidence Interval
+### Constructing a Confidence Interval
 
 For large samples, the CLT guarantees that our estimator is approximately normally distributed. A 95% CI for a mean is:
 
@@ -376,7 +376,7 @@ $$\bar{x} \pm z^* \cdot SE$$
 
 where $z^* = 1.96$ is the 97.5th percentile of the standard normal (so that 95% of the distribution lies between $-1.96$ and $+1.96$), and $SE = s/\sqrt{n}$.^[There are also other ways to construct a CI, which do not rely on the assumption of normally distributed estimators. But their treatment is beyond the scope of this resource.]
 
-## Example: Ball Pit
+### Example: Ball Pit
 
 Returning to our ball pit: we draw 100 balls and find that 68 are white ($\hat{p} = 0.68$). We now want to construct a 95% CI for the true proportion of white balls.
 
@@ -443,7 +443,7 @@ binom.test(x = 68, n = 100, conf.level = 0.95)
 Bootstrap CIs are particularly valuable when your statistic is not a mean or proportion (e.g., a median, a correlation, or a regression coefficient in a small sample) and the CLT approximation is unreliable.
 :::
 
-## The Correct Interpretation
+### The Correct Interpretation
 
 You will often here a statement similar to "there is a 95% probability that the true proportion lies in [`r round(ci_lower, 3)`, `r round(ci_upper, 3)`]". 
 This is **wrong**! The true proportion is a fixed (though unknown) number — it is either in the interval or it isn't. Probability does not apply to a fixed value.
@@ -500,7 +500,7 @@ ggplot(ci_results, aes(y = trial, x = p_hat, color = covers)) +
   theme(legend.position = "bottom", panel.grid.minor = element_blank())
 ```
 
-## The Effect of Sample Size on CI Width
+### The Effect of Sample Size on CI Width
 
 Wider CIs reflect more uncertainty. Narrower CIs reflect more precision. 
 @fig-ci-width shows: as the standard error shrinks with larger $n$, so does the CI width.
@@ -531,7 +531,7 @@ ggplot(ci_width_df, aes(x = n, y = width)) +
   theme(panel.grid.minor = element_blank())
 ```
 
-# The Connection Between Hypothesis Tests and Confidence Intervals
+## The Connection Between Hypothesis Tests and Confidence Intervals
 
 Hypothesis tests and confidence intervals are two sides of the same coin. For a two-sided test at significance level $\alpha$:
 
@@ -564,7 +564,7 @@ The equivalence between tests and CIs holds exactly only when both use the same 
 - Bayesian **credible intervals** look similar to CIs but have a different meaning: a 95% Bayesian credible interval *does* contain the true value with 95% posterior probability, given the prior. This is closer to how most people intuitively interpret CIs — but requires specifying a prior distribution.
 :::
 
-# Common Misconceptions Summarised
+## Common Misconceptions Summarised
 
 | Misconception | Correct statement |
 |---|---|
@@ -591,4 +591,4 @@ solutions.
 
 ---
 
-# Comments and questions
+## Comments and questions

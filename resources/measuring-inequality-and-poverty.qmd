@@ -37,7 +37,7 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/measuring-inequality-and-poverty
 ---
 
-# Introduction
+## Introduction
 
 Average measures such as GDP or GNI per capita say nothing about how a total is
 divided. Consider two economies of ten people each. In the first, everyone earns
@@ -99,9 +99,9 @@ wealth figures are estimates built from partial sources. Always state which of
 the two you are measuring.
 :::
 
-# Inequality Measures
+## Inequality Measures
 
-## The Lorenz curve and the Gini coefficient
+### The Lorenz curve and the Gini coefficient
 
 The **Lorenz curve** plots the cumulative share of total income (vertical axis)
 against the cumulative share of the population, ranked from poorest to richest
@@ -192,7 +192,7 @@ refer to the same variable, the same unit (household vs. individual), and the
 same point in the tax-and-transfer chain (pre- vs. post-redistribution).
 :::
 
-## Top and bottom shares
+### Top and bottom shares
 
 Share measures sidestep the aggregation problem by reporting parts of the
 distribution directly: the share of total income or wealth held by the top 10%,
@@ -210,7 +210,7 @@ wealth data.
 **Misses:** everything outside the reported segment; and they say nothing about
 inequality *within* the top 10% or the bottom 40%.
 
-## The Palma ratio
+### The Palma ratio
 
 The **Palma ratio** is the income share of the top 10% divided by that of the
 bottom 40%. Its motivation is an empirical regularity: across countries and over
@@ -227,7 +227,7 @@ measurement error in the middle; simple to interpret ("the top tenth receives
 **Misses:** inequality within the top and bottom groups; and it relies on the
 stability of the middle share, which may not hold everywhere.
 
-## Application: income and wealth concentration compared
+### Application: income and wealth concentration compared
 
 The [World Inequality Database](https://wid.world/) publishes top shares for
 both income and wealth on a common basis, which lets us compare the two
@@ -294,9 +294,9 @@ inequality systematically understates economic inequality, and does so in the
 same direction everywhere. The choice between the two measures is not a matter
 of convenience.
 
-# Poverty Measures
+## Poverty Measures
 
-## Absolute poverty lines
+### Absolute poverty lines
 
 An absolute poverty line fixes a consumption threshold and counts the people
 below it. The World Bank currently maintains three international lines, all in
@@ -322,7 +322,7 @@ are built from national consumption baskets that may not resemble what poor
 households actually buy; and World Bank estimates frequently diverge
 substantially from national poverty statistics [e.g. @reddy2010].
 
-## The Multidimensional Poverty Index
+### The Multidimensional Poverty Index
 
 The MPI treats poverty as deprivation across several dimensions rather than a
 shortfall of income. It uses ten indicators in three dimensions:
@@ -349,7 +349,7 @@ judgement calls; it needs detailed household survey data, so coverage is
 patchier and less frequent; and it is less comparable across very different
 contexts than a monetary line.
 
-## Application: global poverty over time
+### Application: global poverty over time
 
 The figure below uses World Bank Poverty and Inequality Platform data as
 processed and documented by [Our World in Data](https://ourworldindata.org/).
@@ -433,7 +433,7 @@ line. Both will be true. That is the point — and it is why the choice of
 threshold has to be argued for rather than inherited.
 :::
 
-# Summary
+## Summary
 
 - **Inequality** measures describe the whole distribution; **poverty** measures
   describe its bottom. They can move in opposite directions.
@@ -450,7 +450,7 @@ threshold has to be argued for rather than inherited.
 - Every number here rests on a normative choice. Report the choice, and where
   possible report results under more than one.
 
-# References {.unnumbered}
+## References {.unnumbered}
 
 ::: {#refs}
 :::

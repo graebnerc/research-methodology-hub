@@ -50,15 +50,15 @@ library(ggpubr)
 This page is a reference companion to [Essentials of Probability Theory for Statistics](probability-theory-essentials.qmd), which introduces the core concepts of random variables, probability distributions, the normal distribution, and expected values. Read that page first if you are new to probability theory.
 :::
 
-# Why Go Beyond the Normal Distribution?
+## Why Go Beyond the Normal Distribution?
 
 The normal distribution is a fundamental tool in statistics — but it is far from the only one. Many phenomena encountered in empirical research follow other patterns, and using an inappropriate distribution leads to misleading analyses.
 
 This page gives you a reference overview of the most common probability distributions you will encounter, when each is appropriate, and how to work with them in R. The guidance on choosing the right distribution connects directly to the research design principles that run throughout the other pages in the [statistics recap track](../tracks/statistics-recap.qmd).
 
-# Discrete Distributions
+## Discrete Distributions
 
-## Binomial Distribution
+### Binomial Distribution
 
 The binomial distribution models the **number of successes in a fixed number of independent trials**, each with the same probability of success.
 
@@ -76,7 +76,7 @@ The binomial distribution models the **number of successes in a fixed number of 
 
 > **Example**: If 30% of customers typically purchase after viewing a product demo, and you show demos to 50 customers, the binomial distribution tells you the probability of getting exactly 12, 15, or 20 purchases.
 
-## Poisson Distribution
+### Poisson Distribution
 
 The Poisson distribution models the **number of events occurring in a fixed interval** when events happen independently at a constant average rate.
 
@@ -93,9 +93,9 @@ The Poisson distribution models the **number of events occurring in a fixed inte
 
 > **Example**: If your website averages 3 crashes per month, the Poisson distribution helps you calculate the probability of experiencing 0, 1, 2, or 5 crashes in a given month.
 
-# Continuous Distributions
+## Continuous Distributions
 
-## Uniform Distribution
+### Uniform Distribution
 
 The uniform distribution assigns **equal probability to all values within a specified range**, representing complete uncertainty within known bounds.
 
@@ -108,7 +108,7 @@ The uniform distribution assigns **equal probability to all values within a spec
 
 > **Example**: If project completion time could be anywhere between 30 and 50 days with no particular preference, the uniform distribution represents this complete uncertainty within the known bounds.
 
-## Exponential Distribution
+### Exponential Distribution
 
 The exponential distribution models the **time between events in a Poisson process**, or the duration until something happens.
 
@@ -125,7 +125,7 @@ The exponential distribution models the **time between events in a Poisson proce
 
 > **Example**: If customers arrive at your service desk following a Poisson process, the exponential distribution models how long you will wait between consecutive arrivals.
 
-## Beta Distribution
+### Beta Distribution
 
 The beta distribution is highly flexible and bounded between 0 and 1, making it ideal for **modeling proportions and percentages**.
 
@@ -144,7 +144,7 @@ The beta distribution is highly flexible and bounded between 0 and 1, making it 
 
 > **Example**: When modeling the proportion of budget different departments might receive, the beta distribution can represent various scenarios from equal allocation to highly skewed distributions.
 
-## Gamma Distribution
+### Gamma Distribution
 
 The gamma distribution models **positive continuous values** and includes the exponential distribution as a special case. It is particularly useful for modeling sums of exponential random variables.
 
@@ -161,7 +161,7 @@ The gamma distribution models **positive continuous values** and includes the ex
 
 > **Example**: Total project time when the project consists of several independent phases, each following an exponential distribution, results in a gamma distribution.
 
-# Visual Overview {#fig-distributions}
+## Visual Overview {#fig-distributions}
 
 ```{r}
 #| label: fig-distributions
@@ -304,7 +304,7 @@ annotate_figure(
 )
 ```
 
-# R Functions Reference {#tbl-distributions}
+## R Functions Reference {#tbl-distributions}
 
 : Overview of probability distributions and their R functions {#tbl-distributions}
 
@@ -326,7 +326,7 @@ Three things are worth noting about this table:
 
 3. **Parameter names in R sometimes differ from mathematical notation**: For instance, where we write $\mu$ for the mean mathematically, R uses the more explicit `mean` parameter. The binomial distribution uses `size` instead of $n$ for the number of trials.
 
-# Choosing the Right Distribution
+## Choosing the Right Distribution
 
 Selecting appropriate distributions depends on several factors:
 

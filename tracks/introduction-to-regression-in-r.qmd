@@ -34,7 +34,7 @@ citation:
   url: https://euf-methodology-hub.netlify.app/tracks/introduction-to-regression-in-r
 ---
 
-# Who This Track Is For
+## Who This Track Is For
 
 This track is for BA students who have encountered the idea of regression in a statistics or methods course and now want to implement it in R. It assumes you can read a scatterplot, have some intuition about what a "line of best fit" does, and have worked through the basic R programming resources (or have equivalent experience).
 
@@ -49,33 +49,33 @@ The track covers *linear regression for BA-level students*. For extensions into 
 
 ---
 
-# Core Sequence
+## Core Sequence
 
-## 1. Logarithms
+### 1. Logarithms
 
 [Logarithms: A Gentle Introduction](../resources/logarithms-introduction.qmd)
 
 Why logarithms appear so often in regression models, how to work with them in R, and how to interpret coefficients when variables are log-transformed. A short conceptual page that pays dividends in every regression you run.
 
-## 2. Linear Regression in R
+### 2. Linear Regression in R
 
 [Linear Regression in R](../resources/linear-regression-r.qmd)
 
 Fit a bivariate and multiple regression with `lm()`, interpret coefficients and R², understand what omitted variable bias means in practice, and apply log and quadratic transformations. The methodological core of this track.
 
-## 3. Regression Diagnostics
+### 3. Regression Diagnostics
 
 [Regression Residuals and Model Diagnostics](../resources/regression-residuals-diagnostics.qmd)
 
 Learn what the four standard diagnostic plots are checking, how to spot problems (non-linearity, heteroskedasticity, outliers), and what to do about them. A model that has not been diagnosed is a model that should not be trusted.
 
-## 4. Logs and Other Functional Forms
+### 4. Logs and Other Functional Forms
 
 [Logs and Other Functional Forms in Regression](../resources/logs-and-functional-forms-in-regression.qmd)
 
 Why variables are logged in the first place, how to read the coefficients of level–level, log–level, level–log and log–log models, and how to settle the choice by estimating a model, reading its residuals and re-specifying one step at a time. Quadratic terms and other functional forms follow the same logic.
 
-## 5. Categorical Variables and Interactions
+### 5. Categorical Variables and Interactions
 
 [Categorical Variables and Interaction Terms in Regression](../resources/multiple-regression-categorical-interactions.qmd)
 
@@ -83,7 +83,7 @@ Extend your regression toolkit to handle binary and multi-category predictors: h
 
 ---
 
-# Related Resources
+## Related Resources
 
 ::: {#related-regression-resources}
 :::

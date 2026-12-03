@@ -56,11 +56,11 @@ library(tidyr)
 library(ggpubr)
 ```
 
-# Introduction: A Bridge to Inference
+## Introduction: A Bridge to Inference
 
 Before we can understand how to make inferences from samples to populations, we need to establish some fundamental terminology and understand why this process is both necessary and challenging. This page builds on [Descriptive Statistics](descriptive-statistics.qmd) and [Essentials of Probability Theory](probability-theory-essentials.qmd) to make the leap from describing data we have collected to drawing conclusions about data we have not — or cannot — collect.
 
-## Essential Terminology
+### Essential Terminology
 
 **A population** is the complete collection of all individuals, objects, or measurements that are of interest to us in a particular study. The **population size** is denoted by $N$. A **population parameter** is any statistical property of the population we want to know — the true mean, proportion, or standard deviation.
 
@@ -76,9 +76,9 @@ A **standard error** is the standard deviation of a sampling distribution. It me
 
 The act of using sample statistics to draw conclusions about population parameters is called **statistical inference**.
 
-# A Motivating Example: The Ball Pit
+## A Motivating Example: The Ball Pit
 
-## Setting Up the Problem
+### Setting Up the Problem
 
 Imagine you have bought a ball pit for a children's party. The seller tells you it contains **5,000 balls** — a mix of grey and white. You want to know: what proportion of the balls are white?
 
@@ -91,7 +91,7 @@ Here are the most important terms we will use in the upcoming discussion:
 - **Sample**: 50 balls drawn at random ($n = 50$)
 - **Point estimate**: the proportion of white balls in our sample $\hat{p}$
 
-## Many Samples — Many Estimates
+### Many Samples — Many Estimates
 
 Now suppose we draw 50 balls and find that 32 are white. Our estimate is $\hat{p} = 32/50 = 0.64$, or 64%. Does this mean exactly 64% of all 5,000 balls are white? Almost certainly not. This is a useful guess, but it is subject to **sampling variation** — if we put the balls back and drew another 50, we would almost certainly get a different number.
 
@@ -151,7 +151,7 @@ ggplot(three_samples, aes(x = color, y = proportion, fill = color)) +
 
 Each sample gives a different estimate. This is not a problem with our sampling — it is an inevitable consequence of random sampling. It is called **sample variation**, and the central goal of inferential statistics is to quantify and account for it.
 
-## Why Sampling?
+### Why Sampling?
 
 In our ball pit example, random sampling was a convenient option. In reality, there is often no other option to study certain phenomena differently. Among the many reasons for this, the following stand out:
 
@@ -163,7 +163,7 @@ In our ball pit example, random sampling was a convenient option. In reality, th
 
 - **Dynamic populations**: most populations change constantly. By the time you finish studying everyone, the composition may have shifted.
 
-## Sampling Methods
+### Sampling Methods
 
 The way we select our sample affects how well we can generalize to the population. The most important distinction is between methods that are *random* and those that are not.
 
@@ -177,7 +177,7 @@ The way we select our sample affects how well we can generalize to the populatio
 
 In many cases, random sampling is the best option. But there are also argument for stratified or systematic sampling in some well defined context. But no matter what: these alternatives must be very well justified, because there is an important key principle to be kept in mind: **no statistical technique can fully correct for a biased sampling method.** The foundation of good inference is a representative sample.
 
-# Monte Carlo Simulations: Studying Sample Variation Systematically
+## Monte Carlo Simulations: Studying Sample Variation Systematically
 
 In reality, we draw **one** sample from a population whose true parameters we do not know. How can we understand the properties of sampling variation — how large it is, what determines it — if we only have one sample? The honest answer is: we can't!^[Well, this is not fully correct. There are tools such as re-sampling that are useful in this context, but they go beyond the scope of this tutorial.] But there is an excellent alternative: **Monte Carlo simulations** (MCS).
 
@@ -307,7 +307,7 @@ The practical implication is crucial: **bias and precision require different rem
 This asymmetry explains why statisticians are so insistent on random sampling: even a massive convenience sample (panel D) will consistently estimate the wrong value.
 
 
-# Sampling Distributions
+## Sampling Distributions
 
 What we studied in the Monte Carlo simulation — the distribution of estimates across many repeated samples — is called the **sampling distribution** of the estimator.
 
@@ -377,7 +377,7 @@ ggarrange(
 ```
 
 
-# Standard Error: Measuring Estimation Precision
+## Standard Error: Measuring Estimation Precision
 
 The **standard error** (SE) of a point estimate is the standard deviation of its sampling distribution. It measures how much our estimate typically varies from sample to sample.
 
@@ -426,7 +426,7 @@ ggplot(se_results, aes(x = n)) +
   theme(panel.grid.minor = element_blank())
 ```
 
-# The Central Limit Theorem
+## The Central Limit Theorem
 
 The **Central Limit Theorem (CLT)** is perhaps the most important result in statistics. It states that:
 
@@ -489,7 +489,7 @@ This becomes clear from @fig-clt. The CLT is why we can use normal distribution 
 **When does "large enough" apply?** A common rule of thumb is $n \geq 30$ for means. For proportions, the condition $np \geq 10$ and $n(1-p) \geq 10$ is often used. These are guidelines, not strict thresholds, and the cautionary examples below show the CLT can fail for certain types of statistics.
 :::
 
-# The Law of Large Numbers
+## The Law of Large Numbers
 
 The **Law of Large Numbers**, which is visualized in @fig-lln, states that -- if certain conditions are met -- an increase in sample size comes with a convergence of sample statistics to the true population parameter. This is not just intuition — it is a mathematical guarantee that is incredibly important for statistical practice.
 
@@ -533,7 +533,7 @@ ggplot(paths, aes(x = n, y = running_prop, group = path)) +
 
 But one important implication of the LLN is easy to misunderstand: the convergence does _not_ mean that individual samples get less variable as $n$ grows. Each new ball drawn is just as random as the first. What changes is that the *running average* is computed over an increasingly large number of draws, so random fluctuations average out. For us this means that even with a very large sample, there is no guarantee that our estimate is close to the true parameter -- but it is much more likely if compared to a smaller sample.
 
-# Common Misconceptions
+## Common Misconceptions
 
 **"A larger sample is always better."** This of course depense on what you mean by 'better', but there is certainly a point of diminishing returns. While larger samples always improve the precision of your estimator, the improvement from $n = 100$ to $n = 200$ is much larger than from $n = 1900$ to $n = 2000$. In practice, doubling the precision of an estimate requires quadrupling the sample size — not always worth the cost.
 
@@ -583,4 +583,4 @@ ggplot(max_results, aes(x = max_est)) +
 
 ---
 
-# Comments and questions
+## Comments and questions

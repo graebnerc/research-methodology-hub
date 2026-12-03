@@ -44,7 +44,7 @@ This exercise accompanies the [Causal Reasoning with DAGs](reasoning-with-dags.q
 
 ---
 
-# Setup
+## Setup
 
 ```{r}
 #| label: setup
@@ -78,7 +78,7 @@ cps <- raw |>
 
 ---
 
-# Task 1: Explore the Raw Gap
+## Task 1: Explore the Raw Gap
 
 Summarise median and mean hourly wages by gender. Then produce a density plot of log wages by gender.
 
@@ -100,7 +100,7 @@ Summarise median and mean hourly wages by gender. Then produce a density plot of
 
 ---
 
-# Task 2: The Three-Model Progression
+## Task 2: The Three-Model Progression
 
 Fit the following three models with `log(wage)` as the outcome:
 
@@ -130,7 +130,7 @@ Display them in a single table:
 
 ---
 
-# Task 3: Causal Reasoning about Occupation
+## Task 3: Causal Reasoning about Occupation
 
 **3a.** Is occupation a **confounder**, a **mediator**, or a **collider** in the relationship between gender and wages? Justify your answer by checking each definition: does occupation affect wages? Is it affected by gender?
 
@@ -166,7 +166,7 @@ Interpret both results. Why does the adjustment set differ across the two questi
 
 ---
 
-# Task 4: Write an Analytical Narrative
+## Task 4: Write an Analytical Narrative
 
 Write a coherent paragraph for each of the three models. For each, state: (i) what the coefficient on `female` estimates, (ii) the key assumption required to interpret it causally, and (iii) why that assumption may or may not hold.
 
@@ -176,7 +176,7 @@ Use a `{.callout-important}` block to flag the key caveat about Model 3.
 
 ---
 
-# Bonus: Alternative Causal Setting
+## Bonus: Alternative Causal Setting
 
 Consider a firm analysing whether **advertising spend** causes higher **sales revenue**.
 

@@ -40,7 +40,7 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/scientific-explanation-deductive-nomological-model
 ---
 
-# Introduction
+## Introduction
 
 We expect scientific knowledge to play a special role — to be more reliable than guesswork, to help us guard against pseudo-science on one side and corrosive scepticism on the other. But what exactly makes an *explanation* scientific rather than just a story we find satisfying?
 
@@ -48,7 +48,7 @@ One influential answer is the **deductive-nomological (DN) model**. It says that
 
 This page builds directly on the logic resources — especially [Propositional Logic](propositional-logic-operators-truth-tables-syllogisms.qmd) and [Evaluating Arguments](evaluating-arguments-validity-soundness-fallacies.qmd).
 
-# From Everyday Explanation to a Model
+## From Everyday Explanation to a Model
 
 Consider a simple explanation:
 
@@ -64,7 +64,7 @@ Written as an argument, this is just **modus ponens**:
 
 The DN model takes this structure and gives its parts names.
 
-# The Deductive-Nomological Model
+## The Deductive-Nomological Model
 
 The DN model represents an explanation as:
 
@@ -83,7 +83,7 @@ The name decodes the idea exactly:
 
 Together **L and C are the explanans** (the explaining part) and **E is the explanandum** (the part explained).
 
-# One Structure, Three Uses
+## One Structure, Three Uses
 
 A striking feature of the DN model is that **explanation, prediction and design all share the same structure** — they differ only in which element is given and which is sought.
 
@@ -95,7 +95,7 @@ A striking feature of the DN model is that **explanation, prediction and design 
 
 This is why the same model that *explains* why the water evaporated also lets us *predict* that a pot heated to 120 °C will evaporate, and helps us *design* a process to make water evaporate.
 
-# Why the Model is Useful
+## Why the Model is Useful
 
 The DN model's main payoff is **critical examination**. By forcing an explanation into explicit L, C and E, it lets you interrogate each part separately:
 
@@ -109,7 +109,7 @@ The model thereby:
 - facilitates a **stringent, critical examination** of scientific statements;
 - and supports the **systematic comparison** of competing diagnoses or design proposals in terms of their underlying assumptions about conditions and mechanisms.
 
-## A social-science example
+### A social-science example
 
 Bob Marley sang, *"A hungry mob is an angry mob."* Read as a (probabilistic) law hypothesis — *the greater the deprivation, the higher the potential for escalation* — it slots straight into the DN model:
 
@@ -131,19 +131,19 @@ Take the claim *"Our current economic system is unsustainable because it relies 
 The DN model (associated with Hempel and Oppenheim) is the *starting* point of the modern debate on explanation, not its conclusion. Well-known difficulties include the **asymmetry problem** (a flagpole's height explains its shadow's length, but not vice versa, though the deduction runs both ways), the **relevance problem** (irrelevant true premises can yield a valid DN "explanation"), and the difficulty of accommodating **statistical** and **mechanistic** explanations. These motivated later accounts — the inductive-statistical model, causal-mechanical and unificationist approaches, and contemporary work on causal and mechanistic explanation. Treat the DN model as a clarifying scaffold whose very failures map the questions the field still works on.
 :::
 
-# Summary
+## Summary
 
 - The **deductive-nomological model** explains a phenomenon by deducing it from general **laws (L)** and **initial conditions (C)**; the deduced outcome is the **explanandum (E)**.
 - A DN explanation has the logical form of **modus ponens**; L and C are the **explanans**, E the **explanandum**.
 - **Explanation, prediction and design** share one structure, differing only in what is given and what is sought.
 - The model's chief value is **critical examination**: C and E are empirically testable, while L is the law hypothesis that most needs scrutiny.
 
-# What to Read Next
+## What to Read Next
 
 - [Theories, Models and the Hypothetico-Deductive Method](theories-models-hypothetico-deductive-method.qmd) — how the DN model connects to the practice of testing hypotheses.
 - [Evaluating Arguments: Validity, Soundness and Fallacies](evaluating-arguments-validity-soundness-fallacies.qmd) — the logical foundations the DN model rests on.
 
-# Further Reading
+## Further Reading
 
 - Hempel, C. G., & Oppenheim, P. (1948). "Studies in the Logic of Explanation." *Philosophy of Science*, 15(2), 135–175.
 - Woodward, J. (2003). *Making Things Happen: A Theory of Causal Explanation*. Oxford University Press.

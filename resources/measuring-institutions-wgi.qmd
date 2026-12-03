@@ -37,7 +37,7 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/measuring-institutions-wgi
 ---
 
-# Introduction
+## Introduction
 
 How do you measure something as abstract as "institutions"? The outcomes of
 institutional arrangements are observable enough — growth rates, protests,
@@ -96,9 +96,9 @@ wdi_cached <- function(indicators, file, ...) {
 }
 ```
 
-# The WGI Framework
+## The WGI Framework
 
-## The six dimensions
+### The six dimensions
 
 The WGI report institutional quality along six dimensions, which the World Bank
 groups into three pairs:
@@ -114,7 +114,7 @@ groups into three pairs:
 
 : The six WGI dimensions and their abbreviations {#tbl-wgi-dimensions}
 
-## How the scores are built
+### How the scores are built
 
 None of these dimensions is measured directly. Each is a **composite** built
 from dozens of underlying sources, of four broad kinds:
@@ -161,9 +161,9 @@ interval around them, which is a problem for any use that rewards or penalises
 countries for movements in their rank.
 :::
 
-# Whose Governance? The Theory Behind the Index
+## Whose Governance? The Theory Behind the Index
 
-## Two traditions in institutional economics
+### Two traditions in institutional economics
 
 To see what the WGI commit to, it helps to have two contrasting accounts of
 what institutions *are* in view. Both are live traditions in economics, and
@@ -192,7 +192,7 @@ built on NIE premises will score highly a state that enforces contracts
 cheaply; a measure built on OIE premises would want to know who wrote the
 contracts.
 
-## Exercise: mapping the dimensions
+### Exercise: mapping the dimensions
 
 ::: {.callout-tip}
 ## Exercise
@@ -232,7 +232,7 @@ appropriate, and, he argues, not the set that today's rich countries actually
 used while they were developing.
 :::
 
-## What the index encodes, and what it omits
+### What the index encodes, and what it omits
 
 The exercise above makes four commitments visible:
 
@@ -258,9 +258,9 @@ None of this makes the WGI useless. It makes them an indicator *of something in
 particular*, and the methods-section question is whether that something is what
 your research question is about.
 
-# Getting the Data into R
+## Getting the Data into R
 
-## Downloading the estimates
+### Downloading the estimates
 
 The WGI live in their own World Bank database (source `3`), not in the World
 Development Indicators. That means the `WDI()` function will not find them —
@@ -353,7 +353,7 @@ scores that are already composites compounds the aggregation problem rather
 than solving it. For actual work, report the dimension your argument is about.
 :::
 
-## Working with the uncertainty measures
+### Working with the uncertainty measures
 
 The estimate is only half of what the WGI publish. Each score comes with a
 standard error (`.SE`), and each percentile rank with the bounds of a 90%
@@ -366,9 +366,9 @@ WGI in your own work, download the `.SE` series alongside `.EST` — the downloa
 function above needs only a different suffix — and check whether the
 differences you want to interpret survive their confidence intervals.
 
-# Exploring the Indicators
+## Exploring the Indicators
 
-## Trends over time
+### Trends over time
 
 ```{r}
 #| label: fig-wgi-trends
@@ -397,7 +397,7 @@ wgi |>
   theme(legend.position = "bottom")
 ```
 
-## How much independent information do six dimensions carry?
+### How much independent information do six dimensions carry?
 
 @tbl-wgi-correlation reports the correlations between the six dimensions across
 countries, using each country's average over the whole period.
@@ -438,7 +438,7 @@ conceptually, four of them are close to interchangeable empirically, which is
 the statistical version of @langbeinKnack2010's argument and a good reason not
 to put two of them on the right-hand side of the same regression.
 
-## Between countries versus within countries
+### Between countries versus within countries
 
 A correlation computed on country means answers a **between-country** question:
 do countries that score well on one dimension score well on the others? A
@@ -527,9 +527,9 @@ the measurement error is largest relative to the signal, so more of what you
 are modelling may be noise. Each design comes with costs.
 :::
 
-# Governance and Development Outcomes
+## Governance and Development Outcomes
 
-## The bivariate picture
+### The bivariate picture
 
 The empirical claim that made institutional quality a central variable in
 development economics is that good institutions cause growth
@@ -596,7 +596,7 @@ countries. That weakness is itself informative: an index built around contract
 enforcement and regulatory predictability has no particular reason to track
 distribution, and it does not.
 
-## What the correlation cannot tell you
+### What the correlation cannot tell you
 
 @fig-governance-outcomes is consistent with at least four stories. But the 
 info from the figure is, unfortunately, unable to distinguishes them:
@@ -622,7 +622,7 @@ design assumes, and
 [Panel Data and Fixed Effects in R](panel-data-fixed-effects.qmd) for the most
 common way of exploiting within-country variation.
 
-# How the WGI Are Used
+## How the WGI Are Used
 
 Knowing where these numbers end up is part of knowing what they are.
 
@@ -650,7 +650,7 @@ are wide, rank movements are frequently not statistically distinguishable from
 zero, which makes them poor targets — and, as @arndtOman2006 note, creates an
 incentive to manage perceptions rather than institutions.
 
-# Summary
+## Summary
 
 - The WGI report six dimensions of governance, each a composite of dozens of
   expert, firm, and household assessments aggregated by an Unobserved
@@ -671,7 +671,7 @@ incentive to manage perceptions rather than institutions.
 - Use the uncertainty measures the WGI publish. A difference smaller than its
   confidence interval is not a finding.
 
-# Further Reading
+## Further Reading
 
 - @kaufmannKraayMastruzzi2011 — the authors' own account of the methodology and
   their reply to the main criticisms. Start here; it is more candid about the
@@ -686,7 +686,7 @@ incentive to manage perceptions rather than institutions.
 - @hodgson2006 — what an institution is, from the OIE side.
 - @north1990 — the founding statement of the NIE position.
 
-# References {.unnumbered}
+## References {.unnumbered}
 
 ::: {#refs}
 :::

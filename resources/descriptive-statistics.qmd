@@ -56,7 +56,7 @@ library(ggpubr)
 library(knitr)
 ```
 
-# Descriptive Statistics — An Overview
+## Descriptive Statistics — An Overview
 
 Descriptive statistics help us understand and summarize the key characteristics of our dataset. Think of them as a set of tools that allow us to paint a clear picture of what our data looks like without getting lost in the individual data points. Just as a painter might capture the essence of a landscape rather than documenting every blade of grass, descriptive statistics capture the essential features of our data.
 
@@ -68,7 +68,7 @@ To this end we can use a variety of measures, which are often grouped into the f
 
 We go through these categories one by one below.
 
-# Measures of Centrality
+## Measures of Centrality
 
 Measures of central tendency tell us where the "center" of our data lies. The left panel in @fig-stats illustrates the following measures using a synthetic salary dataset.
 
@@ -207,7 +207,7 @@ final_plot <- annotate_figure(
 print(final_plot)
 ```
 
-# Measures of Dispersion
+## Measures of Dispersion
 
 While measures of central tendency tell us where our data is centered, measures of dispersion tell us how spread out our data is (see the right panel in @fig-stats). Two datasets can have the same mean but very different patterns of spread.
 
@@ -264,7 +264,7 @@ quarterly_summary <- quarterly_data |>
   )
 ```
 
-# Measures of Association
+## Measures of Association
 
 When we have two variables, we often want to understand whether they move together or independently.
 
@@ -292,7 +292,7 @@ cor_pearson <- cor(advertising_spend, sales_revenue, method = "pearson")
 cor_spearman <- cor(advertising_spend, sales_revenue, method = "spearman")
 ```
 
-## Correlation Matrices
+### Correlation Matrices
 
 When working with multiple variables simultaneously, correlation matrices show the correlation between every pair of variables in your dataset. The diagonal always contains 1s (every variable is perfectly correlated with itself) and the matrix is symmetric.
 
@@ -362,7 +362,7 @@ correlation_matrix |>
   labs(title = "Business Metrics Correlation Matrix")
 ```
 
-## Regression
+### Regression
 
 While often associated with predictive modeling, regression also serves as a powerful descriptive tool. Think of regression as drawing the "best-fit line" through scattered data points — a mathematical equation that summarizes the relationship between variables.
 
@@ -426,7 +426,7 @@ ggplot(marketing_data, aes(x = advertising_spend, y = sales_revenue)) +
   theme(plot.title = element_text(face = "bold"), plot.subtitle = element_text(face = "italic"))
 ```
 
-# A Note on Visualizing Data
+## A Note on Visualizing Data
 
 The power of descriptive statistics is greatly enhanced when combined with appropriate visualizations. Charts and graphs can reveal patterns that numbers alone might hide.
 
@@ -501,4 +501,4 @@ For further guidance on creating effective data visualizations in R and ggplot2,
 
 ---
 
-# Comments and questions
+## Comments and questions

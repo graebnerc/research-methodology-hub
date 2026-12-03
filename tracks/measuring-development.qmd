@@ -39,7 +39,7 @@ citation:
   url: https://euf-methodology-hub.netlify.app/tracks/measuring-development
 ---
 
-# Who This Track Is For
+## Who This Track Is For
 
 This track is for students who need to turn a contested concept into numbers —
 and to defend the way they did it. It uses **development** as its running
@@ -71,9 +71,9 @@ By the end of this track you will be able to:
 
 ---
 
-# Core Sequence
+## Core Sequence
 
-## 1. The Theory-Ladenness of Observation
+### 1. The Theory-Ladenness of Observation
 
 [The Theory-Ladenness of Observation](../resources/theory-ladenness-of-observation.qmd)
 
@@ -84,7 +84,7 @@ conceptions of development — output, health, equity, and sustainability — wi
 the output and sustainability rankings coming out close to inverted. Start here:
 the rest of the track is much less useful without it.
 
-## 2. Accessing Development Data in R
+### 2. Accessing Development Data in R
 
 [Accessing Development Data in R](../resources/accessing-development-data-in-r.qmd)
 
@@ -94,7 +94,7 @@ committed alongside your code. Covers the traps that cost the most time:
 silently retired indicator codes, regional aggregates masquerading as countries,
 and joining sources on country names instead of ISO-3 codes.
 
-## 3. Income, Output, and Complexity Indicators
+### 3. Income, Output, and Complexity Indicators
 
 [Income, Output, and Complexity Indicators](../resources/income-output-and-complexity-indicators.qmd)
 
@@ -104,7 +104,7 @@ economically informative. Then the Economic Complexity Index as a measure of
 productive capabilities rather than income flows — including a test of whether
 its relationship with income is really just resource wealth in disguise.
 
-## 4. Measuring Inequality and Poverty
+### 4. Measuring Inequality and Poverty
 
 [Measuring Inequality and Poverty](../resources/measuring-inequality-and-poverty.qmd)
 
@@ -116,7 +116,7 @@ not comparable. The second half turns to poverty lines and the Multidimensional
 Poverty Index, and to the live dispute over what the global poverty trend
 actually shows.
 
-## 5. Human Development and Social Indicators
+### 5. Human Development and Social Indicators
 
 [Human Development and Social Indicators](../resources/human-development-and-social-indicators.qmd)
 
@@ -125,7 +125,7 @@ substitutability between health, education, and income; how the GDI and GII
 differ from each other and from the HDI; and why a directly measured indicator
 is usually sharper than a composite for an actual research question.
 
-## 6. Measuring Institutions with the Worldwide Governance Indicators
+### 6. Measuring Institutions with the Worldwide Governance Indicators
 
 [Measuring Institutions with the Worldwide Governance Indicators](../resources/measuring-institutions-wgi.qmd)
 
@@ -140,7 +140,7 @@ for the governance–income correlation.
 
 ---
 
-# How to Use This Track
+## How to Use This Track
 
 **If you are writing an empirical paper**, read page 1 before choosing your
 variables, then page 2, then whichever of pages 3–6 covers your indicators.
@@ -156,7 +156,7 @@ hours the first time you need cross-country data.
 
 ---
 
-# Going Further
+## Going Further
 
 Measurement is where empirical work starts, not where it ends. Once you have
 defensible variables:
@@ -171,7 +171,7 @@ defensible variables:
 
 ---
 
-# Related Resources
+## Related Resources
 
 ::: {#related-measurement-resources}
 :::

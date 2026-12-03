@@ -37,7 +37,7 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/accessing-development-data-in-r
 ---
 
-# Introduction
+## Introduction
 
 Most empirical work on cross-country development starts with the same task:
 getting the numbers onto your machine in a usable shape. This page covers that
@@ -68,7 +68,7 @@ library(ggplot2)
 library(kableExtra)
 ```
 
-# The World Bank: the `WDI` Package
+## The World Bank: the `WDI` Package
 
 The World Development Indicators (WDI) database is the single most useful
 starting point for cross-country work. It holds roughly 1,500 indicators for
@@ -76,7 +76,7 @@ over 200 economies, in many cases back to 1960. The `WDI` package queries its
 API directly, which means your script documents exactly which data it used —
 a substantial improvement over a folder of undated spreadsheets.
 
-## Finding an indicator code
+### Finding an indicator code
 
 Every series has a code such as `NY.GDP.PCAP.PP.CD`. The codes are structured
 (`NY` = national accounts, `SP` = population, `SE` = education, `SH` = health,
@@ -121,7 +121,7 @@ stopifnot(all(names(indicators) %in% names(raw_data)))
 ```
 :::
 
-## Downloading
+### Downloading
 
 `WDI()` takes a named vector of indicator codes, which lets you rename the
 columns to something readable in the same step:
@@ -151,7 +151,7 @@ Two arguments are worth knowing:
   `longitude` and `latitude`. The `region` column is the cleanest way to drop
   aggregates, and the `income` column is useful for grouping countries in plots.
 
-# Caching: Downloading Once, Not Every Render
+## Caching: Downloading Once, Not Every Render
 
 If you put a raw `WDI()` call in a Quarto document, the World Bank API is
 contacted every single time the document renders. This is slow, it fails
@@ -241,7 +241,7 @@ stops the code from re-running, while the cache file pins the data the code
 ran on.
 :::
 
-# Countries Are Not the Only Rows
+## Countries Are Not the Only Rows
 
 With `country = "all"`, the World Bank returns roughly 265 rows per year, but
 there are not 265 countries. The extract also contains regional aggregates
@@ -263,7 +263,7 @@ c(all_rows      = nrow(literacy),
   n_countries   = n_distinct(literacy_countries$country))
 ```
 
-## Putting it together
+### Putting it together
 
 A typical preparation pipeline averages over a few years to fill survey gaps,
 drops rows with missing values, and derives the variable of interest:
@@ -308,12 +308,12 @@ near-universal literacy is assumed. **Missing data in cross-country work is
 rarely missing at random**, and the set of countries you end up analysing is
 itself a result worth reporting.
 
-# Beyond the World Bank
+## Beyond the World Bank
 
 The World Bank does not have everything, and for several important indicators it
 is not the best source. Four others cover most of what you will need.
 
-## UNDP Human Development Reports
+### UNDP Human Development Reports
 
 The place to get the HDI and its relatives (GDI, GII, MPI, and the
 inequality-adjusted IHDI). Data come as an Excel statistical annex from the
@@ -335,7 +335,7 @@ The `select(-starts_with("..."))` drops the unnamed spacer columns that Excel
 exports produce. Always print the result and compare it against the spreadsheet
 before going further.
 
-## WID.world — the World Inequality Database
+### WID.world — the World Inequality Database
 
 The reference source for top income and wealth shares, built from tax records
 rather than household surveys. It reaches much further up the distribution than
@@ -343,7 +343,7 @@ survey-based measures, which is exactly where survey data are weakest. Export
 your selection from the [WID data portal](https://wid.world/data/) as Excel and
 read it in. There is also an `wid` R package maintained by the project.
 
-## Our World in Data
+### Our World in Data
 
 OWID republishes data from many sources — the World Bank, UN agencies, academic
 projects — in a consistently tidy long format, with thorough documentation of
@@ -352,7 +352,7 @@ has a "Download" tab giving a clean CSV plus a README describing provenance.
 When the primary source is awkwardly formatted, the OWID version often saves an
 hour.
 
-## Atlas of Economic Complexity
+### Atlas of Economic Complexity
 
 The Harvard Growth Lab's [Atlas](https://atlas.hks.harvard.edu/data-downloads)
 publishes the Economic Complexity Index, product-level trade data, and growth
@@ -360,7 +360,7 @@ projections. The [Observatory of Economic Complexity](https://oec.world/) offers
 a similar database with a different aggregation methodology — worth knowing,
 since ECI values are not identical across the two.
 
-## A note on joining sources
+### A note on joining sources
 
 Combining sources means matching country identifiers, and country names are a
 notoriously bad key: "Korea, Rep.", "South Korea", "Republic of Korea", and
@@ -381,7 +381,7 @@ countrycode::countrycode(
 read rather than suppressed — they are usually either aggregates that should be
 dropped or genuine countries that need a manual fix.
 
-# Summary
+## Summary
 
 - Look up codes with `WDIsearch()` or on the World Bank portal, and **verify that
   requested columns actually returned** — retired codes fail silently.

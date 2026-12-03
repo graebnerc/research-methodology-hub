@@ -33,7 +33,7 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/experiments-in-r
 ---
 
-# Video lecture {.unnumbered}
+## Video lecture {.unnumbered}
 
 ```{=html}
 <div class="embed-container">
@@ -41,7 +41,7 @@ citation:
 </div>
 ```
 
-# Introduction
+## Introduction
 
 In this tutorial we will learn how to analyze data obtained from experiments. We will
 complement the theoretical treatment by also introducing some additional, practically relevant
@@ -100,11 +100,11 @@ Since the commands are basically the same for all tools, we discuss these steps
 more extensively in the beginning when dealing with t-tests, and only provide
 example code later on.
 
-# The data used
+## The data used
 
 As usual, it is a good idea to start with looking at the data sets, such that you know what the data looks like:
 
-## The between leadership study
+### The between leadership study
 
 Results of an experiment where the treatment group has received leadership training, and the control group did not. Both groups participated in an exercise where their performance was assessed.
 
@@ -118,7 +118,7 @@ summary(leadership_study_between) |>
   kable()
 ```
 
-## The within leadership study
+### The within leadership study
 
 The effectiveness of a leadership training was assessed by testing the performance of a group before and after the training.
 
@@ -132,7 +132,7 @@ summary(leadership_study_within) |>
   kable()
 ```
 
-## The communication study
+### The communication study
 
 An experiment where employees communicated only by one of three possible ways
 (face_to_face, via video calls or via email) and then their work satisfaction was
@@ -148,7 +148,7 @@ summary(communication_study) |>
   kable()
 ```
 
-## The factorial study
+### The factorial study
 
 Novice and expert employees received either critical or positive feedback.
 Afterwards, their performance improvement was assessed.
@@ -175,7 +175,7 @@ summary(factorial_study) |>
 
 ---
 
-# Part 2: Simple Experiments - t-tests
+## Part 2: Simple Experiments - t-tests
 
 Assume we are asking the following research question:
 
@@ -183,7 +183,7 @@ Assume we are asking the following research question:
 
 One way to tackle this question is to compare a treatment group, which has received a leadership training, to a control group, which has not received such training. If the groups are otherwise similar, then this setting should help us to identify the causal effect of the leadership training.
 
-## Descriptive statistics
+### Descriptive statistics
 
 For this task, we will use the first data set.
 Let us first compute the standard statistics:
@@ -254,7 +254,7 @@ ggplot(
 
 
 
-## Assumption Checking
+### Assumption Checking
 
 In the following we want to compare the means across independent groups.
 To this end, we may use a t-test.
@@ -307,7 +307,7 @@ car::leveneTest(team_performance ~ group, data = leadership_study_between)
 
 Again, the $p$-value is much larger than $0.05$, so we can safely continue with the standard t-test.
 
-## Independent t-test
+### Independent t-test
 
 The standard independent t-test is the common tool to compare means between two groups when we have continuous data and want to test if there's a statistically significant difference.
 
@@ -324,7 +324,7 @@ The very small $p$-value indicates that the difference of
 `r round(t_test_result$estimate[1] - t_test_result$estimate[2], 2)`
 is highly significant!
 
-## Effect Size Calculation
+### Effect Size Calculation
 
 The previous result tells us that the difference in
 means between the groups appears to be about
@@ -350,7 +350,7 @@ print(cohens_d)
 The key value here is Cohen's d of `r round(cohens_d$Cohens_d, 2)`!
 This suggests a large and practically meaningful effect!
 
-## Paired t-test Example
+### Paired t-test Example
 
 Next, we might want to look at our research question from a slightly different angle.
 Rather than the between-subject design from above, we now take a *within-subject* view:
@@ -398,7 +398,7 @@ print(cohens_d_within_b)
 
 ---
 
-# Part 3: Multi-Group Experiments - ANOVA
+## Part 3: Multi-Group Experiments - ANOVA
 
 Let us now turn to the following research question:
 
@@ -407,7 +407,7 @@ Let us now turn to the following research question:
 Note that this time we not only compare one group to another as in the previous section, but we need to compare three groups with each other as we have three different communication methods.
 Therefore, we cannot use simple t-tests, but need to use an ANOVA.
 
-## Descriptive statistics
+### Descriptive statistics
 
 But first, let us again look at the data:
 
@@ -468,7 +468,7 @@ ggplot(
 
 
 
-## ANOVA Assumptions
+### ANOVA Assumptions
 
 ANOVA is more robust than t-tests but still requires certain conditions to be met for valid results.
 In fact, we are testing the same assumptions as in the t-test case:
@@ -500,7 +500,7 @@ car::leveneTest(satisfaction_score ~ communication_method, data = communication_
 
 Again, the Null cannot be rejected and we can continue with the ANOVA as planned.
 
-## One-Way ANOVA
+### One-Way ANOVA
 
 Since we compare three groups we do not use t-tests but an ANOVA.
 
@@ -526,7 +526,7 @@ anova(lm_model)
 - This means that at least one communication method produces significantly different satisfaction scores than the others
 - But the result does not tell us which specific methods differ from each other (need post-hoc tests, see below)
 
-## Detour: categorical variables in Regression
+### Detour: categorical variables in Regression
 
 When you add a categorical variable as a predictor to your regression, R automatically creates dummy variables for categorical predictors. The first level alphabetically becomes the reference group:
 
@@ -541,7 +541,7 @@ Since 'email' comes first alphabetically, it is the reference group.
 - **communication_methodface_to_face** = difference between face_to_face and email
 - **communication_methodvideo_call** = difference between video_call and email
 
-### Detour: When to Use `lm()` vs `aov()`
+#### Detour: When to Use `lm()` vs `aov()`
 
 As shown above, both approaches give identical results.
 Still, they offer different perspectives:
@@ -573,7 +573,7 @@ In the example, we now control for individual differences in task completion tim
 :::
 
 
-## Effect Size for ANOVA
+### Effect Size for ANOVA
 
 $\eta^2$ tells us what proportion of the total variance in the dependent variable is explained by the independent variable:
 
@@ -594,7 +594,7 @@ $\eta=$ `r round(eta_squared$Eta2, 2)` means communication method explains
 `r round(eta_squared$Eta2, 2)*100`
 % of the variance of satisfaction scores.
 
-## Post-Hoc Comparisons
+### Post-Hoc Comparisons
 
 The ANOVA tells us there's a difference somewhere among the groups, but not which specific groups differ.
 This is why we need post-hoc tests:
@@ -626,7 +626,7 @@ But there are no significant differences between video calls and face-to-face ($
 
 Thus, both face-to-face and video call communication methods produce significantly higher satisfaction scores than email, but face-to-face and video call don't differ significantly from each other.
 
-# Part 4: Factorial Designs
+## Part 4: Factorial Designs
 
 For this last part we consider the following research question:
 
@@ -671,7 +671,7 @@ ggplot(
 ```
 
 
-## Two-Way ANOVA - Checking assumptions
+### Two-Way ANOVA - Checking assumptions
 
 The factorial design allows us to consider interaction effects among factors.
 But to detect such interaction, we must use a two-way ANOVA!
@@ -756,7 +756,7 @@ factorial_model_robust <- car::Anova(factorial_model, type = "III")
 
 
 
-## Two-Way ANOVA: Interpretation
+### Two-Way ANOVA: Interpretation
 
 Let us now inspect the results of the two-way ANOVA.
 We will pay particular attention to the following aspects:
@@ -777,11 +777,11 @@ From this output we see that all three effects (both main effects and the intera
 - The combination of these factors doesn't create any synergistic effects
 - The observed differences in your sample means are likely due to random variation rather than true population differences
 
-# Part 5: Power Analysis and Sample Size Planning
+## Part 5: Power Analysis and Sample Size Planning
 
 Statistical power is the probability of detecting an effect when it truly exists.
 
-## General aspects of power analysis
+### General aspects of power analysis
 
 Remember the **components of power analysis:**
 
@@ -810,7 +810,7 @@ For the
 - What power level do you want? (typically 0.8 or 0.9)
 - What alpha level will you use? (typically 0.05)
 
-## t-Tests
+### t-Tests
 
 Assume we want to plan a new leadership training study.
 We want to detect a medium effect ($d = 0.5$) with 80% power.
@@ -846,7 +846,7 @@ kable(power_results)
 
 
 
-## ANOVA
+### ANOVA
 
 Assume we are planning a communication study with 3 groups and we want to
 detect a medium effect (f = 0.25) with 80% power.
@@ -860,9 +860,9 @@ print(sample_size_anova)
 
 Aside from that it works the same way as above!
 
-# Summary and Key Takeaways
+## Summary and Key Takeaways
 
-## Key take-aways
+### Key take-aways
 1. **Data exploration** is crucial before statistical testing
 2. **Assumption checking** ensures valid results and guides method selection
 3. **Effect sizes** provide practical significance context beyond p-values
@@ -872,14 +872,14 @@ Aside from that it works the same way as above!
 7. **Post-hoc tests** control for multiple comparisons when making pairwise comparisons
 8. **Factorial designs** allow detection of interactions between factors
 
-## Key decisions to be made
+### Key decisions to be made
 - **Assumptions violated**: Choose appropriate alternatives (Welch's tests, transformations, non-parametric)
 - **Multiple groups**: ANOVA preferred over multiple t-tests
 - **Factorial designs**: Allow testing of interactions between factors but requires two-way ANOVA
 - **Effect size interpretation**: Always consider practical alongside statistical significance
 - **Post-hoc testing**: Required when ANOVA is significant to identify which groups differ
 
-## Practice
+### Practice
 
 This tutorial is accompanied by a practice exercise: analyze data from an experiment where employees were randomly assigned to three work environments (open office, private office, flexible workspace) to assess their effect on creativity scores.
 

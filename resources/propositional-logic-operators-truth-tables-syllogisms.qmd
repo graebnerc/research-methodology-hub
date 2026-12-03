@@ -40,13 +40,13 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/propositional-logic-operators-truth-tables-syllogisms
 ---
 
-# Introduction
+## Introduction
 
 Once you can reconstruct an argument into premises and a conclusion (see [Constructing and Reconstructing Arguments](constructing-and-reconstructing-arguments.qmd)), the next step is to analyse its *form*. **Propositional logic** is the study of how the meaning of logical operators — words like *not*, *and*, *or*, and *if … then* — determines the truth conditions of compound statements, and which patterns of inference are reliable.
 
 The payoff is practical: a small set of symbols and tables lets you see at a glance whether a piece of reasoning is built on a valid pattern or a tempting imitation of one.
 
-# Notation: Writing Logic
+## Notation: Writing Logic
 
 A few conventions make reasoning easier to handle:
 
@@ -67,9 +67,9 @@ becomes, with `r` = "it rains" and `w` = "the street is wet":
 > P2: r
 > ∴ w
 
-# The Basic Logical Operators
+## The Basic Logical Operators
 
-## Negation (¬)
+### Negation (¬)
 
 `¬p` ("not p") reverses the truth value of `p`.
 
@@ -78,15 +78,15 @@ becomes, with `r` = "it rains" and `w` = "the street is wet":
 
 For `¬p` to be true, `p` must be false; for `¬p` to be false, `p` must be true.
 
-## Conjunction (∧)
+### Conjunction (∧)
 
 `p ∧ q` ("p and q") is true only when **both** `p` and `q` are true. Order does not matter: `p ∧ q ≡ q ∧ p`.
 
-## Disjunction (∨)
+### Disjunction (∨)
 
 `p ∨ q` ("p or q") is true when **at least one** of `p`, `q` is true. (This is the *inclusive* or — it is also true when both hold.) Order does not matter: `p ∨ q ≡ q ∨ p`.
 
-## The conditional (→)
+### The conditional (→)
 
 `p → q` ("if p, then q") links a condition `p` to a consequence `q`. Unlike the others, **order matters**: `p → q` is not the same as `q → p`.
 
@@ -95,7 +95,7 @@ The conditional has one feature that surprises newcomers:
 - If `p` is true, then `p → q` takes the truth value of `q`.
 - If `p` is **false**, then `p → q` is **true by definition** (the promise was never triggered, so it cannot have been broken).
 
-# Truth Tables
+## Truth Tables
 
 A truth table lists every combination of truth values for the components and gives the resulting value of the compound statement.
 
@@ -126,14 +126,14 @@ A truth table lists every combination of truth values for the components and giv
 
 The only way to make `p → q` false is to have a true condition `p` with a false consequence `q` — the second row.
 
-# Logical Truths: Contradictions and Tautologies
+## Logical Truths: Contradictions and Tautologies
 
 Two compound statements are worth memorising because their truth value never depends on the facts:
 
 - `p ∧ ¬p` is a **contradiction** — always false. (For a conjunction to be true we need both parts true, but `p` and `¬p` can never both be true.) *Example: "g is green and g is not green."*
 - `p ∨ ¬p` is a **tautology** — always true. (For a disjunction we need at least one part true, and exactly one of `p`, `¬p` always is.) *Example: "the door is open or it is not open."*
 
-# Common Syllogisms
+## Common Syllogisms
 
 A **syllogism** is a valid deductive argument with (typically) two premises and a conclusion. If the premises are true and the syllogism is valid, the conclusion *must* be true. Four patterns recur constantly.
 
@@ -169,7 +169,7 @@ A **syllogism** is a valid deductive argument with (typically) two premises and 
 >
 > *I eat soup today or I eat salad today. I do not eat soup today. ∴ I eat salad today.*
 
-# Two Tempting Fallacies
+## Two Tempting Fallacies
 
 Two invalid patterns *look* like modus ponens and modus tollens but are not valid. Watch for them.
 
@@ -191,18 +191,18 @@ Using "If it rains, the street is wet":
 Propositional logic is the floor, not the ceiling. It treats statements as indivisible atoms; **predicate (first-order) logic** adds quantifiers ("for all", "there exists") and lets you reason about relationships *within* statements, which is needed for most genuinely scientific generalisations. The valid argument forms above also reappear as *rules of inference* in formal proof systems. If you work with formal models, the connection between truth tables and **logical validity** (a conclusion is valid iff there is no row in which all premises are true and the conclusion false) is worth internalising.
 :::
 
-# Summary
+## Summary
 
 - The operators **¬, ∧, ∨, →** combine statements; their **truth tables** define exactly when the compound is true.
 - `p ∧ ¬p` is always false (**contradiction**); `p ∨ ¬p` is always true (**tautology**).
 - **Modus ponens, modus tollens, hypothetical** and **disjunctive** syllogisms are valid patterns.
 - The **fallacy of the converse** and the **fallacy of the inverse** imitate the valid conditional patterns but are invalid.
 
-# What to Read Next
+## What to Read Next
 
 - [Evaluating Arguments: Validity, Soundness and Fallacies](evaluating-arguments-validity-soundness-fallacies.qmd) — moving from form to a full evaluation of whether an argument is *good*.
 
-# Further Reading
+## Further Reading
 
 - Gensler, H. J. (2010). *Introduction to Logic* (2nd ed.). Routledge.
 - Hurley, P. J. (2000). *A Concise Introduction to Logic* (7th ed.). Wadsworth.

@@ -34,19 +34,19 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/panel-data-fixed-effects
 ---
 
-# Introduction
+## Introduction
 
 Cross-sectional regression can tell us that richer countries are happier than poorer ones. But this comparison confounds income with every other stable characteristic that distinguishes rich countries from poor ones — culture, institutions, history, geography. **Panel data** — observations on the same units at multiple points in time — allow us to separate these stable background differences from the variation we actually care about.
 
 **Fixed effects (FE) estimation** exploits the within-unit variation: when a country's income rises above its own historical average, does its happiness rise too? By asking this question for each unit separately and averaging, FE eliminates all stable unit-level characteristics as potential confounders — observed or unobserved.
 
-## Research question
+### Research question
 
 > *Does rising income make countries happier — and what would it take to interpret that relationship causally?*
 
 This question has a clear cross-sectional answer (yes, richer countries are happier) but a much less clear within-country answer — the Easterlin paradox. Panel methods let us be precise about which comparison we are making.
 
-## Data and packages
+### Data and packages
 
 We use a country-level panel merging three sources: the World Happiness Report, World Bank WDI, and SWIID.
 
@@ -83,9 +83,9 @@ glimpse(dat)
 | `gini_disp` | SWIID 9.2 | Disposable income Gini coefficient |
 | `unemployment` | World Bank WDI | Unemployment rate (% of labour force) |
 
-# Exploring the Data
+## Exploring the Data
 
-## Panel structure
+### Panel structure
 
 ```{r}
 #| label: panel-structure
@@ -103,7 +103,7 @@ dat |>
 
 The panel is **unbalanced** — not every country appears in every year. This is typical for survey-based cross-country data and causes no problems for fixed effects estimation.
 
-## The cross-sectional pattern
+### The cross-sectional pattern
 
 ```{r}
 #| label: fig-cross-section
@@ -131,7 +131,7 @@ dat |>
 
 The cross-sectional correlation is strong. But is this evidence that income *causes* happiness?
 
-## Within-country trends: the Easterlin challenge
+### Within-country trends: the Easterlin challenge
 
 ```{r}
 #| label: fig-within-trends
@@ -163,9 +163,9 @@ dat |>
 
 China's GDP per capita roughly quadrupled over this period. Its happiness score rose only modestly. The United States had strong aggregate growth — yet happiness has trended flat or downward. This is the Easterlin paradox in real data.
 
-# The Model Progression
+## The Model Progression
 
-## Step 0 — Pooled OLS: the naive baseline
+### Step 0 — Pooled OLS: the naive baseline
 
 Pooled OLS ignores panel structure entirely:
 
@@ -177,7 +177,7 @@ m0 <- feols(happiness ~ log(GDP_pc), data = dat)
 
 The large positive coefficient reflects the strong cross-sectional pattern — but it conflates between-country differences (richer country = happier country) with within-country change (rising income → rising happiness).
 
-## Why pooled OLS is biased
+### Why pooled OLS is biased
 
 The pooled OLS error $\epsilon_{it}$ has two components:
 
@@ -188,7 +188,7 @@ $$\epsilon_{it} = \eta_i + v_{it}$$
 
 If $\eta_i$ correlates with $\log(\text{GDP}_{it})$ — which it clearly does, since institutional quality produces both high income and high happiness — pooled OLS is biased. This is omitted variable bias with an unobservable variable.
 
-## Step 1 — Country fixed effects
+### Step 1 — Country fixed effects
 
 Country FE eliminates $\eta_i$ by subtracting each country's time-mean from every variable:
 
@@ -210,7 +210,7 @@ m1 <- feols(happiness ~ log(GDP_pc) | country,
 `vcov = ~country` clusters standard errors at the country level. For panel data, clustering at the unit level is standard practice — it accounts for the serial correlation of errors within units.
 :::
 
-## Step 2 — Two-way fixed effects
+### Step 2 — Two-way fixed effects
 
 Country FE removes stable country differences. But what about shocks that hit all countries in the same year — a global recession, a pandemic? **Two-way FE** adds a year fixed effect:
 
@@ -226,7 +226,7 @@ m2 <- feols(happiness ~ log(GDP_pc) | country + year,
             data = dat)
 ```
 
-## Visualising the within-transformation
+### Visualising the within-transformation
 
 To build intuition, let us manually demean data for selected countries:
 
@@ -269,7 +269,7 @@ p_raw + p_demeaned
 
 The between-country slope (dashed, left) is steep. The within-country slope (right) is flatter — in some countries barely positive.
 
-## Side-by-side progression
+### Side-by-side progression
 
 ```{r}
 #| label: tbl-progression
@@ -299,9 +299,9 @@ b_m2 <- round(coef(m2)[["log(GDP_pc)"]], 2)
 - **Country FE → Two-way FE:** The coefficient increases further to `r b_m2`. Year FE removes global shocks that simultaneously raised incomes and happiness everywhere; after removing those, the within-country signal is stronger.
 - **Within-R²:** income explains a meaningful but modest share of within-country happiness variation — happiness has many determinants beyond income.
 
-# Causal Interpretation
+## Causal Interpretation
 
-## What FE controls for
+### What FE controls for
 
 Country FE already controls for all time-invariant country characteristics: stable institutions, culture, geography, social trust, historical development path. Year FE controls for global shocks in a given year.
 
@@ -315,7 +315,7 @@ m3 <- feols(happiness ~ log(GDP_pc) + gini_disp + unemployment | country + year,
             vcov = ~country, data = dat)
 ```
 
-## What FE cannot fix
+### What FE cannot fix
 
 ::: {.callout-important}
 ## Limits of fixed effects
@@ -328,7 +328,7 @@ FE eliminates time-invariant confounders. It does **not** solve:
 The FE estimate should be understood as: *"When a country's income rises above its own historical average, controlling for global year shocks, does its happiness tend to rise?"* — not as a clean causal effect.
 :::
 
-# Reporting Panel Results
+## Reporting Panel Results
 
 **Five rules for panel regression tables:**
 
@@ -367,7 +367,7 @@ modelsummary(
 ) |> autofit()
 ```
 
-# Summary
+## Summary
 
 - **Panel data** tracks N units × T periods; within-unit variation is what fixed effects exploits
 - **Pooled OLS** conflates between- and within-unit variation and is biased when stable unit characteristics correlate with the predictor
@@ -376,7 +376,7 @@ modelsummary(
 - **Cluster standard errors** at the unit level to account for serial correlation
 - **Within-R²** is the correct fit statistic; overall R² is inflated by the fixed effects themselves
 
-# Further Reading
+## Further Reading
 
 - Békés, G. & Kézdi, G. (2021). *Data Analysis for Business, Economics, and Policy*. Ch. 24. [gabors-data-analysis.com](https://gabors-data-analysis.com)
 - Huntington-Klein, N. (2022). *The Effect*. Ch. 16 (Fixed Effects). [theeffectbook.net](https://theeffectbook.net)

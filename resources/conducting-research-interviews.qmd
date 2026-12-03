@@ -41,11 +41,11 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/conducting-research-interviews
 ---
 
-# Introduction
+## Introduction
 
 Interviews are one of the most widely used — and most underestimated — qualitative methods. Done well, they give access to knowledge and experience that no survey or dataset can reach. Done badly, they produce hours of recordings that say very little. This page walks through the practical workflow of a research interview: who to talk to, how to select them, how much structure to impose, and how to ask questions that actually elicit insight.
 
-# What Interviews Are Good For
+## What Interviews Are Good For
 
 There is a tendency to "underestimate" qualitative methods, including interviews. But interviews offer **unique insights** through:
 
@@ -55,7 +55,7 @@ There is a tendency to "underestimate" qualitative methods, including interviews
 
 These strengths map onto the qualitative paradigm discussed in [Qualitative vs Quantitative Research](qualitative-vs-quantitative-research.qmd): depth over breadth, meaning over measurement.
 
-# Whom to Interview
+## Whom to Interview
 
 Two broad types of interviewee serve different purposes, and **which you choose depends on your research question**.
 
@@ -73,7 +73,7 @@ Two broad types of interviewee serve different purposes, and **which you choose 
 - best when **exploring scarcely researched** objects and phenomena;
 - *examples:* specialised researchers, pioneers in a field.
 
-# Sampling Your Interviewees
+## Sampling Your Interviewees
 
 Unlike quantitative studies, interviewees (cases) are **not chosen randomly** but **selected carefully** given the research question. Weigh four kinds of consideration:
 
@@ -82,7 +82,7 @@ Unlike quantitative studies, interviewees (cases) are **not chosen randomly** bu
 - **Practical:** who is willing and available? How much time and money do you have?
 - **Ethical:** does the interviewee make themselves vulnerable? Are there power dynamics in play?
 
-# Forms of Interview
+## Forms of Interview
 
 Interviews vary in their **degree of standardisation and structure**, along a spectrum:
 
@@ -93,13 +93,13 @@ Interviews vary in their **degree of standardisation and structure**, along a sp
 
 More structure buys comparability across interviews; more openness buys the freedom to follow the unexpected. The right point on the spectrum follows from your question and how much you already know.
 
-# The Interview Workflow
+## The Interview Workflow
 
 A research interview runs through five stages:
 
 > **Planning → Pretest → Data collection → Transcription → Analysis**
 
-## Planning: the interview guide
+### Planning: the interview guide
 
 The **interview guide** is the core of your interview. It is a catalogue of questions that:
 
@@ -110,11 +110,11 @@ The **interview guide** is the core of your interview. It is a catalogue of ques
 
 Crucially, a good guide forms the **nexus between theory and empirics** for your research question: it is **grounded in theory**, so that the answers you collect can speak to the concepts you care about.
 
-## Pretest and data collection
+### Pretest and data collection
 
 **Pretest** the guide before going live to catch confusing or unproductive questions, then move to **data collection**. Allow the guide to evolve slightly as you learn what works.
 
-## How to ask good questions
+### How to ask good questions
 
 Beyond content, there are **rhetorical** considerations:
 
@@ -136,7 +136,7 @@ Data collection is only the middle of the pipeline. **Transcription** turns reco
 At thesis level the analysis stage deserves a method named in advance — e.g. **qualitative content analysis** (Mayring), **thematic analysis** (Braun & Clarke), or **grounded theory** coding — each with different assumptions about how codes relate to theory (deductive, inductive or iterative). Consider **reflexivity** explicitly: your positionality shapes what interviewees tell you and how you interpret it. And treat the **ethics** of consent, anonymisation, data protection and the power asymmetry between researcher and participant as part of the method, not paperwork — especially when interviewees are made vulnerable by speaking to you.
 :::
 
-# Summary
+## Summary
 
 - Interviews generate unique, inductive, experience-near knowledge and adapt flexibly to context.
 - Choose **insiders** to access participants' perspectives, **experts** for factual knowledge in under-researched areas — driven by the research question.
@@ -144,12 +144,12 @@ At thesis level the analysis stage deserves a method named in advance — e.g. *
 - Pick a point on the **structured–unstructured spectrum**, and build a **theory-grounded interview guide** distinguishing main from follow-up questions.
 - Ask **open, short questions**, listen, allow pauses, watch for red flags, and plan transcription and analysis from the start.
 
-# What to Read Next
+## What to Read Next
 
 - [Qualitative vs Quantitative Research](qualitative-vs-quantitative-research.qmd) — where interviews sit in the methodological landscape.
 - [Case Study Research Design](case-study-research-design.qmd) — a design that frequently uses interviews as one source among several.
 
-# Further Reading
+## Further Reading
 
 - Kvale, S., & Brinkmann, S. (2009). *InterViews: Learning the Craft of Qualitative Research Interviewing* (2nd ed.). SAGE.
 - Mayring, P. (2014). *Qualitative Content Analysis: Theoretical Foundation, Basic Procedures and Software Solution*. [Open access](https://www.ssoar.info/ssoar/handle/document/39517).

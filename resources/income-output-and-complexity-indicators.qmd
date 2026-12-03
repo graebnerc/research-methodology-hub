@@ -36,7 +36,7 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/income-output-and-complexity-indicators
 ---
 
-# Introduction
+## Introduction
 
 This page covers the indicators that describe what an economy *produces* and
 what its residents *earn*: GDP per capita, GNI per capita, and — as a measure of
@@ -80,9 +80,9 @@ wdi_cached <- function(indicators, file, ...) {
 The `wdi_cached()` helper and the reasoning behind it are explained in
 [Accessing Development Data in R](accessing-development-data-in-r.qmd).
 
-# Gross Domestic Product
+## Gross Domestic Product
 
-## Definition
+### Definition
 
 GDP is "the market value of all final goods and services produced within a
 country in a given period" [@mankiw2024, chapter 24].^[You will sometimes
@@ -101,7 +101,7 @@ That aggregation rule has immediate consequences:
 - Only **newly produced** goods count. A new car enters GDP; the resale of a
   used one does not.
 
-## Two necessary adjustments
+### Two necessary adjustments
 
 **Real vs. nominal.** Nominal GDP values output at each year's own prices, so it
 rises when prices rise even if nothing more is produced. Real GDP holds prices
@@ -129,7 +129,7 @@ The Penn World Table is the standard alternative for long-run comparative work,
 distinguishing expenditure-side (`rgdpe`) from output-side (`rgdpo`) real GDP.
 :::
 
-## What GDP captures and misses
+### What GDP captures and misses
 
 **Captures:** the market value of final output; standardised across countries
 through the UN System of National Accounts; long time series, back to 1960 for
@@ -142,7 +142,7 @@ economy and unpaid work, and the question of whether market prices track social
 value at all. Its correlation with welfare measures is not a licence to treat it
 as one.
 
-# Gross National Income
+## Gross National Income
 
 GNI equals GDP plus net primary income from abroad: income earned by residents
 abroad, minus income earned by non-residents domestically. GDP is about where
@@ -152,7 +152,7 @@ The World Bank's Atlas method smooths exchange-rate fluctuations using a
 three-year average, and GNI per capita computed this way is the basis for the
 familiar low-, lower-middle-, upper-middle- and high-income classifications.
 
-## Application: where GDP and GNI diverge
+### Application: where GDP and GNI diverge
 
 For most countries the two are close, and the divergences are precisely the
 interesting cases.
@@ -228,9 +228,9 @@ substitutes for most purposes, but the assumption that they are interchangeable
 fails exactly where a country's integration into the world economy is unusual —
 which is often the case you are studying.
 
-# Economic Complexity
+## Economic Complexity
 
-## The idea
+### The idea
 
 Economic complexity shifts attention from how much an economy produces to *what
 it is able to produce*. The underlying claim is that development consists in
@@ -267,7 +267,7 @@ data and so misses informal trade; the methodology is opaque to
 non-specialists; and it arguably embeds a bias toward manufacturing as the route
 to development.
 
-## Application: complexity, income, and the resource curse
+### Application: complexity, income, and the resource curse
 
 Complexity correlates strongly with income. But there is an obvious alternative
 route to high income — exporting valuable natural resources — which requires no
@@ -403,7 +403,7 @@ an identification strategy — see
 [Reasoning with DAGs](reasoning-with-dags.qmd).
 :::
 
-# Summary
+## Summary
 
 - **GDP** measures the market value of final output produced domestically. It is
   well standardised and widely available, and it is not a welfare measure.
@@ -420,7 +420,7 @@ an identification strategy — see
   human capabilities, covered in
   [Human Development and Social Indicators](human-development-and-social-indicators.qmd).
 
-# References {.unnumbered}
+## References {.unnumbered}
 
 ::: {#refs}
 :::

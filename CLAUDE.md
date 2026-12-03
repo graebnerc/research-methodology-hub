@@ -213,23 +213,42 @@ citation:
 Single-author pages need only the single-string `author:` shown in the schema above; they are unaffected by this merge.
 
 ### Heading hierarchy
-Resource pages use a consistent three-level heading structure:
+Resource pages use a consistent three-level heading structure, starting at
+level 2:
 
 | Level | Markdown | Use |
 |-------|----------|-----|
-| 1 | `#` | Main sections (Introduction, background, exercises, etc.) |
-| 2 | `##` | Subsections within a main section |
-| 3 | `###` | Sub-subsections |
+| 1 | `#` | **Never used in the body.** Reserved for the page title, which Quarto renders from the `title:` field |
+| 2 | `##` | Main sections (Introduction, background, exercises, etc.) |
+| 3 | `###` | Subsections within a main section |
+| 4 | `####` | Sub-subsections |
 
-**Callout titles** use `##` inside the `:::` fence — this is callout syntax, not a page heading, and should never be promoted.
+**Why the body starts at `##`.** Quarto renders the `title:` field as an
+`<h1 class="title">`. A body section written as `#` therefore becomes a
+*second* `<h1>` on the page, and a page with four sections emits five of them.
+Screen readers and search engines both read the heading levels as the
+document's outline, and that outline must have exactly one top-level entry.
+Starting the body at `##` gives the page a single `<h1>` and nests every
+section beneath it.
 
-Body content always starts at level 1. Never use `##` as the first heading level in the body.
+Section numbering is unaffected: `number-depth: 3` in `_quarto.yml` numbers
+levels 2 and 3, so main sections come out as 1, 2, 3 and subsections as 1.1,
+1.2 — exactly as before. The depth counts absolute heading levels, so it must
+stay at 3 for two numbered levels; dropping it back to 2 would leave
+subsections unnumbered.
+
+**Callout titles** use `##` inside the `:::` fence — this is callout syntax, not
+a page heading, and should never be promoted or demoted. Quarto renders them as
+the callout's own header, not as an `<h2>`, so they never enter the document
+outline and they do not conflict with a `##` section heading.
+
+Body content always starts at level 2. Never use `#` in the body.
 
 ### Video lecture sections
-When a resource page has an embedded video, place it under a level-1 unnumbered heading immediately after the front matter (before the introduction):
+When a resource page has an embedded video, place it under a level-2 unnumbered heading immediately after the front matter (before the introduction):
 
 ```markdown
-# Video lecture {.unnumbered}
+## Video lecture {.unnumbered}
 ```
 
 Use this exact casing and `{.unnumbered}` to suppress the auto-numbering from `_quarto.yml`.
@@ -352,6 +371,7 @@ Netlify picks up the new `_site/` immediately. No build triggered.
 - Add a Netlify build command or suggest configuring Netlify to run `quarto render`
 - Remove `_site/` or `_freeze/` from version control
 - Suggest running `quarto render` (full) when only a single page has changed
-- Use `##` as the first heading level in the body — body sections always start at `#`
-- Use `## Video lecture` (level 2) for video sections — always use `# Video lecture {.unnumbered}`
+- Use `#` anywhere in the body — that level belongs to the page title alone, and body sections always start at `##`
+- Use `# Video lecture` (level 1) for video sections — always use `## Video lecture {.unnumbered}`
+- Lower `number-depth` below 3 — it counts absolute heading levels, and 3 is what numbers both section levels now that the body starts at `##`
 - Add `collapse="true"` to individual callouts — the global JS script collapses all callouts automatically

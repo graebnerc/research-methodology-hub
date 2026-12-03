@@ -57,7 +57,7 @@ library(purrr)
 library(ggpubr)
 ```
 
-# Why Probability Matters in Empirical Research
+## Why Probability Matters in Empirical Research
 
 Before diving into more details of statistical analyses, we need a solid foundation in probability. Think of probability as the mathematical language we use to describe uncertainty. In social science and management research, uncertainty refers to situations where we cannot know the exact outcome beforehand, even though we might understand the general patterns or factors involved.
 
@@ -65,9 +65,9 @@ Before diving into more details of statistical analyses, we need a solid foundat
 
 Why does this matter? Probability theory serves two crucial purposes. First, it provides the mathematical framework we need to generalize findings from sample data to broader populations — the foundation of inferential statistics. Second, probability gives us reasonable comparison points or benchmarks for evaluating our observed data. It helps us determine whether our findings are genuinely surprising or just normal variation we should expect.
 
-# The Basic Building Blocks: Experiments, Events, and Probability
+## The Basic Building Blocks: Experiments, Events, and Probability
 
-## Random Experiments: The Source of Uncertainty
+### Random Experiments: The Source of Uncertainty
 
 A **random experiment** is any process or activity whose outcome cannot be predicted with certainty beforehand, even when we understand the factors involved.
 
@@ -83,7 +83,7 @@ A **random experiment** is any process or activity whose outcome cannot be predi
 
 > **Example 3: Marketing Campaign.** Running an advertising campaign represents a random experiment. Though you can estimate response rates based on historical data, the actual number of conversions remains uncertain until the campaign runs.
 
-## Events: What We Care About
+### Events: What We Care About
 
 An **event** is a specific outcome or collection of outcomes from a random experiment that we are particularly interested in.
 
@@ -95,7 +95,7 @@ In the context of a product launch experiment, possible events include:
 
 Notice how events allow us to focus on specific business outcomes rather than all possible details of the experiment.
 
-## Probability: Measuring Likelihood
+### Probability: Measuring Likelihood
 
 **Probability** quantifies how likely an event is to occur. It provides a numerical scale from 0 to 1 (or 0% to 100%) where:
 
@@ -111,7 +111,7 @@ In business contexts, the concept of probability is essential when assessing ris
 > - The probability that the project breaks even within 6 months is 85%: $\mathbb{P}(BE) = 0.85$
 > - The probability that the customer satisfaction score exceeds 8 is 60%: $\mathbb{P}(CSC > 8) = 0.6$
 
-## Conditional Probability: When Context Matters
+### Conditional Probability: When Context Matters
 
 **Conditional probability** answers the question: "What's the likelihood of Event A happening, given that Event B has already occurred or is known to be true?"
 
@@ -130,7 +130,7 @@ $$\mathbb{P}(\text{High conversions}|\text{Economic recession}) = 0.15$$
 
 The conditional probabilities differ significantly from the baseline, showing how context dramatically affects business outcomes.
 
-## Short Recap
+### Short Recap
 
 These building blocks work together in every empirical analysis:
 
@@ -139,11 +139,11 @@ These building blocks work together in every empirical analysis:
 3. **Assess probabilities**: What's the likelihood of each event?
 4. **Consider conditional probabilities**: How does available information change these likelihoods?
 
-# Random Variables: Capturing Numerical Outcomes of Uncertain Processes
+## Random Variables: Capturing Numerical Outcomes of Uncertain Processes
 
 A **random variable** is a function whose value is a numerical outcome of a random experiment. Rather than dealing with abstract uncertainty, random variables give us concrete numbers we can analyze mathematically.
 
-## Why is a Random Variable Called a "Function"?
+### Why is a Random Variable Called a "Function"?
 
 A random variable is a function with a specific purpose: it maps the possible outcomes of a random experiment to numerical values. It is a systematic rule that converts whatever might happen into numbers we can analyze.
 
@@ -156,7 +156,7 @@ Consider flipping a coin twice. Four outcomes are possible: HH, HT, TH, or TT. I
 
 Notice that $X$ is a fixed rule that always gives the same output for the same input. The randomness comes from not knowing which outcome will actually occur when we flip the coins.
 
-## Examples of Random Variables
+### Examples of Random Variables
 
 > **Example 1**: Customer satisfaction surveys represent a random process where each customer's experience leads to a numerical rating — the random variable captures satisfaction levels across the customer base.
 
@@ -164,7 +164,7 @@ Notice that $X$ is a fixed rule that always gives the same output for the same i
 
 > **Example 3**: Employee attendance — a random variable counting monthly sick days captures workforce availability.
 
-## Discrete vs. Continuous Random Variables
+### Discrete vs. Continuous Random Variables
 
 **Discrete random variables** result from counting processes — they can only take specific, separated values. Customer satisfaction ratings (1, 2, ..., 10) and sick day counts (0, 1, 2, ...) are discrete.
 
@@ -172,7 +172,7 @@ Notice that $X$ is a fixed rule that always gives the same output for the same i
 
 The distinction matters because discrete and continuous variables require different visualization techniques, different probability calculations, and different statistical tests.
 
-## Using Random Variables in R
+### Using Random Variables in R
 
 The `sample()` function allows you to draw random values from a specified vector of possible outcomes, making it particularly well-suited for discrete random variables.
 
@@ -202,7 +202,7 @@ purchases <- sample(x = purchase_outcomes, size = 100, replace = TRUE, prob = pu
 
 For true continuous random variables, R provides specialized functions for different probability distributions — which we explore in the next section.
 
-# Probability Distributions: The Shape of Uncertainty
+## Probability Distributions: The Shape of Uncertainty
 
 A probability distribution describes how probability is allocated across all possible values of a random variable. It tells us not just what values are possible, but how likely each value is to occur.
 
@@ -258,7 +258,7 @@ ggplot(monthly_sales, aes(x = sales_amount)) +
   theme(panel.grid.minor = element_blank())
 ```
 
-## The Normal Distribution: Nature's Favourite Pattern
+### The Normal Distribution: Nature's Favourite Pattern
 
 The normal distribution appears remarkably often when many small, independent factors combine to influence an outcome. It is characterized by:
 
@@ -320,7 +320,7 @@ p2 <- ggplot(defect_data, aes(x = defect_rate)) +
 ggarrange(p1, p2, ncol = 2)
 ```
 
-## Parameters: The Dials That Control Distribution Shape
+### Parameters: The Dials That Control Distribution Shape
 
 Every probability distribution is governed by **parameters** — specific numbers that determine its exact shape and characteristics.
 
@@ -451,7 +451,7 @@ p2 <- ggplot(monthly_sales, aes(x = sales_revenue)) +
 ggarrange(p1, p2, ncol = 2)
 ```
 
-## Why Focus on the Normal Distribution?
+### Why Focus on the Normal Distribution?
 
 The normal distribution is used so frequently for good reasons:
 
@@ -465,7 +465,7 @@ The normal distribution is used so frequently for good reasons:
 
 Still, you should be aware that the normal distribution is sometimes used in situations where it is not the best choice and might even be misleading. For an overview of other distributions and when to use them, see [Common Probability Distributions](common-probability-distributions.qmd).
 
-## Working with the Normal Distribution in R
+### Working with the Normal Distribution in R
 
 Four functions give you everything you need for working with the normal distribution. Each takes the same basic arguments: the value(s) of interest, the `mean`, and `sd`. By default, they assume the standard normal distribution (`mean = 0, sd = 1`).
 
@@ -554,7 +554,7 @@ high_performers <- 1 - pnorm(85, mean = 75, sd = 12)
 percentile_90 <- qnorm(0.9, mean = 75, sd = 12)
 ```
 
-# Expected Values: The Long-Run Average
+## Expected Values: The Long-Run Average
 
 The **expected value** of a random variable represents the average outcome you would observe if you could repeat the underlying random process infinitely many times under identical conditions. Think of it as the "center of gravity" of a probability distribution.
 
@@ -570,13 +570,13 @@ The expected value is not a prediction of the next outcome — it is a summary o
 >
 > This means if you launched many similar products under similar conditions, you would average about €30,000 profit per launch. It does not mean any individual launch will yield exactly €30,000!
 
-## Expected Value vs. Typical Value
+### Expected Value vs. Typical Value
 
 A common misconception is confusing expected value with the most likely outcome.
 
 > When rolling a standard die, the expected value is 3.5 (calculated as $1/6 \times 1 + 1/6 \times 2 + \ldots + 1/6 \times 6 = 3.5$). However, you cannot actually roll 3.5! The expected value represents the average across many rolls, not the outcome of any single roll.
 
-## Properties of Expected Value
+### Properties of Expected Value
 
 **Linearity**: If you multiply all outcomes by a constant or add a constant, the expected value changes in the same predictable way.
 
@@ -592,15 +592,15 @@ A common misconception is confusing expected value with the most likely outcome.
 
 These properties allow you to break complex uncertain situations into manageable components and combine them systematically.
 
-# Bridging Probability and Descriptive Statistics
+## Bridging Probability and Descriptive Statistics
 
 As covered in [Descriptive Statistics](descriptive-statistics.qmd), we focus there on summarizing and understanding datasets we have already collected. Now that we have explored probability concepts, it is essential to understand how these two areas connect.
 
-## Understanding the Connection
+### Understanding the Connection
 
 When you calculate the mean of customer satisfaction scores from 100 surveyed customers, you are computing a **sample mean** using descriptive statistics. But the **expected value** of customer satisfaction represents the theoretical average you would get if you could survey all customers infinitely many times. Your sample mean serves as an *estimate* of the expected value.
 
-## Descriptive Statistics as Estimates of Probability Concepts
+### Descriptive Statistics as Estimates of Probability Concepts
 
 | Probability Concept | Descriptive Statistic | Relationship |
 |---|---|---|
@@ -612,13 +612,13 @@ When you calculate the mean of customer satisfaction scores from 100 surveyed cu
 
 Note that the estimators above are not necessarily the *best* possible estimators — how to find optimal estimators is a question of inferential statistics.
 
-## From Description to Prediction
+### From Description to Prediction
 
 Understanding these connections transforms how you think about data analysis. Descriptive statistics tell you what happened in your sample, but probability concepts help you predict what might happen in the future or with different samples.
 
 When you calculate that the average customer spends €347, you are not just describing past behavior — you are estimating a parameter that helps predict future customer behavior. When you observe that spending appears normally distributed in your sample, you are gathering evidence about the probability distribution that generates customer spending patterns.
 
-# Short Recap
+## Short Recap
 
 The fundamental concepts discussed in this page work together to create a coherent framework for understanding and analyzing uncertainty:
 
@@ -640,4 +640,4 @@ These concepts form the foundation for all advanced statistical techniques. When
 
 ---
 
-# Comments and questions
+## Comments and questions

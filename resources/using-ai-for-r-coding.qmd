@@ -43,7 +43,7 @@ its training data. It does not reason about your problem, look things up, or kno
 changed since its training cutoff. Confidence is not correctness — fluent-looking code is
 not correct code. This has direct consequences for how you should use it.
 
-# Video lecture {.unnumbered}
+## Video lecture {.unnumbered}
 
 ```{=html}
 <div class="embed-container">
@@ -60,7 +60,7 @@ not correct code. This has direct consequences for how you should use it.
 <script src="https://gist.github.com/graebnerc/5bf7f47a92afc22beb63c6fbc1d30831.js"></script>
 :::
 
-# Three modes of use
+## Three modes of use
 
 AI assistance is most effective when you choose your mode deliberately. There are three
 distinct modes, each with a different risk–gain profile.
@@ -80,7 +80,7 @@ The choice of mode is itself the skill. Modes also combine: use *thought partner
 sketch a plan, correct it yourself, then *autocomplete* fills in the code. Use *code
 reviewer* afterwards to catch what you missed.
 
-# Three failure modes
+## Three failure modes
 
 Knowing where AI typically fails protects you from the most common traps.
 
@@ -99,7 +99,7 @@ you run it.
 without diagnosing why. Each unread iteration compounds the confusion. This failure mode
 is independent of the tool you use; it is a habit failure.
 
-# The invariant habit
+## The invariant habit
 
 One habit makes AI use durable as tools change:
 
@@ -119,7 +119,7 @@ you understands.
 Skipping *inspect* and *diagnose* is vibe coding, even without that label. Everything
 else about these tools may be obsolete in two years. This habit will not be.
 
-# Using AI with Quarto
+## Using AI with Quarto
 
 AI assistants are particularly useful for three Quarto-specific tasks.
 
@@ -159,7 +159,7 @@ AI can get you to roughly 70% of a publication-ready figure. The last 30% requir
 judgment you cannot delegate.
 :::
 
-# Tools and resources
+## Tools and resources
 
 **Learning to prompt effectively**
 

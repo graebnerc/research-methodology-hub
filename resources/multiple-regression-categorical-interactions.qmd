@@ -44,7 +44,7 @@ citation:
 </div>
 ```
 
-# Introduction
+## Introduction
 
 The [Linear Regression in R](linear-regression-r.qmd) tutorial covered simple and multiple regression with continuous predictors. Most real datasets also contain **categorical variables** — gender, region, industry, educational attainment — and ignoring them means omitting potentially important predictors or misspecifying the model.
 
@@ -55,7 +55,7 @@ This tutorial covers two extensions:
 
 We use a subset of the 2014 US Current Population Survey (CPS), focusing on market research analysts. The running question is: **what determines weekly earnings, and does the age–earnings profile look the same for men and women?**
 
-## Data and packages
+### Data and packages
 
 ::: {.callout-note}
 ## Getting the data
@@ -92,9 +92,9 @@ cps <- cps_raw |>
   drop_na()
 ```
 
-# Binary Predictors
+## Binary Predictors
 
-## Adding gender to a regression
+### Adding gender to a regression
 
 The simplest categorical predictor is binary — a 0/1 indicator. Adding `female` to the wage model is straightforward:
 
@@ -111,7 +111,7 @@ modelsummary(
 )
 ```
 
-## Interpreting the binary coefficient
+### Interpreting the binary coefficient
 
 The coefficient on `female` is the estimated earnings difference between female and male analysts **of the same age, working the same hours, with the same education level**. Read it as:
 
@@ -119,7 +119,7 @@ The coefficient on `female` is the estimated earnings difference between female 
 
 A useful check: always look at what happens to the **other coefficients** when you add a new variable. If the age coefficient shifted, that is the omitted variable bias story in action — the omitted variable (`female`) was correlated with both age and earnings.
 
-## Looking at the raw gap first
+### Looking at the raw gap first
 
 Before any regression, a simple group summary anchors your interpretation:
 
@@ -140,9 +140,9 @@ cps |>
 
 The regression-adjusted gap will differ from this raw difference because the regression holds other predictors constant. Understanding the difference tells you which controls are doing the most work.
 
-# Categorical Variables with Multiple Levels
+## Categorical Variables with Multiple Levels
 
-## Beyond binary: a three-category education variable
+### Beyond binary: a three-category education variable
 
 The binary `college` variable collapses all post-secondary education into one step. The CPS `grade92` variable distinguishes bachelor's degrees from graduate degrees — a richer measure.
 
@@ -170,7 +170,7 @@ cps |>
 When a factor variable enters a regression, R automatically drops one level — the **reference category** — and estimates coefficients for all others relative to it. Here, `"No degree"` is the reference because we placed it first in `levels = c(...)`. Always set the reference category explicitly rather than relying on alphabetical order.
 :::
 
-## Fitting and interpreting the model
+### Fitting and interpreting the model
 
 ```{r}
 #| label: model-edu
@@ -194,9 +194,9 @@ grad_vs_ba <- coefs["edu_catGraduate"] - coefs["edu_catBachelor's"]
 cat("Graduate vs. bachelor's premium:", round(grad_vs_ba, 1), "USD/week\n")
 ```
 
-# Interaction Terms
+## Interaction Terms
 
-## Motivation: do slopes differ across groups?
+### Motivation: do slopes differ across groups?
 
 Models m4 and m5 assume the age–earnings profile has the same *shape* for men and women — only the *level* differs (captured by `female`). This is the **parallel slopes** assumption. But perhaps the age slope is steeper for men: if women are more likely to take career breaks, their earnings may grow more slowly with age.
 
@@ -222,7 +222,7 @@ cps |>
   theme_minimal()
 ```
 
-## Fitting the interaction
+### Fitting the interaction
 
 The `*` operator in `lm()` is shorthand: `age * female` expands to `age + female + age:female`. The `age:female` term is the interaction.
 
@@ -233,7 +233,7 @@ m6 <- lm(earnwke ~ age * female + age_sq + uhours + edu_cat, data = cps)
 modelsummary(m6, gof_omit = "AIC|BIC|Log|F|RMSE", stars = TRUE)
 ```
 
-## Interpreting the interaction coefficient
+### Interpreting the interaction coefficient
 
 The model now contains three age-related components:
 
@@ -261,9 +261,9 @@ cat("Difference (interaction coefficient):", round(b["age:female"], 2), "\n")
 Always report the **group-specific slopes** alongside (or instead of) the interaction coefficient itself. The interaction coefficient is only meaningful relative to the reference group; readers need the actual slopes to understand the substantive result.
 :::
 
-# Putting It All Together
+## Putting It All Together
 
-## A publication-ready comparison table
+### A publication-ready comparison table
 
 ```{r}
 #| label: tbl-all-models
@@ -301,7 +301,7 @@ modelsummary(
 2. **Coefficient stability:** How much does the `age` coefficient shift when gender is added in M4? Large shifts signal that the omitted variable was correlated with both age and earnings.
 3. **The interaction in M6:** Is `Age × Female` statistically significant? If so, the parallel-slopes assumption of M4 and M5 is rejected by the data.
 
-## Plain-language summary
+### Plain-language summary
 
 > *Weekly earnings for market research analysts rise with age, but the increase is somewhat slower for women than for men. A female analyst earns substantially less than a comparable male analyst even after accounting for age, hours worked, and education level. Analysts with graduate degrees earn meaningfully more than those without a bachelor's degree. That said, this analysis covers a single occupation in a single year — patterns may differ in other fields or time periods.*
 
@@ -313,11 +313,11 @@ modelsummary(
 **Marginal effects at representative values (MER):** rather than reporting the single interaction coefficient, compute the gender gap at specific ages (e.g., 30, 40, 50) using `marginaleffects::avg_slopes()` or `predictions()`. This makes the interaction interpretable for a non-technical audience.
 :::
 
-# Practice
+## Practice
 
 Consolidate these skills with the [exercise on predicting firm exit](exercise-logistic-regression-firm-exit.qmd) — that exercise uses the same regression building blocks in a different domain.
 
-# Further Reading
+## Further Reading
 
 - Bekés, G. & Kézdi, G. (2021). *Data Analysis for Business, Economics, and Policy*. Ch. 7–8. [gabors-data-analysis.com](https://gabors-data-analysis.com)
 - James, G. et al. (2021). *An Introduction to Statistical Learning*. Ch. 3 (Linear regression with qualitative predictors and interactions). [statlearning.com](https://www.statlearning.com)

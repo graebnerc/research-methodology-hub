@@ -81,7 +81,7 @@ qq_plot <- function(model, title = NULL) {
 }
 ```
 
-# Introduction
+## Introduction
 
 Variables such as earnings, prices, firm size or GDP are often log-transformed before
 they enter a regression. This begs four questions:
@@ -109,7 +109,7 @@ regression in R. If not, start with
 [Regression Residuals and Model Diagnostics](regression-residuals-diagnostics.qmd).
 :::
 
-# The key idea: linear in the parameters
+## The key idea: linear in the parameters
 
 Linear regression has to be linear in its **parameters**, the $\beta$s.
 It does not have to be linear in the **variables**. Any model of the form
@@ -165,7 +165,7 @@ Note the `I()` around `age^2`: inside a formula, `^` has a special meaning
 arithmetic. `log()` needs no `I()`.
 :::
 
-# Why logs? All the reasons
+## Why logs? All the reasons
 
 There are eleven reasons to log a variable in a regression. They fall into
 three groups: reasons that come from the **research question or theory**,
@@ -189,7 +189,7 @@ reasons.
 | 10 | The data span several orders of magnitude | Population, GDP or firm size range from tiny to huge; on the original scale most observations sit in one corner of a plot | Cities from 50,000 to 10 million inhabitants |
 | 11 | Convention in the field | Earlier studies report elasticities or percentage effects, and your results should be comparable | Wage equations in labour economics |
 
-## How much weight each reason carries
+### How much weight each reason carries
 
 The reasons are not equally strong.
 
@@ -223,14 +223,14 @@ A rule of thumb:
   proportional relationship would make sense of them - if you really do not find one, ask whether there are deeper problems with your analysis or question;
 - practical reasons **alone** are not enough to motivate logs.
 
-## A common misconception: "the dependent variable is skewed"
+### A common misconception: "the dependent variable is skewed"
 
 A skewed $y$ is **not** by itself a reason to take logs. Linear regression does
 not assume that $y$ is normally distributed. Its assumptions are about the
 **errors**, and we check them with the residuals. A skewed $y$ can be perfectly
 fine, for instance when it is skewed because $x$ is skewed. The first example below shows such a case, where logging makes the model worse.
 
-## When logs are not an option
+### When logs are not an option
 
 - **Zeros and negative values.** $\ln(0)$ is not defined, and neither is the
   log of a negative number. Profits, net exports or changes can be negative.
@@ -260,7 +260,7 @@ Two extensions for the cases above:
   coefficients have the same percentage interpretation as a log–level model.
 :::
 
-# The four models and how to read them
+## The four models and how to read them
 
 Each variable can enter in **levels** (units) or in **logs** (percent).
 This gives four combinations:
@@ -331,7 +331,7 @@ ggplot(shapes, aes(x = x, y = y, colour = factor(line), group = b)) +
   bends down ($0 < \beta_1 < 1$), is a straight line through the origin
   ($\beta_1 = 1$) or falls ($\beta_1 < 0$).
 
-## Reading the coefficients
+### Reading the coefficients
 
 | Model | A change in $x$ of … | … goes with this change in $y$ (approximate) | Exact |
 |:------|:--------------------|:-------------------------------------------|:------|
@@ -353,7 +353,7 @@ As in any regression, add *"on average"* and, in a multiple regression,
 *"holding the other variables constant"*. And whether the association is a
 causal effect depends on the research design, not on the functional form.
 
-## When the approximation fails
+### When the approximation fails
 
 The approximate readings rest on $\ln(1 + g) \approx g$, which only holds
 for small $g$. A change of $0.05$ in $\ln y$ corresponds to almost exactly
@@ -370,7 +370,7 @@ describe a discrete jump from 0 to 1, never a small change. Strictly speaking,
 $100 \cdot \beta_1$ is a change in *log points*; for small values, log points
 and percent are nearly the same.
 
-# How to choose: a checklist
+## How to choose: a checklist
 
 Choosing a functional form is not a matter of trying everything and keeping
 the model with the best fit. It works best as a short cycle of
@@ -435,7 +435,7 @@ Three things *not* to do:
 - **Do not choose the form that gives the most significant coefficient.**
 - **Do not add 1 before logging without thinking** (see above).
 
-# Two examples
+## Two examples
 
 In the following two examples we know the true relationship, because we
 generated the data ourselves.^[Both data sets are simulated. The code that
@@ -444,7 +444,7 @@ the true parameters. Simulated data let us check whether the procedure finds
 the truth.] We still treat each one as a real analysis and go through the
 checklist.
 
-## Example 1: Unloading trucks
+### Example 1: Unloading trucks
 
 A logistics manager wants to plan the schedule at a warehouse's loading
 docks. For each of 200 deliveries she knows the number of pallets and the
@@ -527,7 +527,7 @@ straight to begin with. Unloading time was skewed only because the number of
 pallets is skewed, the *residuals* never were. This is the misconception
 from above: skewness of $y$ alone is _not_ a reason to log.
 
-## Example 2: City size and innovation
+### Example 2: City size and innovation
 
 Do larger cities produce more innovation *per inhabitant*? We have data on
 the population of nearly 300 metropolitan areas and the number of patents filed
@@ -660,7 +660,7 @@ Note that our initial question can only be answered in the log–log model, and 
 diagnostics led us to the same model. That agreement between theory and
 diagnostics is what makes the case convincing.
 
-# Beyond logs: other functional forms, same logic
+## Beyond logs: other functional forms, same logic
 
 Everything above carries over to other transformations. For each, ask the
 same question: **what does this form assume about how the effect of $x$
@@ -668,7 +668,7 @@ changes?** If the effect depends on $x$ itself, no single coefficient is "the
 effect". Instead, compute the effect at a few meaningful values of $x$, or
 plot the predicted values over the range of the data.
 
-## Quadratic terms
+### Quadratic terms
 
 A quadratic model adds the square of $x$:
 
@@ -755,7 +755,7 @@ Two refinements:
   negligible.
 :::
 
-## Other common forms
+### Other common forms
 
 | Form | In R | What it assumes about the effect of $x$ | How to read it |
 |:-----|:-----|:-----------------------------------------|:---------------|
@@ -784,7 +784,7 @@ about the shape but you need to control for $x$ flexibly. For an
 introduction, see @bekes2021, chapter 8.
 :::
 
-# Real data: earnings of market research analysts
+## Real data: earnings of market research analysts
 
 We now go through the whole procedure with real data: weekly earnings of
 market research analysts and marketing specialists in the 2014 US Current
@@ -974,7 +974,7 @@ peak_age <- -b["age"] / (2 * b["I(age^2)"])
   `r round(100 * (exp(b["female"]) - 1), 1)` % (exact). In this small
   sample the confidence interval is wide and includes zero.
 
-# Summary
+## Summary
 
 - Linear regression must be linear in the parameters, not in the variables.
   Every transformation is an assumption about the shape of the relationship,
@@ -998,7 +998,7 @@ peak_age <- -b["age"] / (2 * b["I(age^2)"])
   ask what the form assumes about how the effect of $x$ changes, then report
   the effect at meaningful values of $x$ or plot the predictions.
 
-# Check your understanding
+## Check your understanding
 
 **1.** In a regression of ln(hourly wage) on years of schooling, the
 coefficient of schooling is 0.08. Interpret it.
@@ -1065,7 +1065,7 @@ usually thought to raise income by a percentage. Then assess the new model's
 Tukey–Anscombe plot again.
 :::
 
-# Further Reading
+## Further Reading
 
 - @wooldridge2020, sections 2.4 and 6.2 — the standard textbook treatment of
   logs and quadratic terms, with many examples.
@@ -1074,7 +1074,7 @@ Tukey–Anscombe plot again.
 - @bekes2021, chapter 8 — logs, polynomials and piecewise linear splines,
   from the book that also provides the CPS data used above.
 
-# References {.unnumbered}
+## References {.unnumbered}
 
 ::: {#refs}
 :::

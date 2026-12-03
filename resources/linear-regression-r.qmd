@@ -42,21 +42,21 @@ citation:
 </div>
 ```
 
-# Introduction
+## Introduction
 
 In this tutorial, we will focus on the practical aspects of implementing linear regression models in R.
 The tutorial extends simple linear regression to multiple regression.
 We'll also explore how to handle non-linear relationships through data transformation practically and discuss the important concept of omitted variable bias.
 
-## Prerequisites
+### Prerequisites
 
 - Basic understanding of linear regression concepts
 - Familiarity with R and RStudio, as developed in previous tutorials
 - Understanding of basic statistical concepts (mean, variance, correlation)
 
-# Setup and Data
+## Setup and Data
 
-## Loading Required Packages
+### Loading Required Packages
 
 In this tutorial we will use the following libraries:
 
@@ -72,7 +72,7 @@ library(here)        # For file paths
 library(kableExtra)  # For nice HTML tables, optional for you
 ```
 
-## Loading the Datasets
+### Loading the Datasets
 
 For this tutorial, we'll work with the following business data sets that demonstrate different aspects of regression analysis.
 
@@ -84,7 +84,7 @@ pricing_data <- read_csv("data/pricing_strategy.csv")
 hr_data <- read_csv("data/hr_salaries.csv")
 ```
 
-# Simple Linear Regression
+## Simple Linear Regression
 
 Let's start with the fundamentals of simple linear regression using the marketing dataset.
 It is always a good idea to first inspect the data set you are using:
@@ -94,7 +94,7 @@ glimpse(marketing_data)
 ```
 
 
-### Basic Implementation
+#### Basic Implementation
 
 To fit a linear regression model we use the function `lm()` (which stands for "linear model").
 Here we conduct a regression with sales revenue as the dependent, and ad spending as the independent variable:
@@ -122,7 +122,7 @@ get_regression_table(model_simple) %>%
 ```
 
 
-### Interpreting the basic regression model
+#### Interpreting the basic regression model
 
 We estimated two main parameters of interest, the intercept $\beta_0$ and the slope $\beta_1$:
 
@@ -143,7 +143,7 @@ The means that:
 - **Base Revenue**: Even without advertising, we can expect a baseline revenue of `r format(intercept, big.mark = ",")` EUR (although intercepts must be interpreted with great care)
 - **Return on Investment**: Every EUR spent on advertising is associated with on average approximately `r round(slope, 2)` EUR in additional sales revenue
 
-### Visualizing the Regression
+#### Visualizing the Regression
 
 One of the most useful features of `ggplot2` is the `geom_smooth()` function, which can automatically fit and display regression lines:
 
@@ -171,11 +171,11 @@ ggplot(marketing_data, aes(x = ad_spend, y = sales_revenue)) +
 - You can also use `method = "loess"` for flexible, non-parametric fits
 :::
 
-# Multiple Linear Regression
+## Multiple Linear Regression
 
 Real-world relationships often involve multiple variables. Let's extend our model to include website traffic.
 
-### Adding a Second Predictor
+#### Adding a Second Predictor
 
 Conceptually, we are now estimating the following model:
 
@@ -194,7 +194,7 @@ get_regression_table(model_multiple) %>%
   kable_styling(bootstrap_options = c("striped", "hover", "condensed"))
 ```
 
-## Interpreting Both Predictors
+### Interpreting Both Predictors
 
 We now estimated *three* main parameters of interest, the intercept $\beta_0$ and two slope parameters $\beta_1$, and $\beta_2$:
 
@@ -230,7 +230,7 @@ More precisely, the direct effect of advertising (`r ad_coef_mult` EUR) is small
 
 We also say that the simple regression model was *confounding* the effects of ad spend and website traffic!
 
-## Omitted Variable Bias
+### Omitted Variable Bias
 
 This brings us to one of the most important concepts in regression analysis:
 *omitted variable bias*.
@@ -239,14 +239,14 @@ It occurs when both of the following conditions are met:
 - There is a variable that correlates with our dependent variable **and**...
 - also correlates with one of our independent variables.
 
-### The Theory
+#### The Theory
 
 When we omit a relevant variable from our regression, the coefficients of included variables become **biased**. The bias depends on:
 
 1. How strongly the omitted variable affects the outcome
 2. How correlated the omitted variable is with included variables
 
-### Example 1: Marketing Data - Coefficient Size Change
+#### Example 1: Marketing Data - Coefficient Size Change
 
 In our previous example, $\hat{\beta}_1$ for the simple model was
 `r round(coef(model_simple)["ad_spend"], 2)`
@@ -257,7 +257,7 @@ meaning that we have a total bias of
 
 Since website traffic is positively correlated with ad spend AND positively affects sales, the simple model **overestimates** the effect of ad spend.
 
-### Example 2: When Coefficients Change Sign Completely
+#### Example 2: When Coefficients Change Sign Completely
 
 Sometimes omitted variable bias is so severe that it completely changes the **direction** of the relationship. Let's look at an example using beer consumption data:
 
@@ -299,11 +299,11 @@ This example shows how omitted variable bias can lead to completely **wrong busi
 
 The simple regression result could lead to disastrous policy decisions!
 
-# Model Diagnostics
+## Model Diagnostics
 
 Good regression analysis doesn't stop at fitting the model. We need to check our assumptions and test how good the model explains the dependent variable.
 
-## The explanatory power: $R^2$
+### The explanatory power: $R^2$
 
 $R^2$ measures the proportion of variation in the dependent variable explained by our model.
 
@@ -354,7 +354,7 @@ In our case:
 
 But be careful: a higher $R^2$ does not necessarily imply better prediction or inference capability of the model!
 
-## Key Diagnostic Plots
+### Key Diagnostic Plots
 
 The most important assumptions of linear regression are about the nature of the error term $\epsilon$.
 But as discussed previously, the error term is located on the population level,
@@ -407,7 +407,7 @@ gridExtra::grid.arrange(p1, p2, ncol = 2)
 In this example we see that both assumptions seem to be satisfied, although some
 small structure in the residuals persist.
 
-# Non-linear Relationships
+## Non-linear Relationships
 
 Not all relationships are linear!
 But remember that for linear regression, we only need to assume
@@ -436,9 +436,9 @@ page points you to the three resources that treat it properly:
   — the full set of diagnostic plots, what each one is checking, and what to do
   when one of them looks wrong.
 
-# Key Takeaways
+## Key Takeaways
 
-## Main Learning Points
+### Main Learning Points
 
 1. **Multiple regression** controls for confounding variables and reduces omitted variable bias
 2. **$R^2$** measures explained variance but isn't the only criterion for model quality
@@ -448,7 +448,7 @@ page points you to the three resources that treat it properly:
 6. **Business context** should always guide model interpretation
 7. **Omitted variable bias** can completely reverse coefficient signs and lead to wrong business decisions
 
-## Common Pitfalls to Avoid
+### Common Pitfalls to Avoid
 
 - Don't interpret correlation as causation
 - Don't ignore potential confounding variables
@@ -457,7 +457,7 @@ page points you to the three resources that treat it properly:
 - Don't use linear models for clearly non-linear relationships without considering transformations
 - Don't make business decisions based on biased models
 
-## Practice
+### Practice
 
 The `LinearRegression1` and `LinearRegression2` exercise sets in the `DataScienceExercises` package
 cover the main concepts from this tutorial:
@@ -481,6 +481,6 @@ learnr::run_tutorial(
 See the [blog post on DataScienceExercises](../blog/2026-06-16-datascienceexercises/index.qmd)
 for installation instructions.
 
-## Further reading
+### Further reading
 
 - [Chapter 5](https://moderndive.com/v2/regression.html) and [Chapter 6](https://moderndive.com/v2/multiple-regression.html) in ModernDive

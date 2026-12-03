@@ -37,7 +37,7 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/human-development-and-social-indicators
 ---
 
-# Introduction
+## Introduction
 
 The indicators on this page share a common motivation: income tells you what an
 economy produces, not whether people live well. Two responses to that gap are
@@ -83,9 +83,9 @@ wdi_cached <- function(indicators, file, ...) {
 }
 ```
 
-# The Human Development Index
+## The Human Development Index
 
-## Origins and construction
+### Origins and construction
 
 The HDI was introduced in 1990 as a deliberate challenge to GDP's dominance in
 development debate. It drew on Amartya Sen's capability approach [@sen2000],
@@ -138,7 +138,7 @@ averages, the HDI is silent on inequality within countries. (The UNDP's
 inequality-adjusted IHDI addresses the last point and is worth using when
 available.)
 
-## The Gender Development Index and the Gender Inequality Index
+### The Gender Development Index and the Gender Inequality Index
 
 These are two distinct instruments, and they are routinely confused.
 
@@ -164,7 +164,7 @@ countries; both indices are restricted to a male/female binary, so people
 outside it are not counted at all; and cross-country standardisation sits
 uneasily with the culturally specific forms gender inequality takes.
 
-## Application: how much do the components add?
+### Application: how much do the components add?
 
 A composite index is only worth its complexity if its components carry
 independent information. If life expectancy, schooling, and income all measured
@@ -288,7 +288,7 @@ index construction between statistical efficiency and interpretability, and
 composite indices intended for public argument almost always choose the latter.
 :::
 
-# Directly Measured Social Indicators
+## Directly Measured Social Indicators
 
 Composite indices are useful for headlines and rankings. For most research
 questions, a directly measured indicator is sharper: it says what it means, it
@@ -296,7 +296,7 @@ requires no aggregation assumptions, and the reader can see immediately what is
 being claimed. If your question concerns child health, use child mortality — not
 the HDI.
 
-## Education
+### Education
 
 | Indicator | What it measures | WDI code |
 |---|---|---|
@@ -314,7 +314,7 @@ which is why learning-outcome measures (PISA, TIMSS, the World Bank's Learning
 Poverty indicator) have become central. National averages also conceal
 rural–urban and socioeconomic gaps.
 
-## Health
+### Health
 
 | Indicator | What it measures | WDI code |
 |---|---|---|
@@ -332,7 +332,7 @@ sanitation, conflict, environment. Mental health and non-communicable disease
 are poorly represented. Data quality varies sharply where vital registration is
 incomplete, which is precisely where mortality is highest.
 
-## Access to basic services
+### Access to basic services
 
 | Indicator | What it measures | WDI code |
 |---|---|---|
@@ -348,7 +348,7 @@ incomplete, which is precisely where mortality is highest.
 access. Definitions of "improved" vary across contexts, and data collection
 tends to have an urban bias.
 
-## Application: the gender literacy gap
+### Application: the gender literacy gap
 
 Direct indicators can be combined into something more informative than either
 component alone. The **gender literacy gap** — male minus female adult literacy
@@ -455,7 +455,7 @@ These cases make the general point. A scatter plot summarises; the residuals
 tell you where the summary fails, and that is usually where the research
 question is.
 
-# Summary
+## Summary
 
 - The **HDI** combines health, education, and income into one number. Its
   geometric aggregation encodes a substantive claim: the dimensions are
@@ -471,7 +471,7 @@ question is.
 - Outliers from a fitted relationship are frequently the most informative part
   of an analysis.
 
-# References {.unnumbered}
+## References {.unnumbered}
 
 ::: {#refs}
 :::

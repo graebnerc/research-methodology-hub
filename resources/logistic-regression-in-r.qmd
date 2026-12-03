@@ -33,17 +33,17 @@ citation:
   url: https://euf-methodology-hub.netlify.app/resources/logistic-regression-in-r
 ---
 
-# Introduction
+## Introduction
 
 Many outcomes of interest in economics, political science, and business are **binary** — a firm either exits the market or it does not; a loan is either repaid or it defaults; a voter either turns out or abstains. The familiar linear regression model runs into fundamental problems with such outcomes: it produces predicted probabilities outside [0, 1] and generates invalid standard errors.
 
 **Logistic regression** solves both problems by modelling the probability of the outcome through a transformation that keeps predictions bounded between 0 and 1. The tradeoff is a more complex interpretation: instead of reading off the effect of X on Y directly, we work with log-odds, odds ratios, and — most practically — predicted probabilities.
 
-## Research question
+### Research question
 
 > *Can we predict which firms are likely to exit the market in the next year?*
 
-## Data and packages
+### Data and packages
 
 We use the `bisnode-firms` dataset from Békés & Kézdi (2021). It contains roughly 17,500 Hungarian manufacturing and services firms. The outcome variable `exit` is a binary indicator equal to 1 if the firm closed in the following year.
 
@@ -80,9 +80,9 @@ firms |>
 
 Exit events are relatively rare — this is typical of survival data.
 
-# Why OLS Fails for Binary Outcomes
+## Why OLS Fails for Binary Outcomes
 
-## The Linear Probability Model
+### The Linear Probability Model
 
 The simplest approach is to regress the binary outcome on predictors with OLS. This is called the **Linear Probability Model (LPM)**:
 
@@ -95,7 +95,7 @@ summary(lpm)
 
 The LPM coefficient on `profit_margin` is `r round(coef(lpm)["profit_margin"], 3)`: a one-unit increase in profit margin is associated with a `r round(coef(lpm)["profit_margin"], 3)` change in the **probability** of exit. Interpretation is direct — but does it work?
 
-## Problem 1: out-of-bounds predictions
+### Problem 1: out-of-bounds predictions
 
 ```{r}
 #| label: lpm-check
@@ -130,7 +130,7 @@ ggplot(lpm_fitted, aes(x = sales_log, y = .fitted)) +
   theme_minimal()
 ```
 
-## Problem 2: heteroskedastic errors
+### Problem 2: heteroskedastic errors
 
 When Y is binary, the variance of the error term depends on X by construction:
 
@@ -142,9 +142,9 @@ This violates the homoskedasticity assumption, making OLS standard errors invali
 Despite these problems, the LPM is widely used in economics, especially with panel data, because it is easy to estimate and interpret. It can serve as a useful benchmark. Always be aware of its limitations when predicted values approach 0 or 1.
 :::
 
-# Logistic Regression: Intuition
+## Logistic Regression: Intuition
 
-## The logistic function
+### The logistic function
 
 We need a function that maps any real number to a probability in [0, 1]. The **logistic (sigmoid) function** does exactly this:
 
@@ -173,7 +173,7 @@ The model sets $z = \beta_0 + \beta_1 x_1 + \ldots$, so:
 
 $$\hat{P}(\text{exit} = 1 \mid \mathbf{x}) = \frac{e^{\mathbf{X}\boldsymbol{\beta}}}{1 + e^{\mathbf{X}\boldsymbol{\beta}}}$$
 
-## The logit link
+### The logit link
 
 Rearranging gives the **logit link** — the log-odds:
 
@@ -189,9 +189,9 @@ $$\ln\left(\frac{P}{1-P}\right) = \beta_0 + \beta_1 x_1 + \beta_2 x_2 + \ldots$$
 
 Logistic regression is estimated by **maximum likelihood** — not OLS. R's `glm()` handles the estimation automatically.
 
-# Logistic Regression in R
+## Logistic Regression in R
 
-## Fitting the model
+### Fitting the model
 
 The syntax mirrors `lm()`. The critical addition is `family = binomial`:
 
@@ -209,7 +209,7 @@ summary(logit_model)
 If you forget `family = binomial`, R silently fits a Gaussian (OLS) model on your binary outcome. Always verify your model specification.
 :::
 
-## LPM vs. logit side by side
+### LPM vs. logit side by side
 
 ```{r}
 #| label: tbl-lpm-logit
@@ -225,9 +225,9 @@ modelsummary(
 
 Note: logit reports log-likelihood and AIC rather than R². These are the relevant fit statistics for maximum likelihood models.
 
-# Interpretation
+## Interpretation
 
-## Level 1: log-odds (raw coefficients)
+### Level 1: log-odds (raw coefficients)
 
 ```{r}
 coef(logit_model)
@@ -235,7 +235,7 @@ coef(logit_model)
 
 The coefficient on `profit_margin` is `r round(coef(logit_model)["profit_margin"], 3)`: a one-unit increase in `profit_margin` changes the **log-odds** of exit by that amount. The direction is clear, but the magnitude is hard to interpret intuitively.
 
-## Level 2: odds ratios
+### Level 2: odds ratios
 
 Exponentiate the coefficients:
 
@@ -249,7 +249,7 @@ The odds ratio for `profit_margin` is `r round(exp(coef(logit_model)["profit_mar
 exp(confint(logit_model))
 ```
 
-## Level 3: predicted probabilities
+### Level 3: predicted probabilities
 
 Predicted probabilities are usually the most useful form for communicating results.
 
@@ -308,7 +308,7 @@ ggplot(grid, aes(x = profit_margin, y = pred_prob)) +
   theme_minimal()
 ```
 
-## Average Marginal Effects
+### Average Marginal Effects
 
 Because logit is non-linear, the marginal effect of a predictor varies across observations. The **Average Marginal Effect (AME)** averages these individual marginal effects across the sample:
 
@@ -318,7 +318,7 @@ avg_slopes(logit_model)
 
 The AME for `profit_margin` directly answers: *"On average across all firms, a one-unit increase in profit margin is associated with a [AME] change in the probability of exit."* This is directly comparable to the LPM coefficient.
 
-# Summary
+## Summary
 
 | Approach | Estimate | Interpretation |
 |---|---|---|
@@ -328,11 +328,11 @@ The AME for `profit_margin` directly answers: *"On average across all firms, a o
 | Logit — predicted prob | `predict(type="response")` | Most useful for scenarios and communication |
 | Logit — AME | `avg_slopes()` | Average probability change; comparable to LPM |
 
-# Practice
+## Practice
 
 Apply these skills in the [exercise on predicting firm exit](exercise-logistic-regression-firm-exit.qmd).
 
-# Further Reading
+## Further Reading
 
 - Békés, G. & Kézdi, G. (2021). *Data Analysis for Business, Economics, and Policy*. Ch. 11. [gabors-data-analysis.com](https://gabors-data-analysis.com)
 - James, G., Witten, D., Hastie, T., & Tibshirani, R. (2021). *An Introduction to Statistical Learning*. Ch. 4. [statlearning.com](https://www.statlearning.com)

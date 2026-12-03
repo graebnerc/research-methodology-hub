@@ -44,7 +44,7 @@ This exercise accompanies the [Logistic Regression for Binary Outcomes](logistic
 
 ---
 
-# Setup
+## Setup
 
 ```{r}
 #| label: setup
@@ -70,7 +70,7 @@ glimpse(firms)
 
 ---
 
-# Task 1: Fit a Logistic Regression Model
+## Task 1: Fit a Logistic Regression Model
 
 Fit a logistic regression model that predicts firm exit using:
 
@@ -99,7 +99,7 @@ Call your model `model_base`.
 
 ---
 
-# Task 2: Extend Your Model
+## Task 2: Extend Your Model
 
 Add at least **two more predictors** to your model. Use subject-matter intuition: which firm characteristics might predict exit?
 
@@ -127,7 +127,7 @@ Compare your two models with `modelsummary()`:
 
 ---
 
-# Task 3: Interpret Coefficients as Odds Ratios
+## Task 3: Interpret Coefficients as Odds Ratios
 
 Compute and display the odds ratios with 95% confidence intervals for your extended model:
 
@@ -144,7 +144,7 @@ Compute and display the odds ratios with 95% confidence intervals for your exten
 
 ---
 
-# Task 4: Predicted Probabilities for Two Firm Profiles
+## Task 4: Predicted Probabilities for Two Firm Profiles
 
 Define two contrasting firm profiles and compute the predicted probability of exit for each:
 
@@ -168,7 +168,7 @@ Define two contrasting firm profiles and compute the predicted probability of ex
 
 ---
 
-# Task 5: Communicate a Finding with Inline R Code
+## Task 5: Communicate a Finding with Inline R Code
 
 Write a short paragraph (3–5 sentences) summarising one key finding. Embed at least **two numbers as inline R code** (not typed manually).
 
@@ -176,7 +176,7 @@ Write a short paragraph (3–5 sentences) summarising one key finding. Embed at 
 
 ---
 
-# Bonus: Average Marginal Effects
+## Bonus: Average Marginal Effects
 
 Compare the AME for `profit_margin` from logistic regression to the LPM coefficient for the same variable. Are they similar? What does this tell you about when the LPM might be acceptable?
 
