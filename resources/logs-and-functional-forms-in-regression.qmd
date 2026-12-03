@@ -1,0 +1,1080 @@
+---
+title: "Logs and Other Functional Forms in Regression"
+description: "Why and when to log variables in a regression, how to read the coefficients of level–level, log–level, level–log and log–log models, how to choose between them by estimating and assessing, and how quadratic terms and other functional forms follow the same logic."
+author: "Claudius Gräbner-Radkowitsch"
+date: 2026-12-03
+date-modified: 2026-12-03
+image: ../assets/images/r-programming.png
+
+learning-objectives:
+  - "Explain the substantive and statistical reasons for using logs in a regression, and judge which of them apply to a given research question"
+  - "Interpret coefficients in level–level, log–level, level–log and log–log models with both the approximate and the exact rule"
+  - "Choose a functional form by estimating a model, assessing its Tukey–Anscombe plot and re-specifying one step at a time"
+  - "Interpret a quadratic term through the effect at a given value of x and the turning point"
+
+categories:
+  - R
+  - regression
+  - statistics
+  - tutorial
+  - BA
+  - MA
+
+level:
+  - BA
+  - MA
+content-type: tutorial
+
+citation:
+  id: graebner2026-logs-and-functional-forms-in-regression
+  type: entry-encyclopedia
+  container-title: "Method and Inquiry"
+  title: "Logs and Other Functional Forms in Regression"
+  editor:
+    - name: "Claudius Gräbner-Radkowitsch"
+  url: https://euf-methodology-hub.netlify.app/resources/logs-and-functional-forms-in-regression
+---
+
+```{r}
+#| label: setup
+#| code-summary: "R packages and a helper for the Tukey–Anscombe and QQ plot"
+#| message: false
+
+library(tidyverse)
+library(broom)
+library(patchwork)
+library(modelsummary)
+
+# Okabe-Ito palette (colour-blind safe) and a common theme for all plots
+okabe_ito <- c(orange = "#E69F00", skyblue = "#56B4E9", green = "#009E73",
+               yellow = "#F0E442", blue = "#0072B2", vermillion = "#D55E00",
+               purple = "#CC79A7", black = "#000000")
+col_main   <- okabe_ito[["blue"]]
+col_accent <- okabe_ito[["vermillion"]]
+
+theme_set(
+  theme_minimal(base_size = 15) +
+    theme(plot.title = element_text(size = 18, face = "bold"),
+          axis.title = element_text(size = 15),
+          strip.text = element_text(size = 15, face = "bold"))
+)
+
+# Tukey–Anscombe plot: residuals against fitted values
+ta_plot <- function(model, title = NULL) {
+  augment(model) |>
+    ggplot(aes(x = .fitted, y = .resid)) +
+    geom_point(alpha = 0.4) +
+    geom_hline(yintercept = 0, linetype = "dashed", colour = col_accent) +
+    geom_smooth(method = "loess", formula = y ~ x, se = FALSE,
+                colour = col_main, span = 0.9) +
+    labs(title = title, x = "Fitted values", y = "Residuals")
+}
+
+# Q-Q plot of the standardised residuals
+qq_plot <- function(model, title = NULL) {
+  augment(model) |>
+    ggplot(aes(sample = .std.resid)) +
+    stat_qq(alpha = 0.4) +
+    stat_qq_line(colour = col_accent) +
+    labs(title = title, x = "Theoretical quantiles",
+         y = "Standardised residuals")
+}
+```
+
+# Introduction
+
+Variables such as earnings, prices, firm size or GDP are often log-transformed before
+they enter a regression. This begs four questions:
+
+1. Why use logs in the first place, and what would be wrong with the
+   untransformed data?
+2. How do I read the coefficients once some variables are logged?
+3. How do I decide between the four possible combinations: level–level,
+   log–level, level–log and log–log?
+4. Do quadratic terms and other transformations work the same way?
+
+This tutorial answers them in that order. It first lists all the reasons
+for using logs, then shows how to read the four models and how to choose
+between them. It then applies the procedure to two simulated examples, where
+we know the true relationship, and to real earnings data. A final section
+shows that quadratic terms and other functional forms follow the same logic.
+
+::: {.callout-note}
+## Prerequisites
+This page assumes you know what a logarithm is and how to fit a linear
+regression in R. If not, start with
+[Logarithms: A Gentle Introduction](logarithms-introduction.qmd) and
+[Linear Regression in R](linear-regression-r.qmd). The Tukey–Anscombe plot
+(residuals against fitted values), which we use throughout, is explained in
+[Regression Residuals and Model Diagnostics](regression-residuals-diagnostics.qmd).
+:::
+
+# The key idea: linear in the parameters
+
+Linear regression has to be linear in its **parameters**, the $\beta$s.
+It does not have to be linear in the **variables**. Any model of the form
+
+$$
+g(y) = \beta_0 + \beta_1 h(x) + \epsilon
+$$
+
+can be estimated by OLS, whatever the transformations $g$ and $h$ are, as
+long as they do not contain unknown parameters. Taking logs is one such
+transformation, squaring is another.
+
+This gives us a lot of freedom, but every choice of $g$ and $h$ is an
+assumption about the **shape** of the relationship between $x$ and $y$.
+And because the coefficients describe that shape, their meaning changes
+with it. This is a central topic of this tutorial:
+
+> *A functional form states what we expect to stay constant when $x$ changes.
+> The meaning of the coefficients follows from that statement.*
+
+::: {.callout-tip}
+## Intuition: a transformation is just a new variable
+Whenever you are unsure what a transformation in a regression does, imagine
+you had first created the transformed variable in the data and then used it
+like any other variable. The two routes give *identical* estimates:
+
+```{r}
+#| eval: false
+# Route 1: create the variable first ...
+df <- df |> mutate(wage_ln = log(wage))
+lm(wage_ln ~ age, data = df)
+
+# Route 2: ... or transform directly in the formula
+lm(log(wage) ~ age, data = df)
+```
+
+OLS does not know where a column came from. It sees numbers and fits a
+straight line through them. The line is straight in `wage_ln`, so it is a
+curve in `wage`. That is all a transformation does.
+
+In practice, it is better to transform **in the formula**, for three reasons:
+
+- `predict()` applies the transformation itself: you supply new data in the
+  original units (wages, hours), not their logs.
+- The formula documents the specification. Anyone reading
+  `lm(log(wage) ~ age + I(age^2))` sees the model at a glance.
+- For squares, a separate `age_sq` column is a trap: R does not know that
+  `age_sq` equals `age²`. Tools that compute effects or predictions by
+  changing `age` will then hold `age_sq` fixed, which gives wrong answers.
+
+Note the `I()` around `age^2`: inside a formula, `^` has a special meaning
+(it builds interactions), so `I()` tells R to compute the square as
+arithmetic. `log()` needs no `I()`.
+:::
+
+# Why logs? All the reasons
+
+There are eleven reasons to log a variable in a regression. They fall into
+three groups: reasons that come from the **research question or theory**,
+reasons that come from **what the data and residuals show**, and **practical**
+reasons.
+
+| # | Reason | What it means | Typical example |
+|:--:|:-------|:--------------|:----------------|
+| | ***Substantive: the question or theory asks for it*** | | |
+| 1 | The relationship is proportional | The effect of $x$ is constant in **percent**, not in units | Returns to schooling; Cobb–Douglas production; gravity models of trade |
+| 2 | The quantity of interest is relative | The research question is about an elasticity, a semi-elasticity or a growth rate | Price elasticity of demand; income elasticity; GDP growth |
+| 3 | Diminishing returns in $x$ | Each *doubling* of $x$ adds about the same amount to $y$ | Life satisfaction and income |
+| 4 | Exponential growth over time | $y$ grows at a roughly constant rate, so $\ln y$ is linear in time and the slope is the growth rate | Sales of a young firm; number of users of a platform |
+| 5 | Comparability across scales and units | Percentage effects compare across countries, currencies and firms of very different size. In a log–log model, changing the unit of measurement (EUR → USD, persons → thousands) changes only the intercept | Comparing elasticities across countries |
+| | ***Statistical: what the data and the residuals show*** | | |
+| 6 | A curved relationship becomes straight | A straight line through the original data misses a systematic curve | Residuals form an arc in the Tukey–Anscombe plot |
+| 7 | The spread grows with the level | The error is multiplicative (a few percent up or down), so the absolute scatter is larger for large values. After logging, the spread is roughly constant | Residuals fan out to the right |
+| 8 | A long right tail in the residuals | A few very large observations dominate the fit. Logs compress the top of the scale | A handful of very large firms or very high earners |
+| | ***Practical*** | | |
+| 9 | Predictions stay positive | $e^{\hat{y}}$ is always positive; a level model can predict negative prices or earnings | Predicting earnings at the low end |
+| 10 | The data span several orders of magnitude | Population, GDP or firm size range from tiny to huge; on the original scale most observations sit in one corner of a plot | Cities from 50,000 to 10 million inhabitants |
+| 11 | Convention in the field | Earlier studies report elasticities or percentage effects, and your results should be comparable | Wage equations in labour economics |
+
+## How much weight each reason carries
+
+The reasons are not equally strong.
+
+**The substantive reasons (1–5) come first**, because they decide what the
+coefficient *means* and therefore which question the model answers. If your
+question is about relative change ("by how many percent do sales fall when
+the price rises by 1 %?"), the model has to contain logs, because only then
+does the coefficient answer that question. If your question is about absolute
+change ("how many more minutes does a larger delivery take to unload?"), a
+level model answers it directly.
+
+**The statistical reasons (6–8) are evidence, not reasons on their own.**
+They tell you whether the data agree with the shape you assumed. They often
+come together: a multiplicative process produces a curve, a fan and a long
+right tail all at once. This is why a single log often fixes several problems
+at the same time, as in the earnings example below. But taking logs to remove a
+fan also changes what your coefficient means, so check that the new meaning
+still fits your question: a statistically sound model that does not answer your question is useless. Moreover, keep in mind that a fan alone can also be handled differently, for
+example with robust standard errors.
+
+**The practical reasons (9–11) are welcome, but they do not decide the
+case.** Reason 10 is mainly about plots, and you can use a log *axis* in a
+plot without logging the variable in the model. Convention (11) matters for
+comparability, but "everybody does it" is not a good justification.
+
+A rule of thumb:
+
+- a substantive reason **plus** confirmation from the residuals is a strong
+  case for logs;
+- residual problems **alone** make logs plausible, but ask yourself which
+  proportional relationship would make sense of them - if you really do not find one, ask whether there are deeper problems with your analysis or question;
+- practical reasons **alone** are not enough to motivate logs.
+
+## A common misconception: "the dependent variable is skewed"
+
+A skewed $y$ is **not** by itself a reason to take logs. Linear regression does
+not assume that $y$ is normally distributed. Its assumptions are about the
+**errors**, and we check them with the residuals. A skewed $y$ can be perfectly
+fine, for instance when it is skewed because $x$ is skewed. The first example below shows such a case, where logging makes the model worse.
+
+## When logs are not an option
+
+- **Zeros and negative values.** $\ln(0)$ is not defined, and neither is the
+  log of a negative number. Profits, net exports or changes can be negative.
+  A common fix, `log(x + 1)`, is problematic: the result depends on the unit
+  (adding 1 EUR is not the same as adding 1 thousand EUR), and close to zero the
+  coefficients no longer have a percentage interpretation. Use it only if you
+  have checked that the results do not depend on the constant you added.
+- **Variables that are already rates or shares.** For an unemployment rate,
+  the natural change is in *percentage points* (5 % → 6 % is +1 point). Taking logs would
+  turn this into a change of 20 % *of* the rate, which is correct but
+  confusing.
+- **Dummy and categorical variables** are never logged.
+- **Predictions in the original units.** If $\ln y$ is the dependent variable,
+  $e^{\widehat{\ln y}}$ estimates the *median* of $y$ (for symmetric errors),
+  not its mean, and so it tends to underpredict the average.
+
+::: {.callout-note .level-advanced}
+## 🎓 MA / PhD
+Two extensions for the cases above:
+
+- **Back-transforming predictions.** If you need predicted *means* of $y$ from
+  a log model, multiply $e^{\widehat{\ln y}}$ by the average of the
+  exponentiated residuals, $\frac{1}{n}\sum_i e^{\hat{u}_i}$ (Duan's smearing
+  estimate). See @wooldridge2020, section 6.4.
+- **Counts with zeros** (patents, number of exports, visits) are better
+  modelled directly with a count model such as Poisson regression, whose
+  coefficients have the same percentage interpretation as a log–level model.
+:::
+
+# The four models and how to read them
+
+Each variable can enter in **levels** (units) or in **logs** (percent).
+This gives four combinations:
+
+|                        | $x$ in levels: *+1 unit*            | $x$ in logs: *+1 %*                       |
+|:-----------------------|:------------------------------------|:-------------------------------------------|
+| **$y$ in levels**: *units*    | **level–level** $y = \beta_0 + \beta_1 x$ | **level–log** $y = \beta_0 + \beta_1 \ln x$ |
+| **$y$ in logs**: *percent*  | **log–level** $\ln y = \beta_0 + \beta_1 x$ | **log–log** $\ln y = \beta_0 + \beta_1 \ln x$ |
+
+The two questions behind the table are: *is the change in $x$ that I care
+about constant in units or in percent?* And: *is the resulting change in $y$
+constant in units or in percent?* This also answers what is "wrong" with
+untransformed data: nothing in itself. A level–level model answers a
+different question, namely one about absolute changes. It becomes wrong only
+when the true relationship is proportional, because then the straight line
+misses the curve, the residuals fan out, and a few large values dominate.
+
+@fig-four-shapes shows what each model implies on the **original** scale of
+both variables. Only level–level is a straight line there; the others are
+straight lines only after the transformation.
+
+```{r}
+#| label: fig-four-shapes
+#| fig-cap: "The shape each model implies on the original scale of x and y, for several values of the slope coefficient."
+#| fig-width: 10
+#| fig-height: 6.5
+
+grid_x <- seq(1, 10, length.out = 200)
+shapes <- bind_rows(
+  tibble(model = "level–level: y = 2 + b·x",
+         b = rep(c(-0.5, 0.5, 1), each = 200), x = rep(grid_x, 3),
+         y = 2 + b * x),
+  tibble(model = "log–level: ln y = 0.5 + b·x",
+         b = rep(c(-0.2, 0.1, 0.2), each = 200), x = rep(grid_x, 3),
+         y = exp(0.5 + b * x)),
+  tibble(model = "level–log: y = 2 + b·ln x",
+         b = rep(c(-1, 1, 2), each = 200), x = rep(grid_x, 3),
+         y = 2 + b * log(x)),
+  tibble(model = "log–log: ln y = 0.5 + b·ln x",
+         b = rep(c(-1, 0.5, 1.5), each = 200), x = rep(grid_x, 3),
+         y = exp(0.5 + b * log(x)))
+) |>
+  mutate(model = fct_inorder(model)) |>
+  group_by(model) |>
+  mutate(line = as.integer(factor(b))) |>   # 1 = smallest b, 3 = largest
+  ungroup()
+line_labels <- shapes |> filter(x == max(x))
+
+ggplot(shapes, aes(x = x, y = y, colour = factor(line), group = b)) +
+  geom_line(linewidth = 1.2) +
+  geom_text(data = line_labels, aes(label = paste("b =", b)),
+            hjust = 0, nudge_x = 0.2, size = 5, show.legend = FALSE) +
+  facet_wrap(~ model, scales = "free_y") +
+  scale_colour_manual(values = unname(okabe_ito[c("vermillion", "skyblue", "blue")]),
+                      guide = "none") +
+  scale_x_continuous(breaks = c(1, 4, 7, 10), limits = c(1, 11.8)) +
+  labs(x = "x (original scale)", y = "y (original scale)")
+```
+
+- **level–level:** every additional unit of $x$ adds the same number of units of $y$.
+- **log–level:** every additional unit of $x$ multiplies $y$ by the same
+  factor, so $y$ grows (or shrinks) at a constant *rate*. Exponential curve.
+- **level–log:** every additional *percent* of $x$ adds the same number of
+  units of $y$. Each doubling of $x$ has the same effect, so the curve flattens:
+  diminishing returns.
+- **log–log:** every additional percent of $x$ changes $y$ by the same
+  percentage. Depending on $\beta_1$, the curve bends up ($\beta_1 > 1$),
+  bends down ($0 < \beta_1 < 1$), is a straight line through the origin
+  ($\beta_1 = 1$) or falls ($\beta_1 < 0$).
+
+## Reading the coefficients
+
+| Model | A change in $x$ of … | … goes with this change in $y$ (approximate) | Exact |
+|:------|:--------------------|:-------------------------------------------|:------|
+| level–level | $+1$ unit | $+\beta_1$ units | same |
+| log–level | $+1$ unit | $+100 \cdot \beta_1$ % | $+100 \cdot (e^{\beta_1} - 1)$ % |
+| level–log | $+1$ % | $+\beta_1 / 100$ units | $+\beta_1 \cdot \ln(1.01)$ units |
+| log–log | $+1$ % | $+\beta_1$ % (an **elasticity**) | $+100 \cdot (1.01^{\beta_1} - 1)$ % |
+| dummy in a log–level model | $0 \to 1$ | $+100 \cdot \beta_1$ % | $+100 \cdot (e^{\beta_1} - 1)$ % |
+
+The log–level coefficient is also called a **semi-elasticity**. For larger
+changes in $x$, replace 1.01 by the factor you are interested in:
+
+- level–log, $x$ +10 %: $y$ changes by $\beta_1 \cdot \ln(1.1) \approx 0.095 \cdot \beta_1$ units;
+  if $x$ doubles: $\beta_1 \cdot \ln(2) \approx 0.69 \cdot \beta_1$ units.
+- log–log, $x$ +10 %: $y$ changes by $100 \cdot (1.1^{\beta_1} - 1)$ %;
+  if $x$ doubles: by $100 \cdot (2^{\beta_1} - 1)$ %.
+
+As in any regression, add *"on average"* and, in a multiple regression,
+*"holding the other variables constant"*. And whether the association is a
+causal effect depends on the research design, not on the functional form.
+
+## When the approximation fails
+
+The approximate readings rest on $\ln(1 + g) \approx g$, which only holds
+for small $g$. A change of $0.05$ in $\ln y$ corresponds to almost exactly
+5 % in $y$; a change of $0.5$ does not:
+
+| $\beta_1$ (log–level or dummy) | $0.01$ | $0.05$ | $0.10$ | $0.20$ | $0.30$ | $0.50$ | $-0.10$ | $-0.30$ | $-0.50$ |
+|:--|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Approximate: $100 \cdot \beta_1$ % | 1.0 | 5.0 | 10.0 | 20.0 | 30.0 | 50.0 | −10.0 | −30.0 | −50.0 |
+| Exact: $100 \cdot (e^{\beta_1} - 1)$ % | 1.0 | 5.1 | 10.5 | 22.1 | 35.0 | 64.9 | −9.5 | −25.9 | −39.3 |
+
+Rule of thumb: for $|\beta_1| \le 0.1$ the approximation is fine; above that,
+report the exact value. This matters especially for **dummies**, which always
+describe a discrete jump from 0 to 1, never a small change. Strictly speaking,
+$100 \cdot \beta_1$ is a change in *log points*; for small values, log points
+and percent are nearly the same.
+
+# How to choose: a checklist
+
+Choosing a functional form is not a matter of trying everything and keeping
+the model with the best fit. It works best as a short cycle of
+**question → look → estimate → assess → re-specify**:
+
+1. **Start from the question and from theory.** Is the change you care about
+   absolute or relative, in $y$ and in $x$? Write down what you expect to
+   stay constant: minutes per pallet? Percent of earnings per year of
+   experience? Percent of patents per percent of population? Often this
+   already points to one of the four models.
+2. **Look at the data.** Histograms of $y$ and $x$; a scatterplot on the
+   original scale with a smoother (`geom_smooth(method = "loess")`). Does the
+   cloud bend? Does it fan out?
+3. **Estimate a candidate model and assess it** with the Tukey–Anscombe plot:
+   - an **arc or curve** in the residuals → the shape is wrong;
+   - a **fan** that widens to the right → the error is multiplicative, so try
+     logging $y$;
+   - **a few huge positive residuals** → a long right tail, again a hint to
+     log $y$. The tail is easiest to see in a Q-Q plot of the residuals,
+     where the largest residuals then lie far above the line;
+   - **no structure** and a roughly constant spread → this form is adequate.
+4. **Re-specify one step at a time and assess again.** Change one thing per
+   step, so you know which change fixed which problem.
+5. **Check constraints and meaning.** Zeros, negatives, rates (see above)?
+   And does the coefficient of the final model answer your question?
+
+::: {.callout-note}
+## Residuals: the garbage can of the model
+The residual of an observation is the part of $y$ that the model does not
+explain: the observed minus the fitted value, $e_i = y_i - \hat{y}_i$.
+
+Think of the residuals as the **garbage can of the model**: whatever the
+model cannot capture ends up there. If the model gets the systematic part of
+the relationship right, only noise is left in the can: no trend, no curve,
+the same spread everywhere. If there is **structure in the garbage can**, the
+model has thrown away something systematic. An arc means the shape is wrong;
+a fan means the size of the errors depends on the level; a few huge values
+mean a long tail. The functional form is often the culprit, and that is why
+we assess each candidate model by looking into its garbage can:
+
+- the **Tukey–Anscombe plot** shows the residuals against the fitted values.
+  Any pattern means that the model systematically over- or underpredicts in
+  some range, or that the spread changes along the range;
+- the **Q-Q plot** compares the distribution of the standardised residuals
+  with a normal distribution. Points that leave the line in the tails show a
+  long tail.
+
+Note that we inspect the residuals, not $y$ itself. The distribution of $y$
+also reflects the distribution of $x$, so a skewed $y$ says little about
+whether the model fits (Example 1 below shows this).
+
+For the difference between residuals and error terms, the assumptions behind
+these plots and further diagnostics, see
+[Regression Residuals and Model Diagnostics](regression-residuals-diagnostics.qmd).
+:::
+
+Three things *not* to do:
+
+- **Do not compare $R^2$ between a model for $y$ and a model for $\ln y$.**
+  The first is the share of the variance of $y$ explained, the second the
+  share of the variance of $\ln y$. They are measured on different scales.
+- **Do not choose the form that gives the most significant coefficient.**
+- **Do not add 1 before logging without thinking** (see above).
+
+# Two examples
+
+In the following two examples we know the true relationship, because we
+generated the data ourselves.^[Both data sets are simulated. The code that
+generates them is shown (folded) at the start of each example, together with
+the true parameters. Simulated data let us check whether the procedure finds
+the truth.] We still treat each one as a real analysis and go through the
+checklist.
+
+## Example 1: Unloading trucks
+
+A logistics manager wants to plan the schedule at a warehouse's loading
+docks. For each of 200 deliveries she knows the number of pallets and the
+time it took to unload the truck. Her question: **how many more minutes does
+each additional pallet take?**
+
+**Question and theory.** Each pallet is one trip with the forklift, so each
+pallet should take about the same time. On top of that comes a fixed time
+for docking and paperwork. What should stay constant is *minutes per pallet*,
+an absolute change in both variables. This points to level–level.
+
+```{r}
+#| label: sim-trucks
+#| code-summary: "Simulate the delivery data"
+
+set.seed(2)
+trucks <- tibble(
+  pallets = pmin(rnbinom(200, size = 2, mu = 13) + 1, 33)  # a truck holds max. 33
+) |>
+  mutate(minutes = 20 + 2.5 * pallets + rnorm(n(), mean = 0, sd = 6))
+# True model: minutes = 20 + 2.5 * pallets + error
+```
+
+**Look.** @fig-trucks-look shows that unloading time is right-skewed: there
+are many small and a few large deliveries. But the scatterplot is a straight
+band of constant width.
+
+```{r}
+#| label: fig-trucks-look
+#| fig-cap: "Unloading time is right-skewed (left), but its relationship with the number of pallets is a straight band (right)."
+#| fig-width: 10
+#| fig-height: 3.8
+
+p1 <- ggplot(trucks, aes(x = minutes)) +
+  geom_histogram(bins = 30, fill = col_main, colour = "white") +
+  labs(x = "Unloading time (minutes)", y = "Number of deliveries")
+p2 <- ggplot(trucks, aes(x = pallets, y = minutes)) +
+  geom_point(alpha = 0.4) +
+  geom_smooth(method = "loess", formula = y ~ x, se = FALSE, colour = col_main) +
+  labs(x = "Pallets", y = "Unloading time (minutes)")
+p1 + p2
+```
+
+**Estimate and assess.**
+
+```{r}
+#| label: trucks-lvl
+m_trucks <- lm(minutes ~ pallets, data = trucks)
+b_trucks <- coef(m_trucks)
+```
+
+The Tukey–Anscombe plot of this model (@fig-trucks-ta, left) shows no
+structure and a constant spread. The model is adequate, and it answers the
+question directly: each additional pallet adds on average
+`r round(b_trucks["pallets"], 2)` minutes, on top of a fixed
+`r round(b_trucks["(Intercept)"], 0)` minutes per delivery. (The true values
+are 2.5 and 20.)
+
+**What if we had logged anyway?** A colleague objects that unloading time is
+skewed, and that skewed variables should be logged. We try log–level and
+log–log and assess them in the same way:
+
+```{r}
+#| label: fig-trucks-ta
+#| fig-cap: "Tukey–Anscombe plots. The level–level model (left) leaves no structure. Logging introduces an arc and a changing spread (middle, right)."
+#| fig-width: 10
+#| fig-height: 3.6
+
+m_trucks_loglvl <- lm(log(minutes) ~ pallets, data = trucks)
+m_trucks_loglog <- lm(log(minutes) ~ log(pallets), data = trucks)
+
+ta_plot(m_trucks, "level–level") +
+  ta_plot(m_trucks_loglvl, "log–level") +
+  ta_plot(m_trucks_loglog, "log–log")
+```
+
+Both log models are **worse**: the residuals form an arc, and their spread
+changes along the fitted values. Taking logs has bent a relationship that was
+straight to begin with. Unloading time was skewed only because the number of
+pallets is skewed, the *residuals* never were. This is the misconception
+from above: skewness of $y$ alone is _not_ a reason to log.
+
+## Example 2: City size and innovation
+
+Do larger cities produce more innovation *per inhabitant*? We have data on
+the population of nearly 300 metropolitan areas and the number of patents filed
+there in one year.
+
+**Question and theory.** If patents grew in proportion to population, every
+city would have the same number of patents per head. The question is
+therefore whether a city with 1 % more inhabitants has *more* or *less* than
+1 % more patents. That is an elasticity: the question itself asks for a
+log–log model, and the interesting value is $\beta_1 = 1$. Research on
+"urban scaling" has found elasticities above 1 for many measures of
+innovation [@bettencourt2007].
+
+```{r}
+#| label: sim-cities
+#| code-summary: "Simulate the city data"
+
+set.seed(1)
+cities <- tibble(population = round(exp(rnorm(300, log(300000), 0.9)))) |>
+  filter(population >= 50000) |>
+  mutate(patents = round(exp(log(500) + 1.2 * log(population / 1e6) +
+                               rnorm(n(), mean = 0, sd = 0.35))))
+# True model: ln(patents) = ln(500) - 1.2 * ln(1e6) + 1.2 * ln(population) + error
+# i.e. an elasticity of 1.2
+```
+
+Even though the question points to log–log, let us follow the checklist
+as if we had started naively, and see how the diagnostics lead us there.
+
+**Step 1: level–level.**
+
+```{r}
+#| label: cities-lvl
+m_cities_1 <- lm(patents ~ population, data = cities)
+```
+
+```{r}
+#| label: fig-cities-lvl
+#| fig-cap: "Level–level. On the original scale, most cities sit in the lower left corner and a few large cities dominate the fit (left). The residuals fan out and bend (right)."
+#| fig-width: 10
+#| fig-height: 3.8
+
+p1 <- ggplot(cities, aes(x = population / 1e6, y = patents)) +
+  geom_point(alpha = 0.4) +
+  geom_smooth(method = "lm", formula = y ~ x, se = FALSE, colour = col_accent) +
+  labs(x = "Population (millions)", y = "Patents per year")
+p1 + ta_plot(m_cities_1, "level–level")
+```
+
+The Tukey–Anscombe plot shows two problems at once: the spread grows
+strongly with the fitted values (a fan, reason 7), and the smoother bends
+(reason 6). A few large cities have huge residuals and drive the fit
+(reason 8). Note also what the coefficient assumes: it says that every 1,000 additional inhabitants
+bring `r signif(coef(m_cities_1)["population"] * 1000, 2)` more patents,
+*whatever the size of the city*. That is a
+constant number of patents per head, which is exactly the claim our question
+wants to test. The model assumes the answer already, so it cannot answer our question.
+
+**Step 2: level–log.** Population spans almost two orders of magnitude, so a
+natural next attempt is to log $x$:
+
+```{r}
+#| label: cities-lvllog
+m_cities_2 <- lm(patents ~ log(population), data = cities)
+```
+
+```{r}
+#| label: fig-cities-lvllog
+#| fig-cap: "Level–log. Logging only x makes the curvature worse, and the fan remains."
+#| fig-width: 5
+#| fig-height: 3.6
+
+ta_plot(m_cities_2, "level–log")
+```
+
+This does not help. Actually, it makes things worse. A level–log model assumes that
+every *doubling* of population adds the same number of patents, i.e. a curve
+that flattens out. Our data bend the other way. And since $y$ is still in
+levels, the fan is still there.
+
+**Step 3: log–log.**
+
+```{r}
+#| label: cities-loglog
+m_cities_3 <- lm(log(patents) ~ log(population), data = cities)
+b_cities <- coef(m_cities_3)["log(population)"]
+ci_cities <- confint(m_cities_3)["log(population)", ]
+```
+
+```{r}
+#| label: fig-cities-loglog
+#| fig-cap: "Log–log. On log scales the data form a straight band (left); the residuals show no structure and a constant spread (right)."
+#| fig-width: 10
+#| fig-height: 3.8
+
+p1 <- ggplot(cities, aes(x = log(population), y = log(patents))) +
+  geom_point(alpha = 0.4) +
+  geom_smooth(method = "lm", formula = y ~ x, se = FALSE, colour = col_accent) +
+  labs(x = "ln(population)", y = "ln(patents)")
+p1 + ta_plot(m_cities_3, "log–log")
+```
+
+Now the residuals show no structure and a constant spread. The three models
+side by side:
+
+```{r}
+#| label: tbl-cities
+#| tbl-cap: "Three specifications for the city data. The R² of the log–log model refers to ln(patents) and cannot be compared with the other two."
+
+modelsummary(
+  list("level–level" = m_cities_1, "level–log" = m_cities_2,
+       "log–log" = m_cities_3),
+  gof_map = c("nobs", "r.squared"),
+  fmt = 4
+)
+```
+
+**Interpretation.** The elasticity is `r round(b_cities, 2)`
+(95 % CI: `r round(ci_cities[1], 2)` to `r round(ci_cities[2], 2)`;
+the true value is 1.2):
+
+- A city with 1 % more inhabitants has, on average, about
+  `r round(b_cities, 2)` % more patents.
+- A city twice as large has $2^{`r round(b_cities, 2)`} \approx `r round(2^b_cities, 2)`$
+  times as many patents, i.e. `r round(100 * (2^b_cities - 1))` % more.
+- The confidence interval does not contain 1, so the data reject
+  "proportional" scaling: larger cities produce more patents per head.
+
+Note that our initial question can only be answered in the log–log model, and the
+diagnostics led us to the same model. That agreement between theory and
+diagnostics is what makes the case convincing.
+
+# Beyond logs: other functional forms, same logic
+
+Everything above carries over to other transformations. For each, ask the
+same question: **what does this form assume about how the effect of $x$
+changes?** If the effect depends on $x$ itself, no single coefficient is "the
+effect". Instead, compute the effect at a few meaningful values of $x$, or
+plot the predicted values over the range of the data.
+
+## Quadratic terms
+
+A quadratic model adds the square of $x$:
+
+$$
+y = \beta_0 + \beta_1 x + \beta_2 x^2 + \epsilon ,
+$$
+
+in R: `lm(y ~ x + I(x^2), data = df)`.
+
+It assumes that the effect of $x$ changes **linearly with $x$**: it can rise
+and then fall (or the reverse), with one turning point.
+
+The effect of $x$ is the slope of the curve, i.e. the derivative of $y$ with
+respect to $x$. Differentiating term by term ($\beta_0$ is a constant, the
+derivative of $\beta_1 x$ is $\beta_1$, and that of $\beta_2 x^2$ is
+$2\beta_2 x$) gives
+
+$$
+\frac{\partial y}{\partial x}
+= \frac{\partial}{\partial x}\left(\beta_0 + \beta_1 x + \beta_2 x^2\right)
+= \beta_1 + 2\beta_2 x .
+$$
+
+A one-unit increase in $x$ therefore changes $y$ by approximately
+$\beta_1 + 2\beta_2 x$, an amount that depends on where you start.
+In the linear model $y = \beta_0 + \beta_1 x$, the same derivative is just
+$\beta_1$, which is why there a single coefficient is "the effect". Three consequences:
+
+- **$\beta_1$ alone is the effect at $x = 0$.** That is often meaningless
+  (age 0, a firm with no employees), so do not report it as "the effect".
+- **The sign of $\beta_2$ gives the shape:** negative → hump (inverted U),
+  positive → U.
+- **The turning point** is where the derivative is zero:
+  $\beta_1 + 2\beta_2 x^* = 0$, so $x^* = -\beta_1 / (2\beta_2)$. Check that it
+  lies inside the range of your data. If it does not, the model describes a
+  relationship that flattens (or steepens), not one that reverses.
+
+```{r}
+#| label: fig-quadratic
+#| fig-cap: "In a quadratic model, the effect of x (the slope of the tangent) depends on x. Here y = 10 + 4x − 0.2x²: the effect is 3.2 at x = 2, 0 at the turning point x = 10, and −2.4 at x = 16."
+#| fig-width: 7
+#| fig-height: 4
+
+quad <- tibble(x = seq(0, 20, length.out = 200), y = 10 + 4 * x - 0.2 * x^2)
+tangents <- tibble(x0 = c(2, 10, 16)) |>
+  mutate(y0 = 10 + 4 * x0 - 0.2 * x0^2, slope = 4 - 0.4 * x0,
+         label = paste0("effect at x = ", x0, ":\n", slope),
+         # label positions chosen to stay clear of the curve and the tangents
+         lx = c(5, 10, 14.5), ly = c(13, 34, 14))
+
+ggplot(quad, aes(x, y)) +
+  geom_line(linewidth = 1.2, colour = col_main) +
+  geom_segment(data = tangents,
+               aes(x = x0 - 2.5, xend = x0 + 2.5,
+                   y = y0 - 2.5 * slope, yend = y0 + 2.5 * slope),
+               colour = col_accent, linewidth = 1) +
+  geom_segment(data = tangents, aes(x = lx, y = ly, xend = x0, yend = y0),
+               colour = "grey60", linewidth = 0.4, linetype = "dotted") +
+  geom_point(data = tangents, aes(x0, y0), colour = col_accent, size = 3) +
+  geom_label(data = tangents, aes(lx, ly, label = label),
+             size = 4.8, lineheight = 0.9, fill = "white", label.size = 0) +
+  scale_x_continuous(limits = c(0, 20)) +
+  scale_y_continuous(limits = c(5, 37)) +
+  labs(x = "x", y = "y")
+```
+
+Logs and squares combine without problems. In $\ln y = \beta_0 + \beta_1 x +
+\beta_2 x^2$, the effect of one more unit of $x$ is about
+$100 \cdot (\beta_1 + 2\beta_2 x)$ %. The earnings example below uses exactly
+this form for age. A second worked example with a U-shaped relationship is in
+[Linear Regression in R](linear-regression-r.qmd).
+
+::: {.callout-note .level-advanced}
+## 🎓 MA / PhD
+Two refinements:
+
+- **Centring.** If you use $(x - \bar{x})$ and $(x - \bar{x})^2$ instead of
+  $x$ and $x^2$, the fit does not change, but $\beta_1$ becomes the effect at
+  the mean of $x$, which is usually meaningful. In R:
+  `lm(y ~ I(x - mean(x)) + I((x - mean(x))^2))`.
+- **Exact effect of a one-unit change.** The derivative $\beta_1 + 2\beta_2 x$
+  is the slope at $x$. The exact change from $x$ to $x + 1$ is
+  $\beta_1 + \beta_2(2x + 1)$; the two differ by $\beta_2$, which is usually
+  negligible.
+:::
+
+## Other common forms
+
+| Form | In R | What it assumes about the effect of $x$ | How to read it |
+|:-----|:-----|:-----------------------------------------|:---------------|
+| Interaction | `y ~ x * z` | The effect of $x$ depends on another variable $z$ | Effect of $x$ = $\beta_x + \beta_{xz} \cdot z$; see [Categorical Variables and Interaction Terms](multiple-regression-categorical-interactions.qmd) |
+| Categories (bins) | `y ~ age_group` | Any shape, but constant within each bin | Each coefficient is the difference to the reference category |
+| Reciprocal | `y ~ I(1/x)` | The effect shrinks towards zero as $x$ grows; $y$ approaches $\beta_0$ | Effect of $x$ ≈ $-\beta_1 / x^2$; read from a plot of predictions |
+| Higher polynomials | `y ~ x + I(x^2) + I(x^3)` | Several bends | Flexible, but erratic at the edges of the data; rarely beyond degree 3 |
+| Splines *(advanced)* | `y ~ splines::ns(x, df = 4)` | A smooth curve of any shape, built from pieces | Coefficients have no direct meaning; read only from a plot of predictions |
+
+The general recipe is the same for all of them:
+
+1. State what the form assumes about how the effect of $x$ changes.
+2. Work out the effect of $x$ (the derivative), or compute predictions.
+3. Report the effect at a few meaningful values of $x$, or plot the predicted
+   $y$ over the range of the data.
+
+::: {.callout-note .level-advanced}
+## 🎓 MA / PhD: splines
+A spline cuts the range of $x$ into pieces at points called *knots* and fits
+a low-order polynomial within each piece, joined smoothly at the knots.
+Natural cubic splines (`splines::ns()`) are linear beyond the outermost
+knots, which tames the behaviour at the edges of the data. The `df` argument
+sets the flexibility: more degrees of freedom, more knots, more wiggles, and
+a higher risk of fitting noise. Splines are useful when theory says little
+about the shape but you need to control for $x$ flexibly. For an
+introduction, see @bekes2021, chapter 8.
+:::
+
+# Real data: earnings of market research analysts
+
+We now go through the whole procedure with real data: weekly earnings of
+market research analysts and marketing specialists in the 2014 US Current
+Population Survey (CPS).
+
+::: {.callout-note}
+## Getting the data
+The CPS MORG 2014 file (`morg-2014-emp.csv`) is from @bekes2021. Download it
+from [gabors-data-analysis.com](https://gabors-data-analysis.com/datasets/cps-earnings)
+and place it in a `data/` subfolder next to this file.
+:::
+
+```{r}
+#| label: cps-data
+#| code-summary: "Load and prepare the CPS data"
+#| message: false
+
+cps <- read_csv("data/morg-2014-emp.csv") |>
+  filter(occ2012 == 735) |>                 # market research analysts only
+  filter(age >= 24, age <= 64) |>           # working-age adults
+  filter(uhours >= 20) |>                   # at least part-time
+  mutate(
+    college = ifelse(grade92 >= 43, 1, 0),  # 1 = at least a bachelor's degree
+    female  = ifelse(sex == 2, 1, 0)        # 1 = female
+  ) |>
+  select(earnwke, uhours, age, college, female) |>
+  drop_na()
+```
+
+**Question and theory.** How are weekly earnings (`earnwke`, USD) related to
+usual weekly working hours (`uhours`), age, education and gender? Before
+looking at any data:
+
+- **Hours:** if everyone earned the same hourly wage, weekly earnings would
+  be proportional to hours, so 1 % more hours would mean 1 % more pay. The
+  natural parameter is an elasticity, and the benchmark value is 1. This
+  points to log–log for hours.
+- **Age:** earnings rise with experience, but less and less, and may fall
+  towards the end of a career. This points to a hump, i.e. a quadratic term.
+- **Education and gender:** pay differences between groups are usually
+  thought of as proportional ("graduates earn x % more"), which points to
+  logged earnings.
+
+**Look.**
+
+```{r}
+#| label: fig-cps-look
+#| fig-cap: "Weekly earnings are right-skewed (left); against age they rise and then flatten, with a wide scatter (right). The horizontal line of points at the top is the CPS top-code (2,884.61 USD)."
+#| fig-width: 10
+#| fig-height: 3.8
+
+p1 <- ggplot(cps, aes(x = earnwke)) +
+  geom_histogram(bins = 30, fill = col_main, colour = "white") +
+  labs(x = "Weekly earnings (USD)", y = "Count")
+p2 <- ggplot(cps, aes(x = age, y = earnwke)) +
+  geom_point(alpha = 0.4) +
+  geom_smooth(method = "loess", formula = y ~ x, se = FALSE, colour = col_main) +
+  labs(x = "Age", y = "Weekly earnings (USD)")
+p1 + p2
+```
+
+We build the model in four steps and assess each one. The first two focus on
+age alone, because its shape is easiest to see in a model with only age.
+
+**Step 1: earnings on age, in levels.**
+
+```{r}
+#| label: cps-m1
+m_cps_1 <- lm(earnwke ~ age, data = cps)
+```
+
+**Step 2: add the square of age.**
+
+```{r}
+#| label: cps-m2
+m_cps_2 <- lm(earnwke ~ age + I(age^2), data = cps)
+```
+
+```{r}
+#| label: fig-cps-age
+#| fig-cap: "Tukey–Anscombe plots for age alone. The straight line leaves a hump in the residuals (left); with age², the hump is gone (right)."
+#| fig-width: 10
+#| fig-height: 3.6
+
+ta_plot(m_cps_1, "Step 1: age") + ta_plot(m_cps_2, "Step 2: age + age²")
+```
+
+The straight line in step 1 leaves a hump (@fig-cps-age, left): it
+underpredicts earnings in the middle of the age range and overpredicts at
+both ends. With age², the smoother is flat (right). Age² does its job.
+
+**Step 3: add hours, education and gender, still in levels.**
+
+```{r}
+#| label: cps-m3
+m_cps_3 <- lm(earnwke ~ female + uhours + age + I(age^2) + college, data = cps)
+```
+
+**Step 4: log earnings and log hours.**
+
+```{r}
+#| label: cps-m4
+m_cps_4 <- lm(log(earnwke) ~ female + log(uhours) + age + I(age^2) + college,
+              data = cps)
+```
+
+For these two models, we add a Q-Q plot of the residuals to the
+Tukey–Anscombe plot, because the Q-Q plot shows the tails of the residual
+distribution most clearly.
+
+```{r}
+#| label: fig-cps-full
+#| fig-cap: "Steps 3 (top) and 4 (bottom). Left: Tukey–Anscombe plots; the diagonal stripe at the top comes from the top-code, and the smoother bends only at the edges, where there are few observations. Right: Q-Q plots; in levels, the largest residuals lie far above the line (a long right tail); in logs, they lie on it."
+#| fig-width: 10
+#| fig-height: 7
+
+(ta_plot(m_cps_3, "Step 3: levels") + qq_plot(m_cps_3, "Step 3: levels")) /
+  (ta_plot(m_cps_4, "Step 4: logs") + qq_plot(m_cps_4, "Step 4: logs"))
+```
+
+```{r}
+#| label: resid-skew
+skew <- function(r) mean((r - mean(r))^3) / sd(r)^3
+skew_3 <- skew(resid(m_cps_3))
+skew_4 <- skew(resid(m_cps_4))
+```
+
+The assessment (@fig-cps-full):
+
+- **Step 3.** In the Tukey–Anscombe plot, the middle, where most of the data
+  are, shows no clear pattern. The smoother bends at the edges, but only a
+  handful of part-time and long-hours workers sit there. The diagonal stripe
+  at the top is the top-code (weekly earnings above 2,884.61 USD are recorded
+  as 2,884.61, so for these analysts the residual is 2,884.61 minus the
+  fitted value). The clear problem shows in the Q-Q plot: the largest
+  residuals lie far above the line. The residuals have a long right tail
+  (skewness `r round(skew_3, 2)`), reason 8 from our list.
+- **Step 4.** After logging earnings and hours, the Q-Q plot lies on the line
+  and the tail is gone (skewness `r round(skew_4, 2)`). The Tukey–Anscombe
+  plot looks much like before.
+
+So in this example, the residuals give one reason for logs (the long tail),
+and theory gives the others (an elasticity for hours, proportional pay gaps).
+Together they make a strong case. The top-code stripe remains in both
+models. No transformation fixes it: it is a feature of the data, not of the
+specification.
+
+```{r}
+#| label: tbl-cps
+#| tbl-cap: "The four steps. The R² of step 4 refers to ln(earnings) and cannot be compared with steps 1 to 3."
+
+modelsummary(
+  list("Step 1" = m_cps_1, "Step 2" = m_cps_2,
+       "Step 3" = m_cps_3, "Step 4: logs" = m_cps_4),
+  coef_rename = c("I(age^2)" = "age²", "log(uhours)" = "ln(hours)"),
+  gof_map = c("nobs", "r.squared"),
+  fmt = 4
+)
+```
+
+```{r}
+#| label: cps-interpret
+b <- coef(m_cps_4)
+ci_hours <- confint(m_cps_4)["log(uhours)", ]
+age_effect <- function(a) 100 * (b["age"] + 2 * b["I(age^2)"] * a)
+peak_age <- -b["age"] / (2 * b["I(age^2)"])
+```
+
+**Interpretation of step 4**, each holding the other variables constant:
+
+- **Hours (log–log):** 1 % more weekly hours go with
+  `r round(b["log(uhours)"], 2)` % higher weekly earnings on average
+  (95 % CI: `r round(ci_hours[1], 2)` to `r round(ci_hours[2], 2)`). An
+  elasticity above 1 means that analysts with longer hours earn more *per
+  hour* as well, not only more per week.
+- **Age (log–level with a square):** the effect depends on age. At 30, one
+  more year goes with about `r round(age_effect(30), 1)` % higher earnings;
+  at 40, with about `r round(age_effect(40), 1)` %. The profile peaks at
+  about age `r round(peak_age)`, which lies inside the data (24–64), and
+  then declines slightly.
+- **College (dummy in a log model):** the coefficient is
+  `r round(b["college"], 3)`. The approximate reading,
+  `r round(100 * b["college"], 1)` %, understates the gap: the exact value is
+  $100 \cdot (e^{`r round(b["college"], 3)`} - 1) = `r round(100 * (exp(b["college"]) - 1), 1)`$ %.
+  Graduates earn about `r round(100 * (exp(b["college"]) - 1))` % more.
+- **Female (dummy in a log model):** `r round(b["female"], 3)`, i.e.
+  `r round(100 * (exp(b["female"]) - 1), 1)` % (exact). In this small
+  sample the confidence interval is wide and includes zero.
+
+# Summary
+
+- Linear regression must be linear in the parameters, not in the variables.
+  Every transformation is an assumption about the shape of the relationship,
+  and the coefficients change their meaning with it.
+- The strongest reasons for logs are **substantive**: a proportional
+  relationship or a question about relative change. Residual patterns (arc,
+  fan, long tail) are **supporting evidence**. A skewed $y$ alone is not a
+  reason.
+- Reading the four models:
+
+| Model | $x$ changes by | $y$ changes by |
+|:------|:--------------|:---------------|
+| level–level | 1 unit | $\beta_1$ units |
+| log–level | 1 unit | $\approx 100 \cdot \beta_1$ % (exact: $100 \cdot (e^{\beta_1} - 1)$ %) |
+| level–log | 1 % | $\approx \beta_1 / 100$ units |
+| log–log | 1 % | $\approx \beta_1$ % |
+
+- Choose by **question → look → estimate → assess → re-specify**, one step at
+  a time. Never compare $R^2$ between models for $y$ and for $\ln y$.
+- Quadratic terms, interactions, bins and splines follow the same logic:
+  ask what the form assumes about how the effect of $x$ changes, then report
+  the effect at meaningful values of $x$ or plot the predictions.
+
+# Check your understanding
+
+**1.** In a regression of ln(hourly wage) on years of schooling, the
+coefficient of schooling is 0.08. Interpret it.
+
+::: {.callout-tip}
+## Answer 1
+Log–level: one more year of schooling goes with about 8 % higher hourly
+wages on average (exact: $100 \cdot (e^{0.08} - 1) = 8.3$ %).
+:::
+
+**2.** In a regression of a test score (points) on ln(spending per pupil),
+the coefficient is 12. By how much is the test score higher in a school
+that spends 10 % more?
+
+::: {.callout-tip}
+## Answer 2
+Level–log: $12 \cdot \ln(1.1) \approx 1.14$ points. For a 1 % increase:
+about $12 / 100 = 0.12$ points.
+:::
+
+**3.** In a regression of ln(quantity sold) on ln(price), the coefficient is
+−0.8. Interpret it, and compute the effect of a 10 % price increase.
+
+::: {.callout-tip}
+## Answer 3
+Log–log, an elasticity: a 1 % higher price goes with about 0.8 % fewer units
+sold on average. For a 10 % price increase: $100 \cdot (1.1^{-0.8} - 1) = -7.3$ %
+(the approximation gives −8 %). Since the elasticity lies between 0 and −1,
+demand is inelastic: revenue rises with the price.
+:::
+
+**4.** In a regression of ln(house price) on several characteristics, the
+coefficient of a dummy "has a garden" is 0.25. How much more expensive are
+houses with a garden?
+
+::: {.callout-tip}
+## Answer 4
+About $100 \cdot (e^{0.25} - 1) = 28.4$ % more expensive, holding the other
+characteristics constant. The approximation (25 %) is too low: for a dummy,
+always use the exact formula when the coefficient is larger than about 0.1.
+:::
+
+**5.** A regression of profit (thousand EUR) on firm age gives
+$\beta_1 = 4$ for age and $\beta_2 = -0.1$ for age². What is the effect of one
+more year at age 5? Where is the turning point?
+
+::: {.callout-tip}
+## Answer 5
+Effect at age 5: $4 + 2 \cdot (-0.1) \cdot 5 = 3$ thousand EUR per year.
+Turning point: $-4 / (2 \cdot -0.1) = 20$ years. Whether profits really
+decline after 20 years depends on whether the data contain many firms older
+than that.
+:::
+
+**6.** You regress annual income on years of work experience in levels. The
+Tukey–Anscombe plot shows residuals that fan out to the right, with a few
+very large positive residuals. What do you try next, and why?
+
+::: {.callout-tip}
+## Answer 6
+Log the dependent variable (log–level). The fan and the long upper tail
+point to a multiplicative error, and theory supports it: experience is
+usually thought to raise income by a percentage. Then assess the new model's
+Tukey–Anscombe plot again.
+:::
+
+# Further Reading
+
+- @wooldridge2020, sections 2.4 and 6.2 — the standard textbook treatment of
+  logs and quadratic terms, with many examples.
+- @gelman2020, chapter 12 — transformations in regression, with an emphasis
+  on interpretation and graphical checks.
+- @bekes2021, chapter 8 — logs, polynomials and piecewise linear splines,
+  from the book that also provides the CPS data used above.
+
+# References {.unnumbered}
+
+::: {#refs}
+:::

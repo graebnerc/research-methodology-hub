@@ -1,9 +1,9 @@
 ---
 title: "Learning Track: Introduction to Regression in R"
-description: "A step-by-step learning path through linear regression for BA students — from the mathematics of logarithms through model fitting, diagnostics, and categorical predictors, entirely in R."
+description: "A step-by-step learning path through linear regression for BA students — from the mathematics of logarithms through model fitting, diagnostics, functional forms, and categorical predictors, entirely in R."
 author: "Claudius Gräbner-Radkowitsch"
 date: 2026-06-16
-date-modified: 2026-06-16
+date-modified: 2026-12-03
 image: ../assets/images/placeholder.png
 
 categories:
@@ -41,7 +41,7 @@ This track is for BA students who have encountered the idea of regression in a s
 By the end of this track you will be able to:
 
 - Fit and interpret a linear regression model in R using `lm()`
-- Apply log transformations to variables and interpret log-transformed coefficients correctly
+- Choose a functional form for a relationship — logs, a quadratic term, or neither — and interpret the coefficients it implies
 - Read standard regression diagnostic plots and identify common assumption violations
 - Extend a model with categorical predictors (dummy variables) and interaction terms
 
@@ -69,7 +69,13 @@ Fit a bivariate and multiple regression with `lm()`, interpret coefficients and 
 
 Learn what the four standard diagnostic plots are checking, how to spot problems (non-linearity, heteroskedasticity, outliers), and what to do about them. A model that has not been diagnosed is a model that should not be trusted.
 
-## 4. Categorical Variables and Interactions
+## 4. Logs and Other Functional Forms
+
+[Logs and Other Functional Forms in Regression](../resources/logs-and-functional-forms-in-regression.qmd)
+
+Why variables are logged in the first place, how to read the coefficients of level–level, log–level, level–log and log–log models, and how to settle the choice by estimating a model, reading its residuals and re-specifying one step at a time. Quadratic terms and other functional forms follow the same logic.
+
+## 5. Categorical Variables and Interactions
 
 [Categorical Variables and Interaction Terms in Regression](../resources/multiple-regression-categorical-interactions.qmd)
 
