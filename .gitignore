@@ -24,3 +24,6 @@ __pycache__/
 
 # _freeze/ is deliberately NOT ignored: it caches executed R output, so a fresh
 # clone can render without re-running every chunk.
+
+# Private drafting folder for the ZSL innovation-budget application — never commit
+/_InvestmentApplication/
