@@ -3,7 +3,7 @@ title: "PLACEHOLDER: What is Epistemology? (BA)"
 description: "A first introduction to epistemology — the branch of philosophy concerned with how we know what we know — and why it matters for social science research."
 author: "Claudius Gräbner-Radkowitsch"
 date: 2026-06-15
-date-modified: 2026-06-15
+date-modified: 2026-12-03
 image: ../assets/images/epistemology.png
 
 learning-objectives:
@@ -33,7 +33,7 @@ citation:
 ::: {.callout-note}
 ## Level: BA
 
-This page is written for BA students encountering epistemology for the first time. There is also a version for [MA/PhD students](epistemology-phd.qmd) that engages more directly with the philosophical literature.
+This page is written for BA students encountering epistemology for the first time.
 :::
 
 # What is Epistemology?
